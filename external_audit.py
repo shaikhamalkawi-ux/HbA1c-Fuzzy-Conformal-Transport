@@ -11,6 +11,7 @@ from download_data import CYCLES, download
 # Published source Git blob hash (verified against bytes), not a mutable branch download.
 SOURCE_ROOT="https://raw.githubusercontent.com/Z3Pineda/ensanut-explorer/f4c2946415056087ca1b85e9ebf6a9e847fc9071/docs/data/bio"
 BLOBS={2020:"b3cfe54dac50be079163858d9db6596631c467f7",2023:"80ac6d47111ceb229922878710e44fbae73cb33c"}
+SHA256={2020:"bdcc48aa8a4d07eaa2b40f1756379e242468c506886b4db607c4887e0fdd080e",2023:"ac530e6328ad9ef7e2c659134a59293d4dba821e90365d0e8dac907ef9041338"}
 FEATURES=["RIDAGEYR","LBXGLU","LBXTR"]
 
 def load_mexico(cache, year=2020):
@@ -21,7 +22,8 @@ def load_mexico(cache, year=2020):
         urllib.request.urlretrieve(url,p)
     raw=p.read_bytes()
     blob=hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\0"+raw).hexdigest()
-    if blob!=BLOBS[year]: raise ValueError("ENSANUT source fingerprint changed")
+    if blob!=BLOBS[year] or hashlib.sha256(raw).hexdigest()!=SHA256[year]:
+        raise ValueError("ENSANUT source fingerprint changed")
     d=pd.read_csv(p,dtype=str)
     if d.ID.isna().any() or d.ID.duplicated().any(): raise ValueError("invalid source identifier")
     hc='HB1AC.Valor' if year==2020 else 'HB1AC'
