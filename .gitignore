@@ -1,0 +1,6 @@
+cache/
+results/
+private/
+__pycache__/
+*.xpt
+*.pyc
