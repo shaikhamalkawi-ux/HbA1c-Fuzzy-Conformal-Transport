@@ -1,0 +1,76 @@
+{
+  "source_n": 2219,
+  "source_glucose_range": [
+    47.0,
+    451.0
+  ],
+  "ENSANUT-2020": {
+    "blood_rows": 2373,
+    "anthropometry_rows": 14710,
+    "adult_vaccine_tobacco_rows": 8595,
+    "adult_exact_key_overlap": 1,
+    "linked_anthropometry": 2235,
+    "linked_age_sex_agree": 2235,
+    "adult_age": 2235,
+    "positive_complete_lab": 2194,
+    "fasting_8_to_under_24": 2145,
+    "exclude_reported_pregnancy_or_unknown": 2138,
+    "valid_anthropometry": 2138,
+    "replicate_discrepant": 18,
+    "eligible_primary": 2120,
+    "age_groups": [
+      838,
+      955,
+      327
+    ],
+    "fasting_hours_range": [
+      8,
+      18
+    ],
+    "fasting_hours_median": 11.0,
+    "bmi_median": 28.367735656038583,
+    "bmi_range": [
+      15.436493809580314,
+      88.72273059039792
+    ],
+    "survey_weights_positive": 2120,
+    "glucose_outside_source_range": 2
+  },
+  "ENSANUT-2021": {
+    "blood_integrated": 11640,
+    "anthropometry": 15926,
+    "adult_age": 7021,
+    "complete_positive_labs": 2381,
+    "exact_body_match": 2342,
+    "age_sex_match": 2342,
+    "fasting_8_to_under_24": 2241,
+    "positive_venous_weight": 2240,
+    "exclude_reported_pregnancy_or_unknown": 2214,
+    "age60plus_before_standing_gate": 520,
+    "standing_no_amputation_older": 2173,
+    "valid_standing_pairs": 2144,
+    "replicate_discrepant": 5,
+    "eligible_primary": 2139,
+    "age_groups": [
+      830,
+      990,
+      319
+    ],
+    "age60plus_eligible": 469,
+    "fasting_hours_range": [
+      8.0,
+      18.0
+    ],
+    "fasting_hours_median": 11.0,
+    "bmi_range": [
+      14.230098763255405,
+      71.04720269927263
+    ],
+    "bmi_median": 28.778978882928985,
+    "glucose_range": [
+      47.0,
+      869.0
+    ],
+    "glucose_outside_source_range": 4
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "source_splits": 200,
+  "models": 4,
+  "waves": 2,
+  "metric_rows": 259200,
+  "point_rows": 12800,
+  "joint_rows": 800,
+  "scalar_endpoint_inclusion_checks": 112437600,
+  "all_spline_glucose_slopes_nonnegative": true
+}

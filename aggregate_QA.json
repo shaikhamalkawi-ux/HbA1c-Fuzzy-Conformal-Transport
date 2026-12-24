@@ -1,0 +1,20 @@
+{
+  "rows": 259200,
+  "point_rows": 12800,
+  "joint_rows": 800,
+  "all_200": true,
+  "all_continuum_le_threepoint": true,
+  "all_joint_hull_equal": true,
+  "all_nominal_joint_nonincreasing": true,
+  "spline_slope_nonnegative": true,
+  "r03_regression_rows": 320,
+  "r03_max_delta": {
+    "coverage_continuum": 0.0,
+    "coverage_all3": 0.0,
+    "coverage_zero": 0.0,
+    "mean_width": 2.4290000000259937e-06,
+    "mean_interval_score": 2.428999999803949e-06
+  },
+  "r03_width_difference_configs": 16,
+  "r03_difference_note": "Only 10% partition hull width/score, due to boundary snap at report support; all R03 coverages reproduced exactly."
+}

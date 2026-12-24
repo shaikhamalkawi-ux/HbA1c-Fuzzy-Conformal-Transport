@@ -82,3 +82,27 @@ Reproduction (Python 3.10+):
     python -m http.server 8000 --directory docs
 
 The manifest is byte-pinned and fail-closed; original dataset source terms remain applicable. Original software CC0. Public app: https://shaikhamalkawi-ux.github.io/HbA1c-Fuzzy-Conformal-Transport/
+
+## R04 — official second ENSANUT wave and nonlinear exact certification (25 December 2026)
+
+**Latest research version.** The R03 one-wave full-model results and application remain accessible at docs/r03.html, and R01/R02 at docs/r02.html. The official INSP ENSANUT 2021 [source portal](https://ensanut.insp.mx/encuestas/ensanutcontinua2021/descargas.php) and [methodology](https://doi.org/10.21149/13348) provide the blood and anthropometry CSV archives, catalogs, questionnaires (six original files, verified SHA-256). The 2022/2023 glucose files were screened but lack the full required HbA1c and TG panel; no fabricated complete validation wave is claimed.
+
+- Exact one-to-one FOLIO_I / FOLIO_INT: integrated blood 11,640 rows, adult complete positive panels 2,381, exact body matches 2,342, all age/sex consistent; final 2,139 (830/990/319). Correct age-routing: below 60 an01/an04, 60+ an12/an15 standing, an11=4; no sitting/knee-height replacement. 469 age 60+ eligible. Standing measurement status and positive venous chronic-disease weight; conservative common discrepancy gate 0.4 kg and 1 cm, documented 2021 height wording >1 cm. Exclude coded pregnancy/unknown; blanks are not proof. Median fasting 11 h (8–18), BMI 28.779. Earlier ENSANUT 2020 n=2,120 unchanged.
+- Source-frozen NHANES 2017–18 n=2,219 and same 200 split indices. Four matched model specifications: affine 4, affine 5 (+fasting), log-transformed 5 (glucose, TG), monotone spline 5 (glucose knots 100,126,180, nonnegative segment slopes; free age/BMI hinges and log TG; profiled NNLS). No target-label tuning.
+- New monotone nonlinear exact finite event theorem: clipped moving supports, continuous monotone glucose function and half-open partitions imply common-direction endpoint monotonicity on regimes; exact event values and one-sided limits suffice even at spline slope changes. New joint separable monotone support invariance proof extends affine identity; explicit nonmonotone counterexample h(z)=(z−1)^2 at z=1 and e=.1 gives intersection [0,.01] instead of {0}. Joint experiment uses log model's monotone BMI and TG terms, not unjustified spline-hinge joint equality. Nominal log model displacement may contract asymmetrically.
+- At hypothetical ±5% glucose stress, **2021** affine-fasting nominal → hull 75.69% → 83.76%; log 65.10% → 78.92%; spline 85.31% → 88.18%. Spline vs affine-fasting hull: +4.43 pp overall (200/200 paired splits positive), width 1.817 → 1.663, score 3.339 → 3.008, point MAE 0.469 → 0.413. **2020** spline 88.44% vs affine-fasting 85.26%, +3.18 pp (195/200 positive). Log performs worse on both waves; retained. Worst wave × age spline 78.78%, affine-fasting 74.08%, log 70.01%; minimum per split then averaged.
+- Joint ±5% glucose, ±2% BMI, ±5% TG: log hull retains 75.67% (2020) / 78.92% (2021), additional mean width .0058/.0059 pp; 2021 nominal 65.10% → 64.88%. Source-glucose-support sensitivity excludes only measured reference glucose outside complete source range 47–451 mg/dL (2/4 records); primary retains all, including 869 mg/dL 2021. Weighted summaries descriptive, no survey-design confidence intervals.
+- 200 splits, 259,200 interval metric rows, 12,800 point metric rows and 800 joint rows. **112,437,600 scalar endpoint inclusion and joint cancellation checks**; all spline glucose slopes nonnegative. Four additional independent regression tests: earlier affine event oracle, 2,001-point nonlinear report grids with sign/threshold/extreme cases, monotone joint transform identity, and nonmonotonicity counterexample. R03 320 affine aggregate configurations reproduce all coverage metrics exactly; only 16 width/score configs at 10% partition hull differ by at most 2.429e−6, consistent with boundary rounding treatment. No 5% result changed. Source and target data may involve serum/plasma, integer-hour, protocol, selection differences. Two survey waves are distinct official releases, not proven disjoint participants; no nominal clinical guarantee.
+
+### Reproduction R04
+
+    python -m pip install -r requirements.txt
+    python download_data.py --cache cache_nhanes --manifest downloaded_source_manifest.json
+    python download_ensanut.py --cache cache_ensanut2020
+    python download_ensanut2021.py --cache cache_ensanut2021
+    python -m unittest discover -s . -p 'test_*.py'
+    OPENBLAS_NUM_THREADS=1 python nonlinear_audit.py --nhanes-cache cache_nhanes --ensanut2020 cache_ensanut2020 --ensanut2021 cache_ensanut2021 --out results_r04 --splits 200
+    node test_dashboard_r04.js
+    python -m http.server 8000 --directory docs
+
+The R04 application exposes 2 waves × 4 models × 4 stress levels × 2 weighting choices, paired matched comparison, age coverage, worst-wave endpoint and CSV export. Source manifests and aggregate tables are public; no participant microdata, participant identifiers or individual predictions are redistributed. The official-file archive is stored separately by the project. Code CC0; source data retain their own terms. Not for clinical prediction or diagnosis.

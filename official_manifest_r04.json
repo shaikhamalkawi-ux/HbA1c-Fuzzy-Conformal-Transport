@@ -1,0 +1,147 @@
+[
+  {
+    "year": 2021,
+    "filename": "ensaantro21_entrega_w_17_12_2021.csv.csv.zip",
+    "status": 200,
+    "bytes": 1245549,
+    "sha256": "6e4c5e99a57789b12539888795b8fcf8ad34b1b78f75c58d2909f3a1a06eaf8b",
+    "portal": "https://ensanut.insp.mx/encuestas/ensanutcontinua2021/descargas.php",
+    "post_field": "ArchIdMDItQ29tcG9uZW50ZSBkZSBOVVRSSUNJw5NOLzAxLUN1ZXN0aW9uYXJpbyBkZSBhbnRyb3BvbWV0csOtYSB5IHRlbnNpw7NuIGFydGVyaWFsL2Vuc2FhbnRybzIxX2VudHJlZ2Ffd18xN18xMl8yMDIxLmNzdi5jc3Yuemlw",
+    "verified_signature": true
+  },
+  {
+    "year": 2021,
+    "filename": "ensaantro21_entrega_w_17_12_2021.Cuestionarios.pdf",
+    "status": 200,
+    "bytes": 344490,
+    "sha256": "a3be4b7ac6df99d0175487e44974816a2451780fbcb2598e6803cac377604c50",
+    "portal": "https://ensanut.insp.mx/encuestas/ensanutcontinua2021/descargas.php",
+    "post_field": "ArchIdMDItQ29tcG9uZW50ZSBkZSBOVVRSSUNJw5NOLzAxLUN1ZXN0aW9uYXJpbyBkZSBhbnRyb3BvbWV0csOtYSB5IHRlbnNpw7NuIGFydGVyaWFsL2Vuc2FhbnRybzIxX2VudHJlZ2Ffd18xN18xMl8yMDIxLkN1ZXN0aW9uYXJpb3MucGRm",
+    "verified_signature": true
+  },
+  {
+    "year": 2021,
+    "filename": "ensaantro21_entrega_w_17_12_2021.Catálogo.xlsx",
+    "status": 200,
+    "bytes": 259963,
+    "sha256": "e7273e2eef24bcffc8d25071942e772317862e697fa2ac86526ae343ba38432f",
+    "portal": "https://ensanut.insp.mx/encuestas/ensanutcontinua2021/descargas.php",
+    "post_field": "ArchIdMDItQ29tcG9uZW50ZSBkZSBOVVRSSUNJw5NOLzAxLUN1ZXN0aW9uYXJpbyBkZSBhbnRyb3BvbWV0csOtYSB5IHRlbnNpw7NuIGFydGVyaWFsL2Vuc2FhbnRybzIxX2VudHJlZ2Ffd18xN18xMl8yMDIxLkNhdMOhbG9nby54bHN4",
+    "verified_signature": true
+  },
+  {
+    "year": 2021,
+    "filename": "ensasangre21_entrega_w_integrada.csv.csv.zip",
+    "status": 200,
+    "bytes": 1017312,
+    "sha256": "53063c632a8b9bfca31c32acbb7882199f52ee048bc902fe106862fcdb485f1f",
+    "portal": "https://ensanut.insp.mx/encuestas/ensanutcontinua2021/descargas.php",
+    "post_field": "ArchIdMDItQ29tcG9uZW50ZSBkZSBOVVRSSUNJw5NOLzA1LUN1ZXN0aW9uYXJpbyBmb3JtYXRvIGRlIG11ZXN0cmFzIHNhbmd1w61uZWFzL2Vuc2FzYW5ncmUyMV9lbnRyZWdhX3dfaW50ZWdyYWRhLmNzdi5jc3Yuemlw",
+    "verified_signature": true
+  },
+  {
+    "year": 2021,
+    "filename": "ensasangre21_entrega_w_integrada.Cuestionarios.pdf",
+    "status": 200,
+    "bytes": 139471,
+    "sha256": "83bb70ccaad6436f592827e5d018d5151ebefd9bcb2409441ccee4d675eda8a2",
+    "portal": "https://ensanut.insp.mx/encuestas/ensanutcontinua2021/descargas.php",
+    "post_field": "ArchIdMDItQ29tcG9uZW50ZSBkZSBOVVRSSUNJw5NOLzA1LUN1ZXN0aW9uYXJpbyBmb3JtYXRvIGRlIG11ZXN0cmFzIHNhbmd1w61uZWFzL2Vuc2FzYW5ncmUyMV9lbnRyZWdhX3dfaW50ZWdyYWRhLkN1ZXN0aW9uYXJpb3MucGRm",
+    "verified_signature": true
+  },
+  {
+    "year": 2021,
+    "filename": "ensasangre21_entrega_w_integrada.Catálogo.xlsx",
+    "status": 200,
+    "bytes": 258098,
+    "sha256": "faf82058587622fe915b0cc9355d2638354a25430a798ef2fa91e25893388036",
+    "portal": "https://ensanut.insp.mx/encuestas/ensanutcontinua2021/descargas.php",
+    "post_field": "ArchIdMDItQ29tcG9uZW50ZSBkZSBOVVRSSUNJw5NOLzA1LUN1ZXN0aW9uYXJpbyBmb3JtYXRvIGRlIG11ZXN0cmFzIHNhbmd1w61uZWFzL2Vuc2FzYW5ncmUyMV9lbnRyZWdhX3dfaW50ZWdyYWRhLkNhdMOhbG9nby54bHN4",
+    "verified_signature": true
+  },
+  {
+    "year": 2022,
+    "filename": "ensaantro2022_entrega_w.csv.csv.zip",
+    "status": 200,
+    "bytes": 1080782,
+    "sha256": "ce1390dc67072bdca6eecf8615098064dc93399b59b8e86459dadc0d81e79be0",
+    "portal": "https://ensanut.insp.mx/encuestas/ensanutcontinua2022/descargas.php",
+    "post_field": "ArchIdMDItQ29tcG9uZW50ZSBkZSBOVVRSSUNJw5NOLzAxLUN1ZXN0aW9uYXJpbyBkZSBhbnRyb3BvbWV0csOtYSB5IHRlbnNpw7NuIGFydGVyaWFsL2Vuc2FhbnRybzIwMjJfZW50cmVnYV93LmNzdi5jc3Yuemlw",
+    "verified_signature": true
+  },
+  {
+    "year": 2022,
+    "filename": "ensaantro2022_entrega_w.Cuestionarios.pdf",
+    "status": 200,
+    "bytes": 315823,
+    "sha256": "399fd67e132dd179bc7f1971a1b7736f553905c9868878276c84112eda29f814",
+    "portal": "https://ensanut.insp.mx/encuestas/ensanutcontinua2022/descargas.php",
+    "post_field": "ArchIdMDItQ29tcG9uZW50ZSBkZSBOVVRSSUNJw5NOLzAxLUN1ZXN0aW9uYXJpbyBkZSBhbnRyb3BvbWV0csOtYSB5IHRlbnNpw7NuIGFydGVyaWFsL2Vuc2FhbnRybzIwMjJfZW50cmVnYV93LkN1ZXN0aW9uYXJpb3MucGRm",
+    "verified_signature": true
+  },
+  {
+    "year": 2022,
+    "filename": "ensaantro2022_entrega_w.Catálogo.xlsx",
+    "error": "HTTP Error 502: Bad Gateway"
+  },
+  {
+    "year": 2022,
+    "filename": "ENSANUT_2022_GLUCOSA.csv.csv.zip",
+    "status": 200,
+    "bytes": 183737,
+    "sha256": "ae94728d4c67e183bc0da276100ee40bf948beae1c895255d47d5e0c11ca8e72",
+    "portal": "https://ensanut.insp.mx/encuestas/ensanutcontinua2022/descargas.php",
+    "post_field": "ArchIdMDItQ29tcG9uZW50ZSBkZSBOVVRSSUNJw5NOLzA3LUN1ZXN0aW9uYXJpbyBmb3JtYXRvIGRlIG11ZXN0cmFzIHNhbmd1w61uZWFzLzAyLU11ZXN0cmFzIGRlIHNhbmdyZSBwYXJhIGdsdWNvc2EvRU5TQU5VVF8yMDIyX0dMVUNPU0EuY3N2LmNzdi56aXA=",
+    "verified_signature": true
+  },
+  {
+    "year": 2022,
+    "filename": "ENSANUT_2022_GLUCOSA.Catálogo.xlsx",
+    "status": 200,
+    "bytes": 126761,
+    "sha256": "d11d22c873f0f192de638ae0efb83ba61d76d88853a99d4c466ad95878cd8799",
+    "portal": "https://ensanut.insp.mx/encuestas/ensanutcontinua2022/descargas.php",
+    "post_field": "ArchIdMDItQ29tcG9uZW50ZSBkZSBOVVRSSUNJw5NOLzA3LUN1ZXN0aW9uYXJpbyBmb3JtYXRvIGRlIG11ZXN0cmFzIHNhbmd1w61uZWFzLzAyLU11ZXN0cmFzIGRlIHNhbmdyZSBwYXJhIGdsdWNvc2EvRU5TQU5VVF8yMDIyX0dMVUNPU0EuQ2F0w6Fsb2dvLnhsc3g=",
+    "verified_signature": true
+  },
+  {
+    "year": 2023,
+    "filename": "antropometria_hta_4mar24.csv.csv.zip",
+    "error": "HTTP Error 502: Bad Gateway"
+  },
+  {
+    "year": 2023,
+    "filename": "antropometria_hta_4mar24.Cuestionarios.pdf",
+    "status": 200,
+    "bytes": 234877,
+    "sha256": "f7df6fa9ad031e10e085c017096e2e9b124c1efbe6d3c557ddf0f5ebc1613e4e",
+    "portal": "https://ensanut.insp.mx/encuestas/ensanutcontinua2023/descargas.php",
+    "post_field": "ArchIdMDItQ29tcG9uZW50ZSBkZSBOVVRSSUNJw5NOLzAxLUN1ZXN0aW9uYXJpbyBkZSBhbnRyb3BvbWV0csOtYSB5IHRlbnNpw7NuIGFydGVyaWFsL2FudHJvcG9tZXRyaWFfaHRhXzRtYXIyNC5DdWVzdGlvbmFyaW9zLnBkZg==",
+    "verified_signature": true
+  },
+  {
+    "year": 2023,
+    "filename": "antropometria_hta_4mar24.Catálogo.xlsx",
+    "status": 200,
+    "bytes": 229504,
+    "sha256": "d17eafe56ba285a310446fa6a59f0116394bc308404143cad9727ffc57023ba4",
+    "portal": "https://ensanut.insp.mx/encuestas/ensanutcontinua2023/descargas.php",
+    "post_field": "ArchIdMDItQ29tcG9uZW50ZSBkZSBOVVRSSUNJw5NOLzAxLUN1ZXN0aW9uYXJpbyBkZSBhbnRyb3BvbWV0csOtYSB5IHRlbnNpw7NuIGFydGVyaWFsL2FudHJvcG9tZXRyaWFfaHRhXzRtYXIyNC5DYXTDoWxvZ28ueGxzeA==",
+    "verified_signature": true
+  },
+  {
+    "year": 2023,
+    "filename": "ENSANUT_2023_GLUCOSA.csv.csv.zip",
+    "status": 200,
+    "bytes": 165071,
+    "sha256": "c9832af9fb66ab8dbea7b71025ea0e1863809e789ad293268e0dc8b6ff97de95",
+    "portal": "https://ensanut.insp.mx/encuestas/ensanutcontinua2023/descargas.php",
+    "post_field": "ArchIdMDItQ29tcG9uZW50ZSBkZSBOVVRSSUNJw5NOLzA4LUN1ZXN0aW9uYXJpbyBmb3JtYXRvIGRlIG11ZXN0cmFzIHNhbmd1w61uZWFzLzItTXVlc3RyYXMgZGUgc2FuZ3JlIHBhcmEgZ2x1Y29zYS9FTlNBTlVUXzIwMjNfR0xVQ09TQS5jc3YuY3N2LnppcA==",
+    "verified_signature": true
+  },
+  {
+    "year": 2023,
+    "filename": "ENSANUT_2023_GLUCOSA.Catálogo.xlsx",
+    "error": "HTTP Error 502: Bad Gateway"
+  }
+]
