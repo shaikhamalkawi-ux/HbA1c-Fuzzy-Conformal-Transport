@@ -1,7 +1,7 @@
 /* Local aggregate-only dashboard regression test (no network/browser required). */
 const fs=require('fs'),vm=require('vm'),assert=require('assert');
 const p=__dirname+'/docs/';
-const html=fs.readFileSync(p+'index.html','utf8');
+const html=fs.readFileSync(p+'r02.html','utf8');
 const js=html.match(/<script>([\s\S]*?)<\/script>/)[1];
 const e={};
 for (const id of ['model','cycle','eps','weighting','cohortnote','cont-head','error','stats','coverage','ages','rows','fuzzy-panel','cut-rows','download']){

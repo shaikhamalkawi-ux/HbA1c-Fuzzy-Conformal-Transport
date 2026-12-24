@@ -1,0 +1,6 @@
+{
+  "splits": 200,
+  "scalar_containment_and_cancellation_checks": 25454400,
+  "metric_rows": 104000,
+  "joint_rows": 3200
+}

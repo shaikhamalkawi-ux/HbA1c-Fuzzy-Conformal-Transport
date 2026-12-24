@@ -58,3 +58,27 @@ To reproduce R02, after installing requirements:
     python -m http.server 8000 --directory docs
 
 Only aggregate sample summaries are reported. No clinical use, diagnostic thresholds, population inference, or nominal cross-survey coverage guarantee.
+
+## R03 — official ENSANUT linkage and joint measurement-stress audit (25 December 2026)
+
+R03 is the latest version; the earlier R01/R02 results and dashboard remain accessible at `docs/r02.html`. The Mexican target is **official INSP 2020**, not an additional independent Mexican cohort relative to R02. See the [official portal](https://ensanut.insp.mx/encuestas/ensanutcontinua2020/descargas.php) and method paper [Basto-Abreu et al.](https://doi.org/10.21149/12842).
+
+- All eight downloaded source CSV ZIPs, catalogs and questionnaires have a verified SHA-256 in `official_manifest.json`; the portal's actual form fields are retained for reproducibility. No participant data in this repository.
+- Exact blood/anthropometry composite key: FOLIO_I, FOLIO_INT, ID_INT; 2,235/2,373 blood records match one-to-one, all agree on age and sex. 138 unmatched; no imputation. The separately inspected adult vaccination/tobacco file overlaps only one exact participant key and does not enter the model. Primary target 2,120 (838/955/327 by age); relaxed replicate sensitivity 2,138. Documented fasting san04: 8–18 h, median 11. BMI from replicate means in kg and cm/m; excludes published missing measurement codes and discrepancies >=0.4 kg or >=1 cm (third readings not released). Reported pregnancy or unknown physiology excluded; blank is not proof of nonpregnancy. No additional BMI trimming.
+- Identical source fitting/calibration splits (NHANES 2017–18, n=2,219), identical Mexican rows; compare common (age, glucose, TG), full (+BMI), and extended (+fasting hours). All source parameters frozen; no target-label fit.
+- At hypothetical ±5% glucose stress, full nominal Mondrian vs partition hull: continuum coverage **76.57% → 85.24%**; min age coverage **70.52% → 79.81%**; width 1.496 → 1.788; interval score 3.066 → 2.932. Full global envelope overall 87.53%, min age 78.36%, width 1.821 and score 3.596. The common hull (85.66%) marginally outperforms the full (85.24%) and extended (85.26%) hulls on these matched rows. BMI addition does not improve mean point MAE (paired +0.0015 pp); fasting hours further changes MAE +0.0003 pp. Negative findings retained.
+- New rectangular-support theorem: for independent reciprocal forward measurement-error supports in BMI and TG, separable affine extrema yield a joint hull; the exact intersection over all admissible joint reports equals the glucose-only intersection, while report-wise width grows. At ±5% glucose, ±2% BMI, ±5% TG, full joint hull coverage stays 85.24%, extra width 0.0096 pp. Unpropagated Mondrian contracts to 76.12%. This identity is deterministic and does not guarantee clinical validity or coverage under shift.
+- Replicate-relaxed full hull 85.25% vs primary 85.24%; descriptive blood-weighted primary 86.10%; no population inference. Serum vs plasma and rounded fasting hours remain comparability limitations.
+- 200 splits, 104,000 split summaries, 3,200 joint split summaries, 25,454,400 executed scalar inclusion/cancellation checks; independent corner-oracle, nominal-shrink, sign and boundary tests. Results and app expose aggregate records only, not personal health information. No clinical use.
+
+Reproduction (Python 3.10+):
+
+    python -m pip install -r requirements.txt
+    python download_data.py --cache cache_nhanes --manifest cache_nhanes_manifest.json
+    python download_ensanut.py --cache cache_ensanut
+    python -m unittest discover -s . -p 'test_*.py'
+    python official_audit.py --nhanes-cache cache_nhanes --ensanut-cache cache_ensanut --out results_r03 --splits 200
+    node test_dashboard_r03.js
+    python -m http.server 8000 --directory docs
+
+The manifest is byte-pinned and fail-closed; original dataset source terms remain applicable. Original software CC0. Public app: https://shaikhamalkawi-ux.github.io/HbA1c-Fuzzy-Conformal-Transport/
