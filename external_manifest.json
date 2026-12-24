@@ -1,0 +1,47 @@
+[
+  {
+    "year": 2020,
+    "url": "https://raw.githubusercontent.com/Z3Pineda/ensanut-explorer/f4c2946415056087ca1b85e9ebf6a9e847fc9071/docs/data/bio/2020/data.csv",
+    "git_blob_sha1": "b3cfe54dac50be079163858d9db6596631c467f7",
+    "sha256": "bdcc48aa8a4d07eaa2b40f1756379e242468c506886b4db607c4887e0fdd080e",
+    "bytes": 206938,
+    "raw_rows": 2373,
+    "duplicate_id": 0,
+    "nonnumeric_or_missing": {
+      "RIDAGEYR": 0,
+      "LBXGLU": 26,
+      "LBXTR": 26,
+      "LBXGH": 15
+    },
+    "age_min": 20.0,
+    "age_max": 95.0,
+    "status": "ACCEPTED",
+    "eligible": 2332,
+    "excluded": 41,
+    "age_topcoded": 45,
+    "age_groups": [
+      915,
+      1044,
+      373
+    ]
+  },
+  {
+    "year": 2023,
+    "url": "https://raw.githubusercontent.com/Z3Pineda/ensanut-explorer/f4c2946415056087ca1b85e9ebf6a9e847fc9071/docs/data/bio/2023/data.csv",
+    "git_blob_sha1": "80ac6d47111ceb229922878710e44fbae73cb33c",
+    "sha256": "ac530e6328ad9ef7e2c659134a59293d4dba821e90365d0e8dac907ef9041338",
+    "bytes": 254736,
+    "raw_rows": 4821,
+    "duplicate_id": 0,
+    "nonnumeric_or_missing": {
+      "RIDAGEYR": 0,
+      "LBXGLU": 3260,
+      "LBXTR": 3260,
+      "LBXGH": 3280
+    },
+    "age_min": 1.0,
+    "age_max": 2.0,
+    "status": "REJECTED",
+    "reason": "Released Edad field only 1/2, incompatible with adult age in years"
+  }
+]

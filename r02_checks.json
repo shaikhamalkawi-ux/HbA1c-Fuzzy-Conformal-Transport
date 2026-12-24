@@ -1,0 +1,6 @@
+{
+  "source_splits": 200,
+  "record_scenario_and_continuum_containment_checks": 32428800,
+  "split_metric_rows": 64000,
+  "external_eligible": 2332
+}
