@@ -1,6 +1,14 @@
+# R06 — Measurement-anchored HbA1c report certification
+
+**Latest (26 December 2026):** [R06 research and reproducibility notes](r06/README.md) · [R06 live evidence explorer](https://shaikhamalkawi-ux.github.io/HbA1c-Fuzzy-Conformal-Transport/) · [R05 archived explorer](https://shaikhamalkawi-ux.github.io/HbA1c-Fuzzy-Conformal-Transport/r05.html).
+
+R06 adds genuine paired glucose measurements, six historical US waves and a selected Chile cohort, two source-trained nonlinear ensembles, and reduced-panel secondary transport checks. Across 11 complete-panel target waves there are 33,774 wave records (not unique individuals). The Chile paired analysis has 1,179 observations. Coverage, interval width, calibration limitations and negative findings are reported together. Research-only; not a clinical tool.
+
+---
+
 # R05 — Exact continuous-report certification for HbA1c
 
-**Latest (25 December 2026):** four official target waves, 18,978 target records, 6 frozen predictors, 200 source splits. [R05 dashboard](https://shaikhamalkawi-ux.github.io/HbA1c-Fuzzy-Conformal-Transport/) · [R05 protocol](R05_PROTOCOL.md) · [source provenance](source_provenance_r05.md). Prior release history follows.
+**R05 (25 December 2026):** four official target waves, 18,978 target records, 6 frozen predictors, 200 source splits. [R05 dashboard](https://shaikhamalkawi-ux.github.io/HbA1c-Fuzzy-Conformal-Transport/r05.html) · [R05 protocol](R05_PROTOCOL.md) · [source provenance](source_provenance_r05.md). Prior release history follows.
 
 At 5% hypothetical report stress, unweighted exact hull coverage (A5 / S5 / Tree CQR): MX 2018–19 84.46 / 82.22 / 85.80%; MX 2020 85.26 / 88.44 / 90.75%; MX 2021 83.76 / 88.18 / 89.91%; US 2021–23 91.20 / 90.59 / 91.96%. S5 did not universally improve coverage. US conditional design-based S5−A5 coverage difference: −0.53 pp (95% CI −1.35, +0.30); age 65+ −1.50 pp (−2.55, −0.44). Tree CQR has greater observed coverage and min wave×age than the comparators, but not universally better interval score or MAE. The 200 source splits overlap; these are not independent statistical trials. All hull intersections nonempty by construction. The data and dashboard are aggregate research only; no clinical decisions.
 
