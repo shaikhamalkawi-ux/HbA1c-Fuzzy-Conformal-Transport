@@ -1,0 +1,34 @@
+{
+  "design_point_readback_max_error": 0.0,
+  "design_pair_readback_max_error": 1.0000001243737344e-09,
+  "aggregate_rows": 1632,
+  "split_rows": 326400,
+  "same_200_seeds_per_cell": true,
+  "aggregate_max_absolute_errors": {
+    "n": 0.0,
+    "coverage_continuum": 5.019999971267453e-10,
+    "coverage_all3": 5.019999971267453e-10,
+    "coverage_zero": 5.019999971267453e-10,
+    "mean_width": 5.299998218077917e-10,
+    "mean_interval_score": 5.350004883553083e-10,
+    "empty_intersection": 4.984495000179712e-10,
+    "mae": 4.989999524696032e-10,
+    "rmse": 4.900000405427818e-10
+  },
+  "baseline_matched_split_rows": 105600,
+  "baseline_max_abs_errors": {
+    "coverage_continuum": 4.999722857945699e-11,
+    "coverage_all3": 4.999922698090131e-11,
+    "coverage_zero": 4.999922698090131e-11,
+    "mean_width": 0.0005171063988838043,
+    "mean_interval_score": 0.0005171068681080193
+  },
+  "baseline_differences_above_1e7": {
+    "coverage_continuum": 0,
+    "coverage_all3": 0,
+    "coverage_zero": 0,
+    "mean_width": 900,
+    "mean_interval_score": 900
+  },
+  "all_hull_intersections_nonempty": true
+}

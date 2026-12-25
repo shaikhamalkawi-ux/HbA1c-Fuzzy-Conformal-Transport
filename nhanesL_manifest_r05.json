@@ -1,0 +1,38 @@
+[
+  {
+    "file": "BMX_L.xpt",
+    "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/BMX_L.xpt",
+    "bytes": 1563200,
+    "sha256": "44440c416d9ad709e8b1708a5975378ab4d5b18edc39eb5015c2ae7186500170"
+  },
+  {
+    "file": "DEMO_L.xpt",
+    "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/DEMO_L.xpt",
+    "bytes": 2582160,
+    "sha256": "ca4374a158b493b8b0163e1388da21d57a18d1b9cecff2aa4e2fa2bec494fe23"
+  },
+  {
+    "file": "FASTQX_L.xpt",
+    "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/FASTQX_L.xpt",
+    "bytes": 1330000,
+    "sha256": "e687d7ed729e81b256dbf911c9737883d948c1441079b012741d8ea3b115be6b"
+  },
+  {
+    "file": "GHB_L.xpt",
+    "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/GHB_L.xpt",
+    "bytes": 174000,
+    "sha256": "67aee0353160e2392dc0a33bece99b90764a630c76d82415ac4639105ad9dd03"
+  },
+  {
+    "file": "GLU_L.xpt",
+    "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/GLU_L.xpt",
+    "bytes": 129200,
+    "sha256": "70f773ab37e3d8485341f32137e280e05b9279e5fe9b6f0362e4052d8fe9a201"
+  },
+  {
+    "file": "TRIGLY_L.xpt",
+    "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/TRIGLY_L.xpt",
+    "bytes": 321840,
+    "sha256": "77679864c33b98d9b6db528f3a0ac0a15ea34bde9731c04d23bc9801277975f4"
+  }
+]

@@ -1,3 +1,9 @@
+# R05 — Exact continuous-report certification for HbA1c
+
+**Latest (25 December 2026):** four official target waves, 18,978 target records, 6 frozen predictors, 200 source splits. [R05 dashboard](https://shaikhamalkawi-ux.github.io/HbA1c-Fuzzy-Conformal-Transport/) · [R05 protocol](R05_PROTOCOL.md) · [source provenance](source_provenance_r05.md). Prior release history follows.
+
+At 5% hypothetical report stress, unweighted exact hull coverage (A5 / S5 / Tree CQR): MX 2018–19 84.46 / 82.22 / 85.80%; MX 2020 85.26 / 88.44 / 90.75%; MX 2021 83.76 / 88.18 / 89.91%; US 2021–23 91.20 / 90.59 / 91.96%. S5 did not universally improve coverage. US conditional design-based S5−A5 coverage difference: −0.53 pp (95% CI −1.35, +0.30); age 65+ −1.50 pp (−2.55, −0.44). Tree CQR has greater observed coverage and min wave×age than the comparators, but not universally better interval score or MAE. The 200 source splits overlap; these are not independent statistical trials. All hull intersections nonempty by construction. The data and dashboard are aggregate research only; no clinical decisions.
+
 # Partition-aware fuzzy envelopes for conformal HbA1c prediction
 
 Research software and aggregate NHANES reliability results, R01 (2026-12-25). This is an inspectable extension of the published Bioengineering study, not a clinical prediction service or a peer-reviewed result from the new conference paper.
@@ -106,3 +112,23 @@ The manifest is byte-pinned and fail-closed; original dataset source terms remai
     python -m http.server 8000 --directory docs
 
 The R04 application exposes 2 waves × 4 models × 4 stress levels × 2 weighting choices, paired matched comparison, age coverage, worst-wave endpoint and CSV export. Source manifests and aggregate tables are public; no participant microdata, participant identifiers or individual predictions are redistributed. The official-file archive is stored separately by the project. Code CC0; source data retain their own terms. Not for clinical prediction or diagnosis.
+
+## R05 — four-wave tree/GAM continuous-report and survey-design audit (25 December 2026)
+
+**Current release: R05.** Previous R01–R04 are retained; R04 dashboard is `docs/r04.html`. New paper: *Exact Continuous-Report Certification for Nonlinear and Tree-Conformal HbA1c Models: A Four-Wave Transport Audit*. This is a research draft, not a peer-reviewed new paper or clinical application.
+
+R05 prospectively fixes an analysis contract **within this retrospective run** (`R05_PROTOCOL.md`) before computing the new target metrics. Adds official ENSANUT 2018–19 (11,911 adult records, exact four-field key, age/sex agreement) and full-food-fast NHANES 2021–23 (2,808 adult records, CDC TG backward bridge). The US L cycle was previously examined in the foundation and early project versions: temporal re-test, not untouched external validation. All six models use the original 200 age-stratified NHANES 2017–18 splits (2,219 source); same eligible target records across each model. R04 Mexican cohorts remain 2,120 and 2,139. Official source hashes in the three existing source manifests and the two new manifests. Clinical input use is deliberately absent.
+
+Four R04 predictors plus **GAM** (unconstrained penalized piecewise-linear additive predictor, fixed slopes/hinges, ridge .5) and **tree-CQR** (depth-5 squared-error tree, at least 40 training cases per leaf, fit-set empirical .05/.95 quantiles, median point, source calibration CQR correction per glucose bin). New finite exact certificate enumerates nonempty leaf×calibration cells, report events, exact threshold values and one-sided regimes; piecewise-affine GAM additionally checks lower/upper candidate-line crossings. Nominal intersection can be empty; propagated hull includes clean reference interval under the stipulated support contract. Not a clinical guarantee, not a claim actual laboratory errors equal ±2/5/10%. The exact computation uses real-arithmetic event derivation implemented in floating point, verified with independent rational oracle and numerical tests; not arbitrary-precision interval arithmetic.
+
+For NHANES L we use official WTSAF2YR, SDMVSTRA, SDMVPSU, full positive fasting-weight PSU frame and ratio Taylor variance of **split-averaged target response**, including paired S5 vs A5. Zero XPORT weights represented by tiny positive parser artifacts are normalized to exactly 0; CDC codebook confirms 635 zero weights. Mexico weights descriptive only. Stress, wave, group, weighting and model selectors use aggregate data. No raw health records or individual predictions published.
+
+Reproduce (Python 3.12, pinned dependencies):
+
+    python -m pip install -r requirements-r05-lock.txt
+    python download_r05.py --root cache_r05
+    python -m unittest discover -p 'test_*.py'
+    OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python audit_r05.py --nhanesJ cache_r05/nhanesJ --nhanesL cache_r05/nhanesL --ensanut2018 cache_r05/ensanut2018 --ensanut2020 cache_r05/ensanut2020 --ensanut2021 cache_r05/ensanut2021 --out results_r05 --splits 200 --workers 1
+    python -m http.server 8000 --directory docs
+
+Public origin: [CDC NHANES 2021–23 laboratory components](https://wwwn.cdc.gov/nchs/nhanes/Search/DataPage.aspx?Component=Laboratory&Cycle=2021-2023), [INSP ENSANUT 2018–19](https://ensanut.insp.mx/encuestas/ensanut2018/descargas.php), [CDC TG bridge](https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/TRIGLY_L.htm), [variance guidance](https://wwwn.cdc.gov/nchs/nhanes/tutorials/varianceestimation.aspx). Original code CC0; data retain source terms and are not redistributed in this repository.

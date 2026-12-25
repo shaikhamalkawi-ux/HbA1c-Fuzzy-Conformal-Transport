@@ -1,0 +1,44 @@
+[
+  {
+    "filename": "CN_ANTROPOMETRIA.csv.csv.zip",
+    "portal": "https://ensanut.insp.mx/encuestas/ensanut2018/descargas.php",
+    "post_field": "ArchIdMDItQ29tcG9uZW50ZSBkZSBOVVRSSUNJw5NOLzAxLUN1ZXN0aW9uYXJpbyBkZSBhbnRyb3BvbWV0csOtYSB5IHRlbnNpw7NuIGFydGVyaWFsL0NOX0FOVFJPUE9NRVRSSUEuY3N2LmNzdi56aXA=",
+    "bytes": 1218701,
+    "sha256": "7bc6bab8c2cbfa6952c3e301713f925fbd508a23c1085cf571be87f48f3d29bc"
+  },
+  {
+    "filename": "CN_ANTROPOMETRIA.Cuestionarios.pdf",
+    "portal": "https://ensanut.insp.mx/encuestas/ensanut2018/descargas.php",
+    "post_field": "ArchIdMDItQ29tcG9uZW50ZSBkZSBOVVRSSUNJw5NOLzAxLUN1ZXN0aW9uYXJpbyBkZSBhbnRyb3BvbWV0csOtYSB5IHRlbnNpw7NuIGFydGVyaWFsL0NOX0FOVFJPUE9NRVRSSUEuQ3Vlc3Rpb25hcmlvcy5wZGY=",
+    "bytes": 870376,
+    "sha256": "54a651dc5765920ea110b0966e30e57fc4d59a388625f728c810c7df053cbf29"
+  },
+  {
+    "filename": "CN_ANTROPOMETRIA.Cat\u00e1logo.xlsx",
+    "portal": "https://ensanut.insp.mx/encuestas/ensanut2018/descargas.php",
+    "post_field": "ArchIdMDItQ29tcG9uZW50ZSBkZSBOVVRSSUNJw5NOLzAxLUN1ZXN0aW9uYXJpbyBkZSBhbnRyb3BvbWV0csOtYSB5IHRlbnNpw7NuIGFydGVyaWFsL0NOX0FOVFJPUE9NRVRSSUEuQ2F0w6Fsb2dvLnhsc3g=",
+    "bytes": 355143,
+    "sha256": "f6b949c2b93a2ba383079d5392c1dc45b8e06d4f1fb2763e6c8b99d02f227d62"
+  },
+  {
+    "filename": "ensanut_2018_formato_muestras_sanguineas.Cuestionarios.pdf",
+    "portal": "https://ensanut.insp.mx/encuestas/ensanut2018/descargas.php",
+    "post_field": "ArchIdMDItQ29tcG9uZW50ZSBkZSBOVVRSSUNJw5NOLzA2LUN1ZXN0aW9uYXJpbyAgZm9ybWF0byBkZSBtdWVzdHJhcyBzYW5ndcOtbmVhcy9lbnNhbnV0XzIwMThfZm9ybWF0b19tdWVzdHJhc19zYW5ndWluZWFzLkN1ZXN0aW9uYXJpb3MucGRm",
+    "bytes": 846967,
+    "sha256": "3ffc2531b7f6183b81ab9b538a01fc5552ff258c2a4a66d1ab02e916150f378c"
+  },
+  {
+    "filename": "DetBioCronicosAdultos.csv.csv.zip",
+    "portal": "https://ensanut.insp.mx/encuestas/ensanut2018/descargas.php",
+    "post_field": "ArchIdMDItQ29tcG9uZW50ZSBkZSBOVVRSSUNJw5NOLzA2LUN1ZXN0aW9uYXJpbyAgZm9ybWF0byBkZSBtdWVzdHJhcyBzYW5ndcOtbmVhcy8wMS1QYWRlY2ltaWVudG9zIGNyw7NuaWNvcyBlbiBhZHVsdG9zL0RldEJpb0Nyb25pY29zQWR1bHRvcy5jc3YuY3N2LnppcA==",
+    "bytes": 1264138,
+    "sha256": "852b7352c7b714fd0b757edae4471bb12ca0f882413b5675c25ea26b98d3608f"
+  },
+  {
+    "filename": "DetBioCronicosAdultos.Cat\u00e1logo.xlsx",
+    "portal": "https://ensanut.insp.mx/encuestas/ensanut2018/descargas.php",
+    "post_field": "ArchIdMDItQ29tcG9uZW50ZSBkZSBOVVRSSUNJw5NOLzA2LUN1ZXN0aW9uYXJpbyAgZm9ybWF0byBkZSBtdWVzdHJhcyBzYW5ndcOtbmVhcy8wMS1QYWRlY2ltaWVudG9zIGNyw7NuaWNvcyBlbiBhZHVsdG9zL0RldEJpb0Nyb25pY29zQWR1bHRvcy5DYXTDoWxvZ28ueGxzeA==",
+    "bytes": 353335,
+    "sha256": "e8811ae9437c7869200b027385c858d41837d4f24a6a4fab630837385ab4b010"
+  }
+]

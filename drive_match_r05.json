@@ -1,0 +1,65 @@
+[
+  {
+    "component": "DEMO",
+    "cdc_rows": 11933,
+    "drive_rows": 11933,
+    "matched": 11933,
+    "missing_in_drive": 0,
+    "extra_in_drive": 0,
+    "mismatch": {
+      "RIDAGEYR": 0,
+      "SDMVSTRA": 0,
+      "SDMVPSU": 0
+    },
+    "drive_sha256": "a01f733e8c840f2b5a2370cf43b29a40c7df5ff6783d0a90ae661a98f8afa1d5"
+  },
+  {
+    "component": "BMX",
+    "cdc_rows": 8860,
+    "drive_rows": 8860,
+    "matched": 8860,
+    "missing_in_drive": 0,
+    "extra_in_drive": 0,
+    "mismatch": {
+      "BMXBMI": 0
+    },
+    "drive_sha256": "6361c2e747f1376a52185e9cf467155d7d254a1a14b53e90bbc568a15a71d2dc"
+  },
+  {
+    "component": "GLU",
+    "cdc_rows": 3996,
+    "drive_rows": 3996,
+    "matched": 3996,
+    "missing_in_drive": 0,
+    "extra_in_drive": 0,
+    "mismatch": {
+      "LBXGLU": 0,
+      "WTSAF2YR": 0
+    },
+    "drive_sha256": "ed95349e01454c9f50b6cab95a2c6108bb283be8d63b5be73178f67cbbcc7306"
+  },
+  {
+    "component": "GHB",
+    "cdc_rows": 7199,
+    "drive_rows": 7199,
+    "matched": 7199,
+    "missing_in_drive": 0,
+    "extra_in_drive": 0,
+    "mismatch": {
+      "LBXGH": 0
+    },
+    "drive_sha256": "097156ddde966f6e6ecb0d5b68a04bffdcca8f32e9636e9269e32ceb517688c4"
+  },
+  {
+    "component": "TRIGLY",
+    "cdc_rows": 3996,
+    "drive_rows": 3996,
+    "matched": 3996,
+    "missing_in_drive": 0,
+    "extra_in_drive": 0,
+    "mismatch": {
+      "LBXTLG": 0
+    },
+    "drive_sha256": "d4c73712e7d572f75ad9946ee564879bfb9b8bcf20adbb5e2f168263e370ec23"
+  }
+]

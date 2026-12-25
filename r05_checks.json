@@ -1,0 +1,10 @@
+{
+  "splits": 200,
+  "models": 6,
+  "waves": 4,
+  "records": 18978,
+  "split_metric_rows": 326400,
+  "scalar_inclusion_checks": 755712000,
+  "elapsed_seconds": 1121.9,
+  "survey_design_rows": 680
+}

@@ -1,5 +1,5 @@
 const fs=require('fs'),vm=require('vm'),assert=require('assert');
-const p=__dirname+'/docs/',html=fs.readFileSync(p+'index.html','utf8'),js=html.match(/<script>([\s\S]*?)<\/script>/)[1];
+const p=__dirname+'/docs/',html=fs.readFileSync(p+'r04.html','utf8'),js=html.match(/<script>([\s\S]*?)<\/script>/)[1];
 const dom={},events={};for(const id of ['wave','model','eps','weight','stats','chart','ages','rows','joint','compare','download','error','cohort'])dom[id]={value:'',innerHTML:'',textContent:'',addEventListener(event,f){events[id+':'+event]=f}};
 dom.wave.value='ENSANUT-2021';dom.model.value='affine_fasting';dom.eps.value='.05';dom.weight.value='unweighted';let downloads=0;
 const sandbox={console,document:{getElementById:id=>dom[id],createElement:()=>({click(){downloads++}})},fetch:async path=>({ok:true,text:async()=>fs.readFileSync(p+path,'utf8')}),Blob,URL};vm.createContext(sandbox);vm.runInContext(js,sandbox);
