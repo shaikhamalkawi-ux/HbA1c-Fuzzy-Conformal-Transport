@@ -1,0 +1,22 @@
+{
+  "completed_seeds": 200,
+  "new_full_records": 14796,
+  "pair_rows": 1179,
+  "models": [
+    "affine_full",
+    "affine_fasting",
+    "log_fasting",
+    "spline_fasting",
+    "gam_fasting",
+    "tree_cqr",
+    "qrf5",
+    "boost5"
+  ],
+  "fit_source_only": true,
+  "R05_target_results_not_rerun": true,
+  "elapsed_seconds": 380.9439744949341,
+  "transport_rows": 190400,
+  "paired_rows": 108800,
+  "reduced_rows": 2000,
+  "design_rows": 624
+}

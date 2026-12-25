@@ -1,0 +1,6 @@
+{
+  "independent_interval_endpoint_checks": 1248,
+  "library_observed_row_routing_checks": 360,
+  "failures": 0,
+  "scope": "exact step hull compared to independent clipped-cell midpoint/endpoint enumeration; continuous legacy hull compared to dense grid containment (not exact proof); first seed and 24 actual Chile rows; no participant outputs"
+}

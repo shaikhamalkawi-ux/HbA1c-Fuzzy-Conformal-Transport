@@ -1,0 +1,154 @@
+{
+  "nhanes3": {
+    "first_lab_rows": 29314,
+    "repeat_lab_rows": 2596,
+    "repeat_exam_rows": 2596,
+    "repeat_linked_to_original": 2596,
+    "repeat_exam_linked": 2596,
+    "first_reference_plasma_positive": 15877,
+    "first_serum_positive": 18719,
+    "second_reference_plasma_positive": 1259,
+    "second_serum_positive": 2150,
+    "same_visit_adult_fasting_reference_serum_first": {
+      "n": 9416,
+      "denominator": "first/reference measurement",
+      "signed_median_pct": -1.7716604085048993,
+      "median_abs_rel_pct": 4.124860646599782,
+      "p90_abs_rel_pct": 10.741028343224796,
+      "p95_abs_rel_pct": 13.701476845235167,
+      "within_2pct": 25.711554800339847,
+      "within_5pct": 58.8678844519966,
+      "within_10pct": 88.02039082412915
+    },
+    "same_visit_adult_fasting_reference_serum_repeat": {
+      "n": 793,
+      "denominator": "first/reference measurement",
+      "signed_median_pct": -1.6000000000000014,
+      "median_abs_rel_pct": 3.8374717832957206,
+      "p90_abs_rel_pct": 10.045197927186635,
+      "p95_abs_rel_pct": 12.592234695495275,
+      "within_2pct": 26.10340479192938,
+      "within_5pct": 61.66456494325347,
+      "within_10pct": 89.78562421185372
+    },
+    "repeat_visit_adult_fasting_reference_plasma": {
+      "n": 734,
+      "denominator": "first/reference measurement",
+      "signed_median_pct": -0.1170568561872809,
+      "median_abs_rel_pct": 4.75235929605613,
+      "p90_abs_rel_pct": 13.051285263839297,
+      "p95_abs_rel_pct": 17.275757522095162,
+      "within_2pct": 20.29972752043597,
+      "within_5pct": 52.86103542234333,
+      "within_10pct": 82.42506811989101,
+      "days_median": 16.0,
+      "days_min": 3.0,
+      "days_max": 48.0
+    },
+    "repeat_exam_complete_positive_panel_provisional": 739,
+    "parser_columns": {
+      "first": {
+        "SEQN": [
+          0,
+          5
+        ],
+        "HSAGEIR": [
+          15,
+          17
+        ],
+        "HSAGEU": [
+          17,
+          18
+        ],
+        "PHPFAST": [
+          1262,
+          1267
+        ],
+        "TGP": [
+          1605,
+          1609
+        ],
+        "SGP": [
+          1757,
+          1760
+        ],
+        "GHP": [
+          1860,
+          1864
+        ],
+        "G1P": [
+          1865,
+          1870
+        ]
+      },
+      "second": {
+        "SEQN": [
+          0,
+          5
+        ],
+        "MXPRDAYS": [
+          8,
+          10
+        ],
+        "PHRFAST": [
+          27,
+          32
+        ],
+        "TGR": [
+          357,
+          361
+        ],
+        "SGR": [
+          498,
+          501
+        ],
+        "GHR": [
+          589,
+          593
+        ],
+        "G1R": [
+          594,
+          599
+        ]
+      },
+      "exam": {
+        "SEQN": [
+          0,
+          5
+        ],
+        "BMRBMI": [
+          283,
+          287
+        ]
+      }
+    }
+  },
+  "finland": {
+    "rows": 1302,
+    "persons": 74,
+    "centres": 5,
+    "methods": 11,
+    "methods_same_central_lab_fasting_mailed_vs_frozen": {
+      "n": 73,
+      "denominator": "first/reference measurement",
+      "signed_median_pct": -0.37037037037037646,
+      "median_abs_rel_pct": 2.083333333333348,
+      "p90_abs_rel_pct": 5.3582941394070716,
+      "p95_abs_rel_pct": 6.329847672990072,
+      "within_2pct": 45.20547945205479,
+      "within_5pct": 87.67123287671232,
+      "within_10pct": 98.63013698630137
+    },
+    "methods_same_central_lab_all_timepoints_descriptive": {
+      "n": 289,
+      "denominator": "first/reference measurement",
+      "signed_median_pct": -0.09389671361501595,
+      "median_abs_rel_pct": 2.3648648648648574,
+      "p90_abs_rel_pct": 5.695299608517994,
+      "p95_abs_rel_pct": 6.905335619895013,
+      "within_2pct": 41.86851211072664,
+      "within_5pct": 84.42906574394463,
+      "within_10pct": 98.26989619377161
+    }
+  }
+}

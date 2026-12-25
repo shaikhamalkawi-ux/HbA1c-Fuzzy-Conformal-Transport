@@ -1,0 +1,40 @@
+{
+  "transport": {
+    "cells": 952,
+    "split_rows": 190400,
+    "aggregate_max_error": 5.35000022061638e-09,
+    "seeds_per_cell": 200
+  },
+  "paired": {
+    "cells": 544,
+    "split_rows": 108800,
+    "aggregate_max_error": 5.500000010982831e-09,
+    "seeds_per_cell": 200
+  },
+  "china": {
+    "cells": 10,
+    "split_rows": 2000,
+    "aggregate_max_error": 4.800000041882413e-08,
+    "seeds_per_cell": 200
+  },
+  "secondary": {
+    "cells": 15,
+    "split_rows": 3000,
+    "aggregate_max_error": 1.7763568394002505e-15,
+    "seeds_per_cell": 200
+  },
+  "new_ensembles_prior": {
+    "cells": 64,
+    "split_rows": 12800,
+    "aggregate_max_error": 4.440892098500626e-16,
+    "seeds_per_cell": 200
+  },
+  "paired_union_bound_checks": 96000,
+  "design_readback_max_error": 1.0000000161269895e-08,
+  "R05_archived_results": {
+    "aggregate_rows": 1632,
+    "split_rows": 326400,
+    "sha256": "f47a6d692af74dae4e7208473c609a20cdb9a8f5227494123c86ddf50d54acb6",
+    "status": "retained, not recomputed"
+  }
+}

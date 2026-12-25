@@ -1,0 +1,59 @@
+{
+  "source_n": 2219,
+  "historical": {
+    "US-2005-2006": {
+      "n": 1917,
+      "pregnancy_yes": 144,
+      "strata": 15,
+      "PSUs": 30,
+      "weight_frame": 2870,
+      "raw_released_lab_scale": true
+    },
+    "US-2007-2008": {
+      "n": 2301,
+      "pregnancy_yes": 22,
+      "strata": 16,
+      "PSUs": 32,
+      "weight_frame": 2800,
+      "raw_released_lab_scale": true
+    },
+    "US-2009-2010": {
+      "n": 2564,
+      "pregnancy_yes": 28,
+      "strata": 15,
+      "PSUs": 31,
+      "weight_frame": 3185,
+      "raw_released_lab_scale": true
+    },
+    "US-2011-2012": {
+      "n": 2255,
+      "pregnancy_yes": 20,
+      "strata": 14,
+      "PSUs": 31,
+      "weight_frame": 2842,
+      "raw_released_lab_scale": true
+    },
+    "US-2013-2014": {
+      "n": 2342,
+      "pregnancy_yes": 20,
+      "strata": 15,
+      "PSUs": 30,
+      "weight_frame": 2927,
+      "raw_released_lab_scale": true
+    },
+    "US-2015-2016": {
+      "n": 2235,
+      "pregnancy_yes": 23,
+      "strata": 15,
+      "PSUs": 30,
+      "weight_frame": 2743,
+      "raw_released_lab_scale": true
+    }
+  },
+  "Chile": 1182,
+  "Chile_pairs": 1179,
+  "China_BACE2": 295,
+  "records_new_full": 14796,
+  "source_hashes_verified": true,
+  "historical_lab_scales": "as released, no unverified bridge; assay-era heterogeneity sensitivity, not assay equivalence"
+}

@@ -1,0 +1,1318 @@
+{
+  "historical": [
+    {
+      "file": "nhanes/2005/DEMO_D.xpt",
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2005/DataFiles/DEMO_D.xpt",
+      "status": 200,
+      "bytes": 3566560,
+      "sha256": "bf9cc79cce501b2fbe5aa8d5b403b618548d02d4aefeb528335cdd9f4c40a3af"
+    },
+    {
+      "file": "nhanes/2005/DEMO_D.htm",
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2005/DataFiles/DEMO_D.htm",
+      "status": 200,
+      "bytes": 147978,
+      "sha256": "0aec18aba7676aa3ade3d925763c6852e9e2d85c6dadc90bdbe062723d5c60ee"
+    },
+    {
+      "file": "nhanes/2005/BMX_D.xpt",
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2005/DataFiles/BMX_D.xpt",
+      "status": 200,
+      "bytes": 2153760,
+      "sha256": "a52909be94cf825ba8a65477a9528603576fd5fbf3abadd72549a3f15c88566e"
+    },
+    {
+      "file": "nhanes/2005/BMX_D.htm",
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2005/DataFiles/BMX_D.htm",
+      "status": 200,
+      "bytes": 64972,
+      "sha256": "ebfb8db78397d2388cffac16eae368f6f36fa159fce54f74d6ebdd0b8dce07ac"
+    },
+    {
+      "file": "nhanes/2005/GLU_D.xpt",
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2005/DataFiles/GLU_D.xpt",
+      "status": 200,
+      "bytes": 216400,
+      "sha256": "7ddfb26f4fc8a1e33a5b0bf8ed3371d0fc95da3dddc7b6a8de8dd6148bd73c17"
+    },
+    {
+      "file": "nhanes/2005/GLU_D.htm",
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2005/DataFiles/GLU_D.htm",
+      "status": 200,
+      "bytes": 26619,
+      "sha256": "48d66e7c3c84548f5f01bd533db15872c90b6031f890712a40d11ea6ff6c7787"
+    },
+    {
+      "file": "nhanes/2005/GHB_D.xpt",
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2005/DataFiles/GHB_D.xpt",
+      "status": 200,
+      "bytes": 112720,
+      "sha256": "5662b07e9c0ac2afa600604b4e0f224567ce9e1e07b8787aaf5ad98717701f29"
+    },
+    {
+      "file": "nhanes/2005/GHB_D.htm",
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2005/DataFiles/GHB_D.htm",
+      "status": 200,
+      "bytes": 23968,
+      "sha256": "71eec643d47da0ef70fb6e94088395ca890882022014313b542e51ca75fc5018"
+    },
+    {
+      "file": "nhanes/2005/TRIGLY_D.xpt",
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2005/DataFiles/TRIGLY_D.xpt",
+      "status": 200,
+      "bytes": 216400,
+      "sha256": "e444b633220b12c14fb626a5608a5e816fd052dd0baae7cdb57d43be6e899d26"
+    },
+    {
+      "file": "nhanes/2005/TRIGLY_D.htm",
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2005/DataFiles/TRIGLY_D.htm",
+      "status": 200,
+      "bytes": 24173,
+      "sha256": "7516502e6a474d2dfeef83719bf72aed5f86bd1cd5d2fc2231ca173324033c19"
+    },
+    {
+      "file": "nhanes/2005/FASTQX_D.xpt",
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2005/DataFiles/FASTQX_D.xpt",
+      "status": 200,
+      "bytes": 1438320,
+      "sha256": "049d987c7e39d7a2c90deaf30a32f16e9c375b0d7f287bd7b9919adc955d83bd"
+    },
+    {
+      "file": "nhanes/2005/FASTQX_D.htm",
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2005/DataFiles/FASTQX_D.htm",
+      "status": 200,
+      "bytes": 43460,
+      "sha256": "2263e4ba0fe66e56695228f15d0a79173e3f1b79a77c04f31beb18b824cd8443"
+    },
+    {
+      "file": "nhanes/2007/DEMO_E.xpt",
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2007/DataFiles/DEMO_E.xpt",
+      "status": 200,
+      "bytes": 3498080,
+      "sha256": "02b8e97703d04bc99769c751881bece51ac9ba68cf18a2992a45d3bdfb856147"
+    },
+    {
+      "file": "nhanes/2007/DEMO_E.htm",
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2007/DataFiles/DEMO_E.htm",
+      "status": 200,
+      "bytes": 158272,
+      "sha256": "0bb161439f6a387f44f2afb642451193190d76a92ad6de6c7ae83668d4647a64"
+    },
+    {
+      "file": "nhanes/2007/BMX_E.xpt",
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2007/DataFiles/BMX_E.xpt",
+      "status": 200,
+      "bytes": 1800240,
+      "sha256": "b67b50dbd12c9510b49b6348b595b9fd073c422c0c6eac182f90ac57b491a97d"
+    },
+    {
+      "file": "nhanes/2007/BMX_E.htm",
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2007/DataFiles/BMX_E.htm",
+      "status": 200,
+      "bytes": 57501,
+      "sha256": "1d88ad54fba374865c585042a7b0acc0d563a1cba14f3a84afd857d95db722fe"
+    },
+    {
+      "file": "nhanes/2007/GLU_E.xpt",
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2007/DataFiles/GLU_E.xpt",
+      "status": 200,
+      "bytes": 214000,
+      "sha256": "1b9248c4ef597a900e89e66c302e98bf07ce8978a47a32a7a41d3e31ef188aad"
+    },
+    {
+      "file": "nhanes/2007/GLU_E.htm",
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2007/DataFiles/GLU_E.htm",
+      "status": 200,
+      "bytes": 24378,
+      "sha256": "c40d1217d8484d7fc18e8dcd8cc11ef159013501b64eec34e9628b354b80bd77"
+    },
+    {
+      "file": "nhanes/2007/GHB_E.xpt",
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2007/DataFiles/GHB_E.xpt",
+      "status": 200,
+      "bytes": 111760,
+      "sha256": "4c0311851825e9e0352c58af193c58d8f7a3af613aa5f522893e3c8f83e53a53"
+    },
+    {
+      "file": "nhanes/2007/GHB_E.htm",
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2007/DataFiles/GHB_E.htm",
+      "status": 200,
+      "bytes": 24866,
+      "sha256": "11efdcae6ee78cb241b9f261a2e0c7915441c4a6b70b8de70c56aed55ffb7ada"
+    },
+    {
+      "file": "nhanes/2007/TRIGLY_E.xpt",
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2007/DataFiles/TRIGLY_E.xpt",
+      "status": 200,
+      "bytes": 160720,
+      "sha256": "59b5e7d9d15e003c6892893052a1820851c744fffa091f637c3b8881bab1e85e"
+    },
+    {
+      "file": "nhanes/2007/TRIGLY_E.htm",
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2007/DataFiles/TRIGLY_E.htm",
+      "status": 200,
+      "bytes": 19421,
+      "sha256": "e128d7ef66a3aac72cc30596a7576289960c64607a2fd12720bd11dec544e3a7"
+    },
+    {
+      "file": "nhanes/2007/FASTQX_E.xpt",
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2007/DataFiles/FASTQX_E.xpt",
+      "status": 200,
+      "bytes": 1418160,
+      "sha256": "61cb66be174a6118e1b8e0c7b2f998fb0dcdfc29cf0fe3871cd1792eadafe4ba"
+    },
+    {
+      "file": "nhanes/2007/FASTQX_E.htm",
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2007/DataFiles/FASTQX_E.htm",
+      "status": 200,
+      "bytes": 44462,
+      "sha256": "a58aad8bef9d7b85f222daac0ed49d17b2d86d068063997e7507021f16b30804"
+    },
+    {
+      "file": "nhanes/2009/DEMO_F.xpt",
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2009/DataFiles/DEMO_F.xpt",
+      "status": 200,
+      "bytes": 3631600,
+      "sha256": "78c4d4a6e5eafa9da3bbb24a90d140fef5d8c0cda932a7ff8ee609288d4fae07"
+    },
+    {
+      "file": "nhanes/2009/DEMO_F.htm",
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2009/DataFiles/DEMO_F.htm",
+      "status": 200,
+      "bytes": 154401,
+      "sha256": "c3a26469d6f9f53bedf47f9313eba66fead267a6777e5aab43cf4184ec7b2564"
+    },
+    {
+      "file": "nhanes/2009/BMX_F.xpt",
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2009/DataFiles/BMX_F.xpt",
+      "status": 200,
+      "bytes": 1890560,
+      "sha256": "1fa42e07764037674c3f56e1e76f990e10c32245897597de3d731c57b91d869a"
+    },
+    {
+      "file": "nhanes/2009/BMX_F.htm",
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2009/DataFiles/BMX_F.htm",
+      "status": 200,
+      "bytes": 57661,
+      "sha256": "ce1c8a68ae99874e3df5af7f983f370a3d0b97d6826a44ae4bc9a09c171c09cb"
+    },
+    {
+      "file": "nhanes/2009/GLU_F.xpt",
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2009/DataFiles/GLU_F.xpt",
+      "status": 200,
+      "bytes": 231040,
+      "sha256": "5d9ceb7c8311f0d1eea90f93aecc30615a462cf95c4c52046336a350fcd4f5c1"
+    },
+    {
+      "file": "nhanes/2009/GLU_F.htm",
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2009/DataFiles/GLU_F.htm",
+      "status": 200,
+      "bytes": 25461,
+      "sha256": "28ca3015aa356b0a128462344e0b4fcf554a93d2fbf408da1b1f3aee22ceb57a"
+    },
+    {
+      "file": "nhanes/2009/GHB_F.xpt",
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2009/DataFiles/GHB_F.xpt",
+      "status": 200,
+      "bytes": 118960,
+      "sha256": "98505d8aa707bd06b8b1d488d1ecdf13388bffea6ec1b89929726e7d2b32703b"
+    },
+    {
+      "file": "nhanes/2009/GHB_F.htm",
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2009/DataFiles/GHB_F.htm",
+      "status": 200,
+      "bytes": 25085,
+      "sha256": "d8ed7eba630e3b273a562742a66f6a95b622852c16a10473bdcf3f3fb659e8c0"
+    },
+    {
+      "file": "nhanes/2009/TRIGLY_F.xpt",
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2009/DataFiles/TRIGLY_F.xpt",
+      "status": 200,
+      "bytes": 173520,
+      "sha256": "093c704154eb1a0e37c02a4e29c3584b3b7e1725153473c36320de8c51f7fc93"
+    },
+    {
+      "file": "nhanes/2009/TRIGLY_F.htm",
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2009/DataFiles/TRIGLY_F.htm",
+      "status": 200,
+      "bytes": 19454,
+      "sha256": "4bdf4caff8eab0ca8d30bcda379691f582620c1066ef77b4c25fd8a6e3d4e997"
+    },
+    {
+      "file": "nhanes/2009/FASTQX_F.xpt",
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2009/DataFiles/FASTQX_F.xpt",
+      "status": 200,
+      "bytes": 1498400,
+      "sha256": "870a18699d481c2a1539d2846096b046bec165455ed63b45798b69333b98cb21"
+    },
+    {
+      "file": "nhanes/2009/FASTQX_F.htm",
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2009/DataFiles/FASTQX_F.htm",
+      "status": 200,
+      "bytes": 44931,
+      "sha256": "7b34803c88109406b24af6732bd2be9320adc8c09d15152c4ea6c0a83dddc249"
+    },
+    {
+      "file": "nhanes/2011/DEMO_G.xpt",
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/DEMO_G.xpt",
+      "status": 200,
+      "bytes": 3753760,
+      "sha256": "eaf0525d1952626885af3e935415a1f66ad62c18698080e7354789c125af252d"
+    },
+    {
+      "file": "nhanes/2011/DEMO_G.htm",
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/DEMO_G.htm",
+      "status": 200,
+      "bytes": 167583,
+      "sha256": "5a8b2bc790f2a70705f035c398a76f7a8bbb5ec92323929cbbf04eb0428f59d7"
+    },
+    {
+      "file": "nhanes/2011/BMX_G.xpt",
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/BMX_G.xpt",
+      "status": 200,
+      "bytes": 1946720,
+      "sha256": "4814bfc3047ed400b9d43d285f8c3ea7c940ac6489404a9b699579715d158ec3"
+    },
+    {
+      "file": "nhanes/2011/BMX_G.htm",
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/BMX_G.htm",
+      "status": 200,
+      "bytes": 33311,
+      "sha256": "1c72476279a758945905c7c248c97b1a69dc30620864efc83494c67fa977f4bf"
+    },
+    {
+      "file": "nhanes/2011/GLU_G.xpt",
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/GLU_G.xpt",
+      "status": 200,
+      "bytes": 209200,
+      "sha256": "e9c3816dbdfc21cd53a23d63c3610d2550662ee41a21df0a5b72c4a16cd1a8fd"
+    },
+    {
+      "file": "nhanes/2011/GLU_G.htm",
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/GLU_G.htm",
+      "status": 200,
+      "bytes": 24908,
+      "sha256": "f4fbf5626ddfb14ed6ae38627b68c50cdf9dc19db6dac559c72f5c80dcd30cf7"
+    },
+    {
+      "file": "nhanes/2011/GHB_G.xpt",
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/GHB_G.xpt",
+      "status": 200,
+      "bytes": 105840,
+      "sha256": "8ff7cc95461fdfd47d2c9640b944a2bcd45926a3c0e64c98a09a4cef6c0f88d7"
+    },
+    {
+      "file": "nhanes/2011/GHB_G.htm",
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/GHB_G.htm",
+      "status": 200,
+      "bytes": 24764,
+      "sha256": "4f2bf484e342aa9910d65f6585614cb06729e8d2f1b58cc49f70adf78e258f33"
+    },
+    {
+      "file": "nhanes/2011/TRIGLY_G.xpt",
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/TRIGLY_G.xpt",
+      "status": 200,
+      "bytes": 157120,
+      "sha256": "4b7f9c73f5169f8bb582823d00a8e488d6985ea9d8784f85ee63ff60179589a0"
+    },
+    {
+      "file": "nhanes/2011/TRIGLY_G.htm",
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/TRIGLY_G.htm",
+      "status": 200,
+      "bytes": 19163,
+      "sha256": "d2421ff4ac269ba8f9ce8f4a9e6b3d06fba790533683bb5e20b4042f4ca3d723"
+    },
+    {
+      "file": "nhanes/2011/FASTQX_G.xpt",
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/FASTQX_G.xpt",
+      "status": 200,
+      "bytes": 1364800,
+      "sha256": "6e4e2d7651412262b847b8ed016e814fd1934d7ccdbb7b8b675f02028363a25d"
+    },
+    {
+      "file": "nhanes/2011/FASTQX_G.htm",
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/FASTQX_G.htm",
+      "status": 200,
+      "bytes": 44996,
+      "sha256": "c05a5bc1d3192f808e2ed94a851abcbaaff57bec8302b1fd2f1d5ecf86c5a461"
+    },
+    {
+      "file": "nhanes/2013/DEMO_H.xpt",
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/DEMO_H.xpt",
+      "status": 200,
+      "bytes": 3833200,
+      "sha256": "f8f0cbb3085a323d4cde22349b164878fea1e64dbc404e65b5815c7816b547d7"
+    },
+    {
+      "file": "nhanes/2013/DEMO_H.htm",
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/DEMO_H.htm",
+      "status": 200,
+      "bytes": 170377,
+      "sha256": "686d31f7e0857fd0c16c9a9a4e9878ad1d6e3ec4cba9a904fcce4048c9506b68"
+    },
+    {
+      "file": "nhanes/2013/BMX_H.xpt",
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/BMX_H.xpt",
+      "status": 200,
+      "bytes": 2045520,
+      "sha256": "fd5e9fc6e6aab0a4aee6e699f51497bbc9b62101f7f43aee924c473e38fd9442"
+    },
+    {
+      "file": "nhanes/2013/BMX_H.htm",
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/BMX_H.htm",
+      "status": 200,
+      "bytes": 68196,
+      "sha256": "ee05acd20cc0b83e994230fdab31d80ce9ad8ec972ce5538f6c6f52cd527c2cd"
+    },
+    {
+      "file": "nhanes/2013/GLU_H.xpt",
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/GLU_H.xpt",
+      "status": 200,
+      "bytes": 161440,
+      "sha256": "8aa3a41a8135eea6ad761bf7711ec18b29698d76aca3ae8fe487ef89ec9631da"
+    },
+    {
+      "file": "nhanes/2013/GLU_H.htm",
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/GLU_H.htm",
+      "status": 200,
+      "bytes": 22903,
+      "sha256": "e8e9a5ad694270c3eae7bfc1952c12a697f8e4d1eb4f3b63b00998a750ca041e"
+    },
+    {
+      "file": "nhanes/2013/GHB_H.xpt",
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/GHB_H.xpt",
+      "status": 200,
+      "bytes": 112720,
+      "sha256": "0695894ad55ac96f315a8415401977b0856c402d16762115b534bcd5dfeae89e"
+    },
+    {
+      "file": "nhanes/2013/GHB_H.htm",
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/GHB_H.htm",
+      "status": 200,
+      "bytes": 13925,
+      "sha256": "3e5ffb568b1c77f621d7f19088d160b38f62fb47626d1d36ef9abf885f8f6d7b"
+    },
+    {
+      "file": "nhanes/2013/TRIGLY_H.xpt",
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/TRIGLY_H.xpt",
+      "status": 200,
+      "bytes": 161440,
+      "sha256": "ebf6138309a51068d8d67e79e4935296d125dfbda6c562b4538bfc6f43095eca"
+    },
+    {
+      "file": "nhanes/2013/TRIGLY_H.htm",
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/TRIGLY_H.htm",
+      "status": 200,
+      "bytes": 25619,
+      "sha256": "982df89e85c8fc2d4a553ee89a3c3249c379ed6ff630b6b675b04af8266bd5f4"
+    },
+    {
+      "file": "nhanes/2013/FASTQX_H.xpt",
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/FASTQX_H.xpt",
+      "status": 200,
+      "bytes": 1435600,
+      "sha256": "831db25e3a963ae2d6af6d4f97d96a175873f71d764a2da77989a91bfcb1398b"
+    },
+    {
+      "file": "nhanes/2013/FASTQX_H.htm",
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/FASTQX_H.htm",
+      "status": 200,
+      "bytes": 44367,
+      "sha256": "0bc31b75623fd0bb233585c0e07bd0679a333b4f59d577e87db76e1bd793b007"
+    },
+    {
+      "file": "nhanes/2015/DEMO_I.xpt",
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/DEMO_I.xpt",
+      "status": 200,
+      "bytes": 3756480,
+      "sha256": "c9297c6c37ae8f78f29be9568fa2a03cf3b112616a39afee04030fc775a66a0d"
+    },
+    {
+      "file": "nhanes/2015/DEMO_I.htm",
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/DEMO_I.htm",
+      "status": 200,
+      "bytes": 172117,
+      "sha256": "ae488b8a00e7cdbae20f2fb279819dcb180b03373efa13abf784c52a0b82e473"
+    },
+    {
+      "file": "nhanes/2015/BMX_I.xpt",
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/BMX_I.xpt",
+      "status": 200,
+      "bytes": 1989600,
+      "sha256": "d31da84e14212b4e58e8340598a5b8e2144fac83333563e966eb1b332e4141d6"
+    },
+    {
+      "file": "nhanes/2015/BMX_I.htm",
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/BMX_I.htm",
+      "status": 200,
+      "bytes": 67003,
+      "sha256": "a0c7d0e76a882259d93e0e22f175be57bca746f704f753aab9c673163601f2bd"
+    },
+    {
+      "file": "nhanes/2015/GLU_I.xpt",
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/GLU_I.xpt",
+      "status": 200,
+      "bytes": 103440,
+      "sha256": "3a52f14346060819c79faa8d646c1dfc33d5a85c1df13d23e10aa4fff0d1bb87"
+    },
+    {
+      "file": "nhanes/2015/GLU_I.htm",
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/GLU_I.htm",
+      "status": 200,
+      "bytes": 55339,
+      "sha256": "375b8f9eb60f8ba58723b3bf7a737f98d8a1c7efd5d259dab40887908b920d4b"
+    },
+    {
+      "file": "nhanes/2015/GHB_I.xpt",
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/GHB_I.xpt",
+      "status": 200,
+      "bytes": 108960,
+      "sha256": "e4bc626cd12f6057c7806aef4f85874c9bf1407a7480d6621a4af142260addd2"
+    },
+    {
+      "file": "nhanes/2015/GHB_I.htm",
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/GHB_I.htm",
+      "status": 200,
+      "bytes": 13064,
+      "sha256": "27341643876c6833d8954d3cba33073d5433204153a95573581a2383fc9394c3"
+    },
+    {
+      "file": "nhanes/2015/TRIGLY_I.xpt",
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/TRIGLY_I.xpt",
+      "status": 200,
+      "bytes": 154800,
+      "sha256": "dd5a24f7b3bff19f899db38b766445bc4217b6ec6d1bd1accf7065a037e8a59d"
+    },
+    {
+      "file": "nhanes/2015/TRIGLY_I.htm",
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/TRIGLY_I.htm",
+      "status": 200,
+      "bytes": 27398,
+      "sha256": "3e325f3443c51a5ae69272a1ecb5e1b4b894618d1cd57b02dad12126bf18b664"
+    },
+    {
+      "file": "nhanes/2015/FASTQX_I.xpt",
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/FASTQX_I.xpt",
+      "status": 200,
+      "bytes": 1396560,
+      "sha256": "a586c7d9ece227112398e7e4c89c9fda9c158b9f213f0731f1a106e5acc0a265"
+    },
+    {
+      "file": "nhanes/2015/FASTQX_I.htm",
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/FASTQX_I.htm",
+      "status": 200,
+      "bytes": 45212,
+      "sha256": "6a5a455243da5ef57d1717d7725672fff322884dbb774d75ba732d3890fd028a"
+    }
+  ],
+  "NHANES_J": [
+    {
+      "cycle": "2013-14",
+      "file": "DEMO_H.xpt",
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/DEMO_H.xpt",
+      "bytes": 3833200,
+      "sha256": "f8f0cbb3085a323d4cde22349b164878fea1e64dbc404e65b5815c7816b547d7"
+    },
+    {
+      "cycle": "2013-14",
+      "file": "BMX_H.xpt",
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/BMX_H.xpt",
+      "bytes": 2045520,
+      "sha256": "fd5e9fc6e6aab0a4aee6e699f51497bbc9b62101f7f43aee924c473e38fd9442"
+    },
+    {
+      "cycle": "2013-14",
+      "file": "GLU_H.xpt",
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/GLU_H.xpt",
+      "bytes": 161440,
+      "sha256": "8aa3a41a8135eea6ad761bf7711ec18b29698d76aca3ae8fe487ef89ec9631da"
+    },
+    {
+      "cycle": "2013-14",
+      "file": "GHB_H.xpt",
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/GHB_H.xpt",
+      "bytes": 112720,
+      "sha256": "0695894ad55ac96f315a8415401977b0856c402d16762115b534bcd5dfeae89e"
+    },
+    {
+      "cycle": "2013-14",
+      "file": "TRIGLY_H.xpt",
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/TRIGLY_H.xpt",
+      "bytes": 161440,
+      "sha256": "ebf6138309a51068d8d67e79e4935296d125dfbda6c562b4538bfc6f43095eca"
+    },
+    {
+      "cycle": "2015-16",
+      "file": "DEMO_I.xpt",
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/DEMO_I.xpt",
+      "bytes": 3756480,
+      "sha256": "c9297c6c37ae8f78f29be9568fa2a03cf3b112616a39afee04030fc775a66a0d"
+    },
+    {
+      "cycle": "2015-16",
+      "file": "BMX_I.xpt",
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/BMX_I.xpt",
+      "bytes": 1989600,
+      "sha256": "d31da84e14212b4e58e8340598a5b8e2144fac83333563e966eb1b332e4141d6"
+    },
+    {
+      "cycle": "2015-16",
+      "file": "GLU_I.xpt",
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/GLU_I.xpt",
+      "bytes": 103440,
+      "sha256": "3a52f14346060819c79faa8d646c1dfc33d5a85c1df13d23e10aa4fff0d1bb87"
+    },
+    {
+      "cycle": "2015-16",
+      "file": "GHB_I.xpt",
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/GHB_I.xpt",
+      "bytes": 108960,
+      "sha256": "e4bc626cd12f6057c7806aef4f85874c9bf1407a7480d6621a4af142260addd2"
+    },
+    {
+      "cycle": "2015-16",
+      "file": "TRIGLY_I.xpt",
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/TRIGLY_I.xpt",
+      "bytes": 154800,
+      "sha256": "dd5a24f7b3bff19f899db38b766445bc4217b6ec6d1bd1accf7065a037e8a59d"
+    },
+    {
+      "cycle": "2017-18",
+      "file": "DEMO_J.xpt",
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DEMO_J.xpt",
+      "bytes": 3412720,
+      "sha256": "c0b46e0345ea19404928656277c8b0d10b0cca348a9b2fe4fc3c67e8b7ee73ec"
+    },
+    {
+      "cycle": "2017-18",
+      "file": "BMX_J.xpt",
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/BMX_J.xpt",
+      "bytes": 1466000,
+      "sha256": "8d675e42d8826ac98714b2c3dd4c5138a5e353fb4424f7eff5e6db4a01ce838a"
+    },
+    {
+      "cycle": "2017-18",
+      "file": "GLU_J.xpt",
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/GLU_J.xpt",
+      "bytes": 98480,
+      "sha256": "5b38897d0d7bfbc69dd9ca74ffdaf2f6a9bed5a91d4a7bf46e07f1332cc3379e"
+    },
+    {
+      "cycle": "2017-18",
+      "file": "GHB_J.xpt",
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/GHB_J.xpt",
+      "bytes": 103520,
+      "sha256": "35f07094573a0061a03ed609a5a363b34eb1b1c7065d1623b43d72e132a8a654"
+    },
+    {
+      "cycle": "2017-18",
+      "file": "TRIGLY_J.xpt",
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/TRIGLY_J.xpt",
+      "bytes": 245040,
+      "sha256": "3995696f9686ad84aeb008c655639387adb45df5b6bee953acde6f474fe06ffc"
+    },
+    {
+      "cycle": "2021-23",
+      "file": "DEMO_L.xpt",
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/DEMO_L.xpt",
+      "bytes": 2582160,
+      "sha256": "ca4374a158b493b8b0163e1388da21d57a18d1b9cecff2aa4e2fa2bec494fe23"
+    },
+    {
+      "cycle": "2021-23",
+      "file": "BMX_L.xpt",
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/BMX_L.xpt",
+      "bytes": 1563200,
+      "sha256": "44440c416d9ad709e8b1708a5975378ab4d5b18edc39eb5015c2ae7186500170"
+    },
+    {
+      "cycle": "2021-23",
+      "file": "GLU_L.xpt",
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/GLU_L.xpt",
+      "bytes": 129200,
+      "sha256": "70f773ab37e3d8485341f32137e280e05b9279e5fe9b6f0362e4052d8fe9a201"
+    },
+    {
+      "cycle": "2021-23",
+      "file": "GHB_L.xpt",
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/GHB_L.xpt",
+      "bytes": 174000,
+      "sha256": "67aee0353160e2392dc0a33bece99b90764a630c76d82415ac4639105ad9dd03"
+    },
+    {
+      "cycle": "2021-23",
+      "file": "TRIGLY_L.xpt",
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/TRIGLY_L.xpt",
+      "bytes": 321840,
+      "sha256": "77679864c33b98d9b6db528f3a0ac0a15ea34bde9731c04d23bc9801277975f4"
+    },
+    {
+      "cycle": "2017-18",
+      "file": "FASTQX_J.xpt",
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/FASTQX_J.xpt",
+      "bytes": 1275120,
+      "sha256": "f28e3f41ab423e712c7a70c1952a1a257096b153765840f4f10929c0721e44c1"
+    }
+  ],
+  "NHANES_III": [
+    {
+      "file": "nhanes3/first_lab.sas",
+      "requested_url": "https://wwwn.cdc.gov/nchs/data/nhanes3/1a/lab.sas",
+      "final_url": "https://wwwn.cdc.gov/nchs/data/nhanes3/1a/lab.sas",
+      "status": 200,
+      "content_type": "text/plain",
+      "bytes": 42079,
+      "sha256": "fe804748e3881bb8f2a92c57af816d603bdd02e1587f835547cbfc4f82ab8304"
+    },
+    {
+      "file": "nhanes3/first_lab.pdf",
+      "requested_url": "https://wwwn.cdc.gov/nchs/data/nhanes3/1a/lab-acc.pdf",
+      "final_url": "https://wwwn.cdc.gov/nchs/data/nhanes3/1a/lab-acc.pdf",
+      "status": 200,
+      "content_type": "application/pdf",
+      "bytes": 681142,
+      "sha256": "26784eaf88077dddb1766f7556c13ea8e5b6386c859262e0a7e7e49f2a6b8d0b"
+    },
+    {
+      "file": "nhanes3/first_lab.dat",
+      "requested_url": "https://wwwn.cdc.gov/nchs/data/nhanes3/1a/lab.dat",
+      "final_url": "https://wwwn.cdc.gov/nchs/data/nhanes3/1a/lab.dat",
+      "status": 200,
+      "content_type": "text/plain",
+      "bytes": 57945628,
+      "sha256": "b87ae166c02e4907b08b7a52a1c01122b4173ec2970b891b624f43cedc038e48"
+    },
+    {
+      "file": "nhanes3/second_lab.sas",
+      "requested_url": "https://wwwn.cdc.gov/nchs/data/nhanes3/3a/labse.sas",
+      "final_url": "https://wwwn.cdc.gov/nchs/data/nhanes3/3a/labse.sas",
+      "status": 200,
+      "content_type": "text/plain",
+      "bytes": 55944,
+      "sha256": "d733af58ce19836507f1d287135c1a3511dbe36e8145091564d29386cbf8b786"
+    },
+    {
+      "file": "nhanes3/second_lab.pdf",
+      "requested_url": "https://wwwn.cdc.gov/nchs/data/nhanes3/3a/LABSE-acc.pdf",
+      "final_url": "https://wwwn.cdc.gov/nchs/data/nhanes3/3a/LABSE-acc.pdf",
+      "status": 200,
+      "content_type": "application/pdf",
+      "bytes": 603292,
+      "sha256": "a9e7b8ea0a47b770867e83ad72ff092864f5bdba4f41a0bdfad6c9255c8538e2"
+    },
+    {
+      "file": "nhanes3/second_lab.dat",
+      "requested_url": "https://wwwn.cdc.gov/nchs/data/nhanes3/3a/labse.dat",
+      "final_url": "https://wwwn.cdc.gov/nchs/data/nhanes3/3a/labse.dat",
+      "status": 200,
+      "content_type": "text/plain",
+      "bytes": 1804220,
+      "sha256": "29f9fc2c63d3191fae86dea8429092cf202a9cf60ba7046b9513440f8841c2fe"
+    },
+    {
+      "file": "nhanes3/second_exam.sas",
+      "requested_url": "https://wwwn.cdc.gov/nchs/data/nhanes3/3a/examse.sas",
+      "final_url": "https://wwwn.cdc.gov/nchs/data/nhanes3/3a/examse.sas",
+      "status": 200,
+      "content_type": "text/plain",
+      "bytes": 535399,
+      "sha256": "5dcfc7ed6820323f5b04b047ba4f1216dd70440b04d8a23e873d3a238382ae7a"
+    },
+    {
+      "file": "nhanes3/second_exam.pdf",
+      "requested_url": "https://wwwn.cdc.gov/nchs/data/nhanes3/3a/EXAMSE-acc.pdf",
+      "final_url": "https://wwwn.cdc.gov/nchs/data/nhanes3/3a/EXAMSE-acc.pdf",
+      "status": 200,
+      "content_type": "application/pdf",
+      "bytes": 6128420,
+      "sha256": "84c53d66db004099e654f8e43b862c56219b7ece4ea79e9f51e45bf800e63af7"
+    },
+    {
+      "file": "nhanes3/second_exam.dat",
+      "requested_url": "https://wwwn.cdc.gov/nchs/data/nhanes3/3a/examse.dat",
+      "final_url": "https://wwwn.cdc.gov/nchs/data/nhanes3/3a/examse.dat",
+      "status": 200,
+      "content_type": "text/plain",
+      "bytes": 11609312,
+      "sha256": "3ab1c4e145a4939d525367ee04e40ebfa77d1b5bf3ef2044cbc34ad8ddca1b37"
+    },
+    {
+      "file": "finland/glucose.csv",
+      "requested_url": "https://raw.githubusercontent.com/vincentarelbundock/Rdatasets/master/csv/MethComp/glucose.csv",
+      "error": "HTTPError('404 Client Error: Not Found for url: https://raw.githubusercontent.com/vincentarelbundock/Rdatasets/master/csv/MethComp/glucose.csv')"
+    },
+    {
+      "file": "finland/glucose_documentation.html",
+      "requested_url": "https://vincentarelbundock.github.io/Rdatasets/doc/MethComp/glucose.html",
+      "error": "HTTPError('404 Client Error: Not Found for url: https://vincentarelbundock.github.io/Rdatasets/doc/MethComp/glucose.html')"
+    },
+    {
+      "file": "chile/ens_portal.html",
+      "requested_url": "https://epi.minsal.cl/encuesta-ens-descargable/",
+      "error": "HTTPError('403 Client Error: Forbidden for url: https://epi.minsal.cl/encuesta-ens-descargable/')"
+    },
+    {
+      "file": "chile/bases_portal.html",
+      "requested_url": "https://epi.minsal.cl/bases-de-datos/",
+      "error": "HTTPError('403 Client Error: Forbidden for url: https://epi.minsal.cl/bases-de-datos/')"
+    },
+    {
+      "file": "ensanut/portal_2023.html",
+      "requested_url": "https://ensanut.insp.mx/encuestas/ensanutcontinua2023/descargas.php",
+      "final_url": "https://ensanut.insp.mx/encuestas/ensanutcontinua2023/descargas.php",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "bytes": 129876,
+      "sha256": "96010d64fb0decde94ba3b029f85922b5fd2613540eaa05f2d7419c37483405b"
+    },
+    {
+      "file": "ensanut/portal_2024.html",
+      "requested_url": "https://ensanut.insp.mx/encuestas/ensanutcontinua2024/descargas.php",
+      "final_url": "https://ensanut.insp.mx/encuestas/ensanutcontinua2024/descargas.php",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "bytes": 139276,
+      "sha256": "e50aa3eb0bb9930e4c5787a9f72d1955f661f3caa4260475007e4d88336de171"
+    },
+    {
+      "file": "ensanut/portal_2025.html",
+      "requested_url": "https://ensanut.insp.mx/encuestas/ensanutcontinua2025/descargas.php",
+      "final_url": "https://ensanut.insp.mx/encuestas/ensanutcontinua2025/descargas.php",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "bytes": 104655,
+      "sha256": "c7cf58723329f355e88286286454deda247b7ae6a63193fc215c4c704b7e1bef"
+    }
+  ],
+  "Finland": {
+    "files": [
+      {
+        "file": "MethComp_1.30.2.tar.gz",
+        "url": "https://cran.r-project.org/src/contrib/MethComp_1.30.2.tar.gz",
+        "bytes": 2787998,
+        "sha256": "aef516dc245e02be2ef795e730f7d690c70e60d6f47b1fe27cfdc7410fb9ebaa"
+      },
+      {
+        "file": "glucose.csv",
+        "url": "https://cran.r-universe.dev/MethComp/data/glucose/csv",
+        "bytes": 34522,
+        "sha256": "d3657ef54ea154c9ffef2f5f3321b7ec8d48e844aca5514a70d4f4c9bdaf3fd3"
+      },
+      {
+        "file": "glucose.json",
+        "url": "https://cran.r-universe.dev/MethComp/data/glucose/json",
+        "bytes": 93087,
+        "sha256": "f933ea36a805b7761e4d28a859a669d1ac3ad72d7f3794f52a45cf9e701571f8"
+      },
+      {
+        "file": "README.html",
+        "url": "https://cran.r-project.org/web/packages/MethComp/refman/MethComp.html",
+        "bytes": 156487,
+        "sha256": "f7bf6e2a7f22a008e9825f279950da1a0701b95164fe835842a4673086be7cac"
+      },
+      {
+        "file": "glucose_author.rda",
+        "url": "https://raw.githubusercontent.com/ekstroem/MethComp/master/data/glucose.rda",
+        "bytes": 3588,
+        "sha256": "1ef34e24184de9c4e1e5755355c520122b3a44deb0f72be94fdc7d9d2e97a60e"
+      }
+    ],
+    "cross_checks": {
+      "cran_data_member": "MethComp/data/glucose.rda",
+      "cran_data_member_sha256": "1ef34e24184de9c4e1e5755355c520122b3a44deb0f72be94fdc7d9d2e97a60e",
+      "author_rda_sha256_equal": true,
+      "csv_rows": 1302,
+      "json_rows": 1302,
+      "csv_json_same_values": false,
+      "csv_columns": [
+        "meth",
+        "type",
+        "item",
+        "time",
+        "cent",
+        "y"
+      ],
+      "json_columns": [
+        "meth",
+        "type",
+        "item",
+        "time",
+        "cent",
+        "y"
+      ],
+      "csv_json_same_values_at_1e-12_tolerance": true,
+      "csv_json_max_abs_numeric_diff": 8.881784197001252e-16
+    }
+  },
+  "recent_ENSANUT": [
+    {
+      "file": "ensanut/2023/antropometria_hta_4mar24.csv.csv.zip",
+      "source": "https://ensanut.insp.mx/encuestas/ensanutcontinua2023/descargas.php",
+      "post_field": "ArchIdMDItQ29tcG9uZW50ZSBkZSBOVVRSSUNJw5NOLzAxLUN1ZXN0aW9uYXJpbyBkZSBhbnRyb3BvbWV0csOtYSB5IHRlbnNpw7NuIGFydGVyaWFsL2FudHJvcG9tZXRyaWFfaHRhXzRtYXIyNC5jc3YuY3N2LnppcA==",
+      "bytes": 327541,
+      "sha256": "8813bbc455b15da2ebd47e04d00e32243722561376a88549470ad73cd1815892",
+      "status": 200
+    },
+    {
+      "file": "ensanut/2023/antropometria_hta_4mar24.Cuestionarios.pdf",
+      "source": "https://ensanut.insp.mx/encuestas/ensanutcontinua2023/descargas.php",
+      "post_field": "ArchIdMDItQ29tcG9uZW50ZSBkZSBOVVRSSUNJw5NOLzAxLUN1ZXN0aW9uYXJpbyBkZSBhbnRyb3BvbWV0csOtYSB5IHRlbnNpw7NuIGFydGVyaWFsL2FudHJvcG9tZXRyaWFfaHRhXzRtYXIyNC5DdWVzdGlvbmFyaW9zLnBkZg==",
+      "bytes": 234877,
+      "sha256": "f7df6fa9ad031e10e085c017096e2e9b124c1efbe6d3c557ddf0f5ebc1613e4e",
+      "status": 200
+    },
+    {
+      "file": "ensanut/2023/antropometria_hta_4mar24.Catálogo.xlsx",
+      "source": "https://ensanut.insp.mx/encuestas/ensanutcontinua2023/descargas.php",
+      "post_field": "ArchIdMDItQ29tcG9uZW50ZSBkZSBOVVRSSUNJw5NOLzAxLUN1ZXN0aW9uYXJpbyBkZSBhbnRyb3BvbWV0csOtYSB5IHRlbnNpw7NuIGFydGVyaWFsL2FudHJvcG9tZXRyaWFfaHRhXzRtYXIyNC5DYXTDoWxvZ28ueGxzeA==",
+      "bytes": 229504,
+      "sha256": "d17eafe56ba285a310446fa6a59f0116394bc308404143cad9727ffc57023ba4",
+      "status": 200
+    },
+    {
+      "file": "ensanut/2023/muestras_de_sangre_w8.Cuestionarios.pdf",
+      "source": "https://ensanut.insp.mx/encuestas/ensanutcontinua2023/descargas.php",
+      "post_field": "ArchIdMDItQ29tcG9uZW50ZSBkZSBOVVRSSUNJw5NOLzA4LUN1ZXN0aW9uYXJpbyBmb3JtYXRvIGRlIG11ZXN0cmFzIHNhbmd1w61uZWFzL211ZXN0cmFzX2RlX3NhbmdyZV93OC5DdWVzdGlvbmFyaW9zLnBkZg==",
+      "error": "HTTPError('502 Server Error: Bad Gateway for url: https://ensanut.insp.mx/encuestas/ensanutcontinua2023/descargas.php')"
+    },
+    {
+      "file": "ensanut/2023/ENSANUT_2023_GLUCOSA.csv.csv.zip",
+      "source": "https://ensanut.insp.mx/encuestas/ensanutcontinua2023/descargas.php",
+      "post_field": "ArchIdMDItQ29tcG9uZW50ZSBkZSBOVVRSSUNJw5NOLzA4LUN1ZXN0aW9uYXJpbyBmb3JtYXRvIGRlIG11ZXN0cmFzIHNhbmd1w61uZWFzLzItTXVlc3RyYXMgZGUgc2FuZ3JlIHBhcmEgZ2x1Y29zYS9FTlNBTlVUXzIwMjNfR0xVQ09TQS5jc3YuY3N2LnppcA==",
+      "bytes": 165071,
+      "sha256": "c9832af9fb66ab8dbea7b71025ea0e1863809e789ad293268e0dc8b6ff97de95",
+      "status": 200
+    },
+    {
+      "file": "ensanut/2023/ENSANUT_2023_GLUCOSA.Catálogo.xlsx",
+      "source": "https://ensanut.insp.mx/encuestas/ensanutcontinua2023/descargas.php",
+      "post_field": "ArchIdMDItQ29tcG9uZW50ZSBkZSBOVVRSSUNJw5NOLzA4LUN1ZXN0aW9uYXJpbyBmb3JtYXRvIGRlIG11ZXN0cmFzIHNhbmd1w61uZWFzLzItTXVlc3RyYXMgZGUgc2FuZ3JlIHBhcmEgZ2x1Y29zYS9FTlNBTlVUXzIwMjNfR0xVQ09TQS5DYXTDoWxvZ28ueGxzeA==",
+      "error": "HTTPError('503 Server Error: Service Unavailable for url: https://ensanut.insp.mx/encuestas/ensanutcontinua2023/descargas.php')"
+    },
+    {
+      "file": "ensanut/2024/antropometria_ensanut2024_w.csv.csv.zip",
+      "source": "https://ensanut.insp.mx/encuestas/ensanutcontinua2024/descargas.php",
+      "post_field": "ArchIdMDItQ29tcG9uZW50ZSBkZSBOVVRSSUNJw5NOLzAxLUN1ZXN0aW9uYXJpbyBkZSBhbnRyb3BvbWV0csOtYSB5IHRlbnNpw7NuIGFydGVyaWFsL2FudHJvcG9tZXRyaWFfZW5zYW51dDIwMjRfdy5jc3YuY3N2LnppcA==",
+      "error": "HTTPError('503 Server Error: Service Unavailable for url: https://ensanut.insp.mx/encuestas/ensanutcontinua2024/descargas.php')"
+    },
+    {
+      "file": "ensanut/2024/antropometria_ensanut2024_w.Cuestionarios.pdf",
+      "source": "https://ensanut.insp.mx/encuestas/ensanutcontinua2024/descargas.php",
+      "post_field": "ArchIdMDItQ29tcG9uZW50ZSBkZSBOVVRSSUNJw5NOLzAxLUN1ZXN0aW9uYXJpbyBkZSBhbnRyb3BvbWV0csOtYSB5IHRlbnNpw7NuIGFydGVyaWFsL2FudHJvcG9tZXRyaWFfZW5zYW51dDIwMjRfdy5DdWVzdGlvbmFyaW9zLnBkZg==",
+      "bytes": 192972,
+      "sha256": "d076a1deb894d680bcd0bab4d24741a3acf04972a12b37de9a74b098606fe5af",
+      "status": 200
+    },
+    {
+      "file": "ensanut/2024/antropometria_ensanut2024_w.Catálogo.xlsx",
+      "source": "https://ensanut.insp.mx/encuestas/ensanutcontinua2024/descargas.php",
+      "post_field": "ArchIdMDItQ29tcG9uZW50ZSBkZSBOVVRSSUNJw5NOLzAxLUN1ZXN0aW9uYXJpbyBkZSBhbnRyb3BvbWV0csOtYSB5IHRlbnNpw7NuIGFydGVyaWFsL2FudHJvcG9tZXRyaWFfZW5zYW51dDIwMjRfdy5DYXTDoWxvZ28ueGxzeA==",
+      "error": "HTTPError('503 Server Error: Service Unavailable for url: https://ensanut.insp.mx/encuestas/ensanutcontinua2024/descargas.php')"
+    },
+    {
+      "file": "ensanut/2024/formato_muestras_sangre_ensanut_2024.Cuestionarios.pdf",
+      "source": "https://ensanut.insp.mx/encuestas/ensanutcontinua2024/descargas.php",
+      "post_field": "ArchIdMDItQ29tcG9uZW50ZSBkZSBOVVRSSUNJw5NOLzA4LUN1ZXN0aW9uYXJpbyBmb3JtYXRvIGRlIG11ZXN0cmFzIHNhbmd1w61uZWFzL2Zvcm1hdG9fbXVlc3RyYXNfc2FuZ3JlX2Vuc2FudXRfMjAyNC5DdWVzdGlvbmFyaW9zLnBkZg==",
+      "error": "HTTPError('503 Server Error: Service Unavailable for url: https://ensanut.insp.mx/encuestas/ensanutcontinua2024/descargas.php')"
+    },
+    {
+      "file": "ensanut/2024/sangre_hemoglobina_ensanut2024_w.csv.csv.zip",
+      "source": "https://ensanut.insp.mx/encuestas/ensanutcontinua2024/descargas.php",
+      "post_field": "ArchIdMDItQ29tcG9uZW50ZSBkZSBOVVRSSUNJw5NOLzA4LUN1ZXN0aW9uYXJpbyBmb3JtYXRvIGRlIG11ZXN0cmFzIHNhbmd1w61uZWFzLzAxLUhlbW9nbG9iaW5hL3NhbmdyZV9oZW1vZ2xvYmluYV9lbnNhbnV0MjAyNF93LmNzdi5jc3Yuemlw",
+      "bytes": 677916,
+      "sha256": "32b2ff77e8447da1ccfcee5e1253a49615c721d399f62e6f200ad7dabbf40a46",
+      "status": 200
+    },
+    {
+      "file": "ensanut/2024/sangre_hemoglobina_ensanut2024_w.Catálogo.xlsx",
+      "source": "https://ensanut.insp.mx/encuestas/ensanutcontinua2024/descargas.php",
+      "post_field": "ArchIdMDItQ29tcG9uZW50ZSBkZSBOVVRSSUNJw5NOLzA4LUN1ZXN0aW9uYXJpbyBmb3JtYXRvIGRlIG11ZXN0cmFzIHNhbmd1w61uZWFzLzAxLUhlbW9nbG9iaW5hL3NhbmdyZV9oZW1vZ2xvYmluYV9lbnNhbnV0MjAyNF93LkNhdMOhbG9nby54bHN4",
+      "bytes": 270143,
+      "sha256": "1d23357625abe525566540b6440670f9c987bc5950705607c67059438dfeeb51",
+      "status": 200
+    },
+    {
+      "file": "ensanut/2024/ensasangre24_determinaciones_micronutrimentos.csv.csv.zip",
+      "source": "https://ensanut.insp.mx/encuestas/ensanutcontinua2024/descargas.php",
+      "post_field": "ArchIdMDItQ29tcG9uZW50ZSBkZSBOVVRSSUNJw5NOLzA4LUN1ZXN0aW9uYXJpbyBmb3JtYXRvIGRlIG11ZXN0cmFzIHNhbmd1w61uZWFzLzAzLURldGVybWluYWNpb25lcyBwYXJhIG1pY3JvbnV0cmltZW50b3MvZW5zYXNhbmdyZTI0X2RldGVybWluYWNpb25lc19taWNyb251dHJpbWVudG9zLmNzdi5jc3Yuemlw",
+      "bytes": 531823,
+      "sha256": "2b252a6d2bc7b1c19f8b2def8f939289f1b10a5b93805b3965239ba75e21a75d",
+      "status": 200
+    },
+    {
+      "file": "ensanut/2024/ensasangre24_determinaciones_micronutrimentos.Catálogo.xlsx",
+      "source": "https://ensanut.insp.mx/encuestas/ensanutcontinua2024/descargas.php",
+      "post_field": "ArchIdMDItQ29tcG9uZW50ZSBkZSBOVVRSSUNJw5NOLzA4LUN1ZXN0aW9uYXJpbyBmb3JtYXRvIGRlIG11ZXN0cmFzIHNhbmd1w61uZWFzLzAzLURldGVybWluYWNpb25lcyBwYXJhIG1pY3JvbnV0cmltZW50b3MvZW5zYXNhbmdyZTI0X2RldGVybWluYWNpb25lc19taWNyb251dHJpbWVudG9zLkNhdMOhbG9nby54bHN4",
+      "bytes": 270448,
+      "sha256": "0b70aad736937cff65a6b6c066cbf22dc8c26830bb54ab8d1df66eb06b81106b",
+      "status": 200
+    },
+    {
+      "file": "ensanut/2024/ENSANUT_2024_GLUCOSA.csv.csv.zip",
+      "source": "https://ensanut.insp.mx/encuestas/ensanutcontinua2024/descargas.php",
+      "post_field": "ArchIdMDItQ29tcG9uZW50ZSBkZSBOVVRSSUNJw5NOLzA4LUN1ZXN0aW9uYXJpbyBmb3JtYXRvIGRlIG11ZXN0cmFzIHNhbmd1w61uZWFzLzA0LU11ZXN0cmFzIGRlIHNhbmdyZSBwYXJhIGdsdWNvc2EvRU5TQU5VVF8yMDI0X0dMVUNPU0EuY3N2LmNzdi56aXA=",
+      "error": "HTTPError('502 Server Error: Bad Gateway for url: https://ensanut.insp.mx/encuestas/ensanutcontinua2024/descargas.php')"
+    },
+    {
+      "file": "ensanut/2024/ENSANUT_2024_GLUCOSA.Catálogo.xlsx",
+      "source": "https://ensanut.insp.mx/encuestas/ensanutcontinua2024/descargas.php",
+      "post_field": "ArchIdMDItQ29tcG9uZW50ZSBkZSBOVVRSSUNJw5NOLzA4LUN1ZXN0aW9uYXJpbyBmb3JtYXRvIGRlIG11ZXN0cmFzIHNhbmd1w61uZWFzLzA0LU11ZXN0cmFzIGRlIHNhbmdyZSBwYXJhIGdsdWNvc2EvRU5TQU5VVF8yMDI0X0dMVUNPU0EuQ2F0w6Fsb2dvLnhsc3g=",
+      "bytes": 142131,
+      "sha256": "9b24b064c0da11351c9460136bc54e132fdd979958be4bc2849325c626918704",
+      "status": 200
+    },
+    {
+      "file": "ensanut/2025/antro_2025_w.Catálogo.xlsx",
+      "source": "https://ensanut.insp.mx/encuestas/ensanutcontinua2025/descargas.php",
+      "post_field": "ArchIdMDItQ29tcG9uZW50ZSBkZSBOVVRSSUNJw5NOLzAxLUN1ZXN0aW9uYXJpbyBkZSBhbnRyb3BvbWV0csOtYSB5IHRlbnNpw7NuIGFydGVyaWFsL2FudHJvXzIwMjVfdy5DYXTDoWxvZ28ueGxzeA==",
+      "bytes": 268462,
+      "sha256": "a96ab44873c28e8d755e7324a602e3fc4347bc84dc3d557983d0d7437062e69c",
+      "status": 200
+    },
+    {
+      "file": "ensanut/2025/antro_2025_w.Cuestionarios.pdf",
+      "source": "https://ensanut.insp.mx/encuestas/ensanutcontinua2025/descargas.php",
+      "post_field": "ArchIdMDItQ29tcG9uZW50ZSBkZSBOVVRSSUNJw5NOLzAxLUN1ZXN0aW9uYXJpbyBkZSBhbnRyb3BvbWV0csOtYSB5IHRlbnNpw7NuIGFydGVyaWFsL2FudHJvXzIwMjVfdy5DdWVzdGlvbmFyaW9zLnBkZg==",
+      "bytes": 377336,
+      "sha256": "b9bc29172ad47fb7545ebf4fc328387946a28d2d1aab8cc159f67c9a479b1b6f",
+      "status": 200
+    },
+    {
+      "file": "ensanut/2025/antro_2025_w.csv.csv.zip",
+      "source": "https://ensanut.insp.mx/encuestas/ensanutcontinua2025/descargas.php",
+      "post_field": "ArchIdMDItQ29tcG9uZW50ZSBkZSBOVVRSSUNJw5NOLzAxLUN1ZXN0aW9uYXJpbyBkZSBhbnRyb3BvbWV0csOtYSB5IHRlbnNpw7NuIGFydGVyaWFsL2FudHJvXzIwMjVfdy5jc3YuY3N2LnppcA==",
+      "bytes": 1345877,
+      "sha256": "b1b4fe51933ecd518269607892563998f536049cbf108e0c835670108dcd0a1a",
+      "status": 200
+    },
+    {
+      "file": "ensanut/2025/Cuestionario_Muestras_Sangre_ENSANUT_2025.Cuestionarios.pdf",
+      "source": "https://ensanut.insp.mx/encuestas/ensanutcontinua2025/descargas.php",
+      "post_field": "ArchIdMDItQ29tcG9uZW50ZSBkZSBOVVRSSUNJw5NOLzA2LUN1ZXN0aW9uYXJpbyBmb3JtYXRvIGRlIG11ZXN0cmFzIHNhbmd1w61uZWFzL0N1ZXN0aW9uYXJpb19NdWVzdHJhc19TYW5ncmVfRU5TQU5VVF8yMDI1LkN1ZXN0aW9uYXJpb3MucGRm",
+      "bytes": 347445,
+      "sha256": "e91b50f6d1f3a053124759ac490fdbcd47ff61e10f85a2ac0895281f4bb4b235",
+      "status": 200
+    },
+    {
+      "file": "ensanut/2025/ENSANUT_2025_GLUCOSA.Catálogo.xlsx",
+      "source": "https://ensanut.insp.mx/encuestas/ensanutcontinua2025/descargas.php",
+      "post_field": "ArchIdMDItQ29tcG9uZW50ZSBkZSBOVVRSSUNJw5NOLzA2LUN1ZXN0aW9uYXJpbyBmb3JtYXRvIGRlIG11ZXN0cmFzIHNhbmd1w61uZWFzLyBNdWVzdHJhcyBkZSBzYW5ncmUgcGFyYSBnbHVjb3NhL0VOU0FOVVRfMjAyNV9HTFVDT1NBLkNhdMOhbG9nby54bHN4",
+      "error": "HTTPError('503 Server Error: Service Unavailable for url: https://ensanut.insp.mx/encuestas/ensanutcontinua2025/descargas.php')"
+    },
+    {
+      "file": "ensanut/2025/ENSANUT_2025_GLUCOSA.csv.csv.zip",
+      "source": "https://ensanut.insp.mx/encuestas/ensanutcontinua2025/descargas.php",
+      "post_field": "ArchIdMDItQ29tcG9uZW50ZSBkZSBOVVRSSUNJw5NOLzA2LUN1ZXN0aW9uYXJpbyBmb3JtYXRvIGRlIG11ZXN0cmFzIHNhbmd1w61uZWFzLyBNdWVzdHJhcyBkZSBzYW5ncmUgcGFyYSBnbHVjb3NhL0VOU0FOVVRfMjAyNV9HTFVDT1NBLmNzdi5jc3Yuemlw",
+      "bytes": 159962,
+      "sha256": "3e8325c8a68ace6c5a78233b363ae92b2a0634271ff46630f14a2a526be2931f",
+      "status": 200
+    },
+    {
+      "file": "ensanut/ENSANUT_ZENODO_v1.zip",
+      "source": "https://zenodo.org/records/22864832/files/ENSANUT_ZENODO_v1.zip?download=1",
+      "post_field": null,
+      "bytes": 8601206,
+      "sha256": "f9c51ce20742bcfd51963fee07e5468b419b42d22d9054b9c5dd6e3d976724e7",
+      "status": 200
+    },
+    {
+      "file": "nhanes3/second_exam_readme.txt",
+      "source": "https://wwwn.cdc.gov/nchs/data/nhanes3/3a/readme.txt",
+      "post_field": null,
+      "bytes": 14027,
+      "sha256": "7f8b369ead26410b6437341f227ef0d5d76532dcbb0ac3325f328eb03d6f1874",
+      "status": 200
+    },
+    {
+      "file": "chile/ENS2016_2017_official.rar",
+      "source": "https://epi.minsal.cl/wp-content/uploads/2018/09/Base_de_datos_Encuesta_Nacional_de_Salud_2016_2017(ENS)_Formulario_1_2_EX_MINSAL_EPI.rar",
+      "post_field": null,
+      "error": "HTTPError('403 Client Error: Forbidden for url: https://epi.minsal.cl/wp-content/uploads/2018/09/Base_de_datos_Encuesta_Nacional_de_Salud_2016_2017(ENS)_Formulario_1_2_EX_MINSAL_EPI.rar')"
+    },
+    {
+      "file": "chile/ENS2016_2017_official_http.rar",
+      "source": "http://epi.minsal.cl/wp-content/uploads/2018/09/Base_de_datos_Encuesta_Nacional_de_Salud_2016_2017(ENS)_Formulario_1_2_EX_MINSAL_EPI.rar",
+      "post_field": null,
+      "error": "HTTPError('403 Client Error: Forbidden for url: http://epi.minsal.cl/wp-content/uploads/2018/09/Base_de_datos_Encuesta_Nacional_de_Salud_2016_2017(ENS)_Formulario_1_2_EX_MINSAL_EPI.rar')"
+    }
+  ],
+  "recent_ENSANUT_retry": [
+    {
+      "file": "ensanut/2023/muestras_de_sangre_w8.Cuestionarios.pdf",
+      "source": "https://ensanut.insp.mx/encuestas/ensanutcontinua2023/descargas.php",
+      "post_field": "ArchIdMDItQ29tcG9uZW50ZSBkZSBOVVRSSUNJw5NOLzA4LUN1ZXN0aW9uYXJpbyBmb3JtYXRvIGRlIG11ZXN0cmFzIHNhbmd1w61uZWFzL211ZXN0cmFzX2RlX3NhbmdyZV93OC5DdWVzdGlvbmFyaW9zLnBkZg==",
+      "bytes": 217513,
+      "sha256": "f52a52effd50cc679daefb225e9aa2958ed62ced6a316cad6456ef901ac284ac",
+      "status": 200,
+      "retry": true
+    },
+    {
+      "file": "ensanut/2023/ENSANUT_2023_GLUCOSA.Catálogo.xlsx",
+      "source": "https://ensanut.insp.mx/encuestas/ensanutcontinua2023/descargas.php",
+      "post_field": "ArchIdMDItQ29tcG9uZW50ZSBkZSBOVVRSSUNJw5NOLzA4LUN1ZXN0aW9uYXJpbyBmb3JtYXRvIGRlIG11ZXN0cmFzIHNhbmd1w61uZWFzLzItTXVlc3RyYXMgZGUgc2FuZ3JlIHBhcmEgZ2x1Y29zYS9FTlNBTlVUXzIwMjNfR0xVQ09TQS5DYXTDoWxvZ28ueGxzeA==",
+      "bytes": 122000,
+      "sha256": "cf15395b6631bdf046175644c4fbdaa4043f87e4f3169d1b038c3f8138586e61",
+      "status": 200,
+      "retry": true
+    },
+    {
+      "file": "ensanut/2024/antropometria_ensanut2024_w.csv.csv.zip",
+      "source": "https://ensanut.insp.mx/encuestas/ensanutcontinua2024/descargas.php",
+      "post_field": "ArchIdMDItQ29tcG9uZW50ZSBkZSBOVVRSSUNJw5NOLzAxLUN1ZXN0aW9uYXJpbyBkZSBhbnRyb3BvbWV0csOtYSB5IHRlbnNpw7NuIGFydGVyaWFsL2FudHJvcG9tZXRyaWFfZW5zYW51dDIwMjRfdy5jc3YuY3N2LnppcA==",
+      "bytes": 1379667,
+      "sha256": "2230accae5815d5181ad972a119fce99e92952ee4f0bf79645d685e7d8bb3336",
+      "status": 200,
+      "retry": true
+    },
+    {
+      "file": "ensanut/2024/antropometria_ensanut2024_w.Catálogo.xlsx",
+      "source": "https://ensanut.insp.mx/encuestas/ensanutcontinua2024/descargas.php",
+      "post_field": "ArchIdMDItQ29tcG9uZW50ZSBkZSBOVVRSSUNJw5NOLzAxLUN1ZXN0aW9uYXJpbyBkZSBhbnRyb3BvbWV0csOtYSB5IHRlbnNpw7NuIGFydGVyaWFsL2FudHJvcG9tZXRyaWFfZW5zYW51dDIwMjRfdy5DYXTDoWxvZ28ueGxzeA==",
+      "bytes": 270720,
+      "sha256": "93d4a20230197eea461332088db32aafcf999eb2ef28bd20683a0d0c62229f31",
+      "status": 200,
+      "retry": true
+    },
+    {
+      "file": "ensanut/2024/formato_muestras_sangre_ensanut_2024.Cuestionarios.pdf",
+      "source": "https://ensanut.insp.mx/encuestas/ensanutcontinua2024/descargas.php",
+      "post_field": "ArchIdMDItQ29tcG9uZW50ZSBkZSBOVVRSSUNJw5NOLzA4LUN1ZXN0aW9uYXJpbyBmb3JtYXRvIGRlIG11ZXN0cmFzIHNhbmd1w61uZWFzL2Zvcm1hdG9fbXVlc3RyYXNfc2FuZ3JlX2Vuc2FudXRfMjAyNC5DdWVzdGlvbmFyaW9zLnBkZg==",
+      "bytes": 203773,
+      "sha256": "8122d55218786fd7877cbafd172566c75e541c26d799c94ed4199875997d5c6c",
+      "status": 200,
+      "retry": true
+    },
+    {
+      "file": "ensanut/2024/ENSANUT_2024_GLUCOSA.csv.csv.zip",
+      "source": "https://ensanut.insp.mx/encuestas/ensanutcontinua2024/descargas.php",
+      "post_field": "ArchIdMDItQ29tcG9uZW50ZSBkZSBOVVRSSUNJw5NOLzA4LUN1ZXN0aW9uYXJpbyBmb3JtYXRvIGRlIG11ZXN0cmFzIHNhbmd1w61uZWFzLzA0LU11ZXN0cmFzIGRlIHNhbmdyZSBwYXJhIGdsdWNvc2EvRU5TQU5VVF8yMDI0X0dMVUNPU0EuY3N2LmNzdi56aXA=",
+      "bytes": 216044,
+      "sha256": "eb71e95f655e140f0df18a27efaf667d1083ca637f1ae338283277f5ba071ef9",
+      "status": 200,
+      "retry": true
+    },
+    {
+      "file": "ensanut/2025/ENSANUT_2025_GLUCOSA.Catálogo.xlsx",
+      "source": "https://ensanut.insp.mx/encuestas/ensanutcontinua2025/descargas.php",
+      "post_field": "ArchIdMDItQ29tcG9uZW50ZSBkZSBOVVRSSUNJw5NOLzA2LUN1ZXN0aW9uYXJpbyBmb3JtYXRvIGRlIG11ZXN0cmFzIHNhbmd1w61uZWFzLyBNdWVzdHJhcyBkZSBzYW5ncmUgcGFyYSBnbHVjb3NhL0VOU0FOVVRfMjAyNV9HTFVDT1NBLkNhdMOhbG9nby54bHN4",
+      "bytes": 140385,
+      "sha256": "8018054a7dbb2943a38461226414a6e912f12c8f78b57798a0d7fef44de00f28",
+      "status": 200,
+      "retry": true
+    }
+  ],
+  "Chile": {
+    "title": "Encuesta Nacional de Salud, Chile ENS2016-2017",
+    "contributors": [
+      "Chile Ministerio de salud",
+      "Universidad Católica de Chile Pontificia"
+    ],
+    "doi": "10.17632/3myh3nzcy3.1",
+    "landing_page": "https://data.mendeley.com/datasets/3myh3nzcy3/1",
+    "download_endpoint": "https://data.mendeley.com/public-api/zip/3myh3nzcy3/download/1",
+    "license": "CC BY 4.0",
+    "date_downloaded": "2026-12-25",
+    "original_zip_bytes": 19675930,
+    "original_zip_sha256": "7cf0077d29a013c9f9a721462bc47a540a8b0f2170ce9c5e69ccf30ba29d6823",
+    "nested_sav_sha256": "0ea3e7b9a372c447e74e1e28aef5b8d73a6f20c2cbef435d1150861c76b85acb",
+    "archive_crc_ok": true,
+    "members": [
+      {
+        "name": "Encuesta Nacional de Salud, Chile ENS2016-2017/BasededatosEncuestaNacionaldeSalud2016-2017(ENS)Formulario1_2_EX.MINSAL_EPI(2)_CIDI_SF_Comunametalespesados.sav.zip",
+        "bytes": 4387718
+      },
+      {
+        "name": "Encuesta Nacional de Salud, Chile ENS2016-2017/ENS2017_F1(27abr).pdf",
+        "bytes": 1205250
+      },
+      {
+        "name": "Encuesta Nacional de Salud, Chile ENS2016-2017/ENS2017_F2(21abr).pdf",
+        "bytes": 1078889
+      },
+      {
+        "name": "Encuesta Nacional de Salud, Chile ENS2016-2017/Sobre-entrega-de-cuestionarios-F1-y-F2-ENS-2016-2017.pdf",
+        "bytes": 85758
+      },
+      {
+        "name": "Encuesta Nacional de Salud, Chile ENS2016-2017/Manual-de-Uso-de-la-base-de-datos-de-la-Encuesta-Nacional-de.pdf",
+        "bytes": 918931
+      },
+      {
+        "name": "Encuesta Nacional de Salud, Chile ENS2016-2017/Libro-de-Códigos-F1.pdf",
+        "bytes": 9167869
+      },
+      {
+        "name": "Encuesta Nacional de Salud, Chile ENS2016-2017/Libro-de-Códigos-F2.pdf",
+        "bytes": 8376762
+      }
+    ]
+  },
+  "clinical": [
+    {
+      "name": "Erbil_Iraq",
+      "doi": "10.17632/3snnp89967.1",
+      "landing": "https://data.mendeley.com/datasets/3snnp89967/1",
+      "url": "https://data.mendeley.com/public-api/zip/3snnp89967/download/1",
+      "license": "CC BY 4.0",
+      "file": "Erbil_Iraq_Mendeley_v1.zip",
+      "size": 103383,
+      "sha256": "65bc84d061944a7829e40b38f1734ad3f7b95618b7abc5f5cdd0f3b55d6757ec",
+      "entries": [
+        {
+          "name": "Erbil Diabetes Dataset/Dabetics-dataset.csv",
+          "bytes": 49390
+        },
+        {
+          "name": "Erbil Diabetes Dataset/readme.pdf",
+          "bytes": 94172
+        }
+      ],
+      "crc": "PASS"
+    },
+    {
+      "name": "Jilin_China",
+      "doi": "10.17632/m2mr2ffj3f.1",
+      "landing": "https://data.mendeley.com/datasets/m2mr2ffj3f/1",
+      "url": "https://data.mendeley.com/public-api/zip/m2mr2ffj3f/download/1",
+      "license": "CC BY 4.0",
+      "file": "Jilin_China_Mendeley_v1.zip",
+      "size": 9481,
+      "sha256": "589774491abb0c1e3dd6b1b514e86330409c42bf9537ad533b6342a67359119c",
+      "entries": [
+        {
+          "name": "Clinical biochemical indicators data set from pati/Clinical biochemical indicators data set from patients with Diabetic Nephropathy.csv",
+          "bytes": 25616
+        }
+      ],
+      "crc": "PASS"
+    },
+    {
+      "name": "DiabHealth",
+      "doi": "10.17632/x8z62gkhhw.1",
+      "landing": "https://data.mendeley.com/datasets/x8z62gkhhw/1",
+      "url": "https://data.mendeley.com/public-api/zip/x8z62gkhhw/download/1",
+      "license": "CC BY 4.0",
+      "file": "DiabHealth_Mendeley_v1.zip",
+      "size": 17570,
+      "sha256": "28a3402f2eee0c2cdccd9330687dc52647bdc271e7c265687919210859e0d558",
+      "entries": [
+        {
+          "name": "Biomarker Dataset for Prediabetes Classification U/Prediabetes.csv",
+          "bytes": 71736
+        }
+      ],
+      "crc": "PASS"
+    },
+    {
+      "name": "SexIndependentAngle",
+      "doi": "10.17632/dtxy4j6pcn.1",
+      "landing": "https://data.mendeley.com/datasets/dtxy4j6pcn/1",
+      "url": "https://data.mendeley.com/public-api/zip/dtxy4j6pcn/download/1",
+      "license": "CC BY 4.0",
+      "file": "SexIndependentAngle_Mendeley_v1.zip",
+      "size": 41505,
+      "sha256": "2833096476408a7df3dd51c62687f6938ef339d1a30a6c6f0d7f55815509adcf",
+      "entries": [
+        {
+          "name": "Supplementary Information Spreadsheet.ods",
+          "bytes": 43792
+        }
+      ],
+      "crc": "PASS"
+    },
+    {
+      "name": "China_BACE2",
+      "doi": "10.17632/h72yzh3wkd.3",
+      "landing": "https://data.mendeley.com/datasets/h72yzh3wkd/3",
+      "url": "https://data.mendeley.com/public-api/zip/h72yzh3wkd/download/3",
+      "license": "CC BY 4.0",
+      "file": "China_BACE2_Mendeley_v3.zip",
+      "size": 57328,
+      "sha256": "71aea37e0fa956602a4460388b37b4cabb45264c6c438d95a92812bf347a7841",
+      "entries": [
+        {
+          "name": "Elevated circulating BACE2 captures chronic glycem/Basic information.xlsx",
+          "bytes": 59751
+        }
+      ],
+      "crc": "PASS"
+    },
+    {
+      "name": "China_DKD",
+      "url": "https://data.mendeley.com/public-api/zip/4chr6vrrk8/download/1",
+      "error": "HTTP Error 502: Bad Gateway"
+    }
+  ],
+  "DiabetIA": [
+    {
+      "name": "DiabetIA_data_dictionary.xlsx",
+      "url": "https://repositorio-salud.conacyt.mx/jspui/bitstream/1000/296/4/data_dictionary.xlsx",
+      "bytes": 29150,
+      "sha256": "17c6c5e0fcd3e67459711c933c612f90bfbd61d8601093fe23adf2a9ced288ba",
+      "entries": [
+        [
+          "[Content_Types].xml",
+          1168
+        ],
+        [
+          "_rels/.rels",
+          588
+        ],
+        [
+          "xl/_rels/workbook.xml.rels",
+          698
+        ],
+        [
+          "xl/workbook.xml",
+          2173
+        ],
+        [
+          "xl/styles.xml",
+          3348
+        ],
+        [
+          "xl/theme/theme1.xml",
+          3721
+        ],
+        [
+          "xl/worksheets/sheet1.xml",
+          104177
+        ],
+        [
+          "xl/sharedStrings.xml",
+          52898
+        ],
+        [
+          "docProps/core.xml",
+          596
+        ],
+        [
+          "docProps/app.xml",
+          774
+        ]
+      ],
+      "license": "Attribution-NonCommercial (repository label)"
+    },
+    {
+      "name": "DiabetIA_Original_2023.zip",
+      "url": "https://repositorio-salud.conacyt.mx/jspui/bitstream/1000/296/5/hk_database_17ago2023.zip",
+      "bytes": 72765967,
+      "sha256": "ad6e5a181c5969a4450180213358bdcb8c1984b2c6ba49d5760b2a1e5757403c",
+      "entries": [
+        [
+          "hk_database.csv",
+          875908761
+        ]
+      ],
+      "license": "Attribution-NonCommercial (repository label)"
+    },
+    {
+      "name": "DiabetIA_ficha_tecnica.pdf",
+      "url": "https://repositorio-salud.conacyt.mx/jspui/bitstream/1000/296/6/1-Ficha%20Te%CC%81cnica%20--%20Base%20de%20Datos.pdf",
+      "bytes": 42453,
+      "sha256": "715ef407e25d0a65c38008d616dbc4947fe96408c08c7e6a521f930abee5ad29",
+      "entries": [],
+      "license": "Attribution-NonCommercial (repository label)"
+    }
+  ]
+}

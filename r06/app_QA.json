@@ -1,0 +1,7 @@
+{
+  "tested_selectable_rows": 1550,
+  "test": "actual JavaScript executed with mock DOM, actual embedded aggregate results; browser renderer unavailable locally",
+  "zero_and_invalid_geometry": "PASS",
+  "csv_download_handler": "PASS",
+  "failures": 0
+}
