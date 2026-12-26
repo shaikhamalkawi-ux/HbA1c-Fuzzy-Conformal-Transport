@@ -1,0 +1,15 @@
+{
+  "source_doi": "10.17632/x8z62gkhhw.1",
+  "sha256": "a97c7ff9d94521f37d3b75afa03048c5b1d7cc3dadc0c5fc7c496cdeff236a04",
+  "n_all": 604,
+  "n_metadata_aligned": 545,
+  "age_over85": 20,
+  "glucose_ge7": 40,
+  "metadata_violation_union": 59,
+  "license": "CC BY 4.0",
+  "seeds": 40,
+  "rows": 2400,
+  "paired_reports": false,
+  "source_training_n": 2219,
+  "scope": "independent reduced-feature transport; age topcoded 80 as training; no target tuning; known-diabetes exclusion cannot be checked from provided columns; full and restricted overlap"
+}

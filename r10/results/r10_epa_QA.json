@@ -1,0 +1,45 @@
+{
+  "source_doi": "10.23719/1531904",
+  "matched_positive_hours": 613,
+  "split_counts": [
+    246,
+    123,
+    122,
+    122
+  ],
+  "split_dates": [
+    [
+      "2019-05-01 00:00:00",
+      "2019-05-12 09:00:00"
+    ],
+    [
+      "2019-05-12 10:00:00",
+      "2019-05-18 08:00:00"
+    ],
+    [
+      "2019-05-18 10:00:00",
+      "2019-05-24 03:00:00"
+    ],
+    [
+      "2019-05-24 04:00:00",
+      "2019-05-29 22:00:00"
+    ]
+  ],
+  "data_hashes": {
+    "PA05_durango_pm25pm10.csv": "8d8c52b1168de234925f67a8c407ea7bb7384e6747b63bf0178e7247d27f4ac0",
+    "PA0num_durango_pm25pm10_data-dict.csv": "55041a14135356284f48e7d9c3125f887a2a877cdb3709179fdfff7e48857053",
+    "ref-met_durango_may.csv": "e314f036488b7c101f3d08e2e562f61f6475027ebbdf571cb3a7a0001219b92f",
+    "ref-met_durango_may_data-dict.csv": "45052da317990c93021317ed7d903b4a927b2cb590ab78cfcc879310115ec6f3",
+    "PA03_durango_pm25pm10.csv": "299e8e029e281371e25fd1fd5742ba7c3e7c8c6dd03a84ca12e6f4349a0672a3",
+    "PA01_durango_pm25pm10.csv": "da7a80e1751ccc047fac8f36b1c28fd074602990a666d534beb41d9d6b7d1e8c"
+  },
+  "min_sensor_records_per_hour": 30,
+  "critical_checks": 4880,
+  "thresholds": [
+    5,
+    10
+  ],
+  "unit_note": "Native repository concentration scale; no regulatory interpretation; dictionary labels ppm, article uses mass concentration. No unit conversion performed.",
+  "temporal_exchangeability_assumed": false,
+  "PA5_role": "untuned alternate sensor; same heldout hours, not independent subjects"
+}

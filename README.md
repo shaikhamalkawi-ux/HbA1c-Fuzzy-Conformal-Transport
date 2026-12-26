@@ -1,3 +1,6 @@
+# Decision Stability under Measurement Disagreement — R10
+**Latest 27 December 2026:** [R10 research release and reproducibility](r10/README.md) · [R10 aggregate dashboard](https://shaikhamalkawi-ux.github.io/HbA1c-Fuzzy-Conformal-Transport/r10.html)
+
 # Laboratory Report Disagreement and HbA1c Prediction — R09
 **Latest 26 December 2026:** [R09 research release and reproducibility](r09/README.md) · [R09 aggregate dashboard](https://shaikhamalkawi-ux.github.io/HbA1c-Fuzzy-Conformal-Transport/r09.html)
 R09 adds unequal-width common-dilation geometry (88,699 exact-rational assertions) and 500 multilayer resamples; no new participants. Previous releases preserved below.

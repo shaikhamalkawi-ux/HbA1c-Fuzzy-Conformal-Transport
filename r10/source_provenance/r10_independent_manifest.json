@@ -1,0 +1,45 @@
+{
+  "diabhealth": {
+    "doi": "10.17632/x8z62gkhhw.1",
+    "citation": "Maalouf, Maher; Jelinek, Herbert (2025). Biomarker Dataset for Prediabetes Classification Using Interpretable Machine Learning. Mendeley Data V1, CC BY 4.0",
+    "archive_url": "https://data.mendeley.com/public-api/zip/x8z62gkhhw/download/1",
+    "file_url": "https://data.mendeley.com/public-files/datasets/x8z62gkhhw/files/392edc7a-6ffe-4e45-b58e-4e868f7494b7/file_downloaded",
+    "csv_sha256": "a97c7ff9d94521f37d3b75afa03048c5b1d7cc3dadc0c5fc7c496cdeff236a04",
+    "csv_bytes": 71736,
+    "metadata_file_api": "https://data.mendeley.com/public-api/datasets/x8z62gkhhw/files?version=1&folder_id=root",
+    "intake_QA": "results/r10_diabhealth_QA.json"
+  },
+  "epa": {
+    "doi": "10.23719/1531904",
+    "citation": "U.S. EPA ORD, Collocated PurpleAir Sensors and T640 Reference Data, Phoenix May 2019; dataset last updated 2024-12-12",
+    "files": {
+      "PA05_durango_pm25pm10.csv": {
+        "url": "https://pasteur.epa.gov/uploads/10.23719/1531904/PA05_durango_pm25pm10.csv",
+        "sha256": "8d8c52b1168de234925f67a8c407ea7bb7384e6747b63bf0178e7247d27f4ac0"
+      },
+      "PA0num_durango_pm25pm10_data-dict.csv": {
+        "url": "https://pasteur.epa.gov/uploads/10.23719/1531904/PA0num_durango_pm25pm10_data-dict.csv",
+        "sha256": "55041a14135356284f48e7d9c3125f887a2a877cdb3709179fdfff7e48857053"
+      },
+      "ref-met_durango_may.csv": {
+        "url": "https://pasteur.epa.gov/uploads/10.23719/1531904/ref-met_durango_may.csv",
+        "sha256": "e314f036488b7c101f3d08e2e562f61f6475027ebbdf571cb3a7a0001219b92f"
+      },
+      "ref-met_durango_may_data-dict.csv": {
+        "url": "https://pasteur.epa.gov/uploads/10.23719/1531904/ref-met_durango_may_data-dict.csv",
+        "sha256": "45052da317990c93021317ed7d903b4a927b2cb590ab78cfcc879310115ec6f3"
+      },
+      "PA03_durango_pm25pm10.csv": {
+        "url": "https://pasteur.epa.gov/uploads/10.23719/1531904/PA03_durango_pm25pm10.csv",
+        "sha256": "299e8e029e281371e25fd1fd5742ba7c3e7c8c6dd03a84ca12e6f4349a0672a3"
+      },
+      "PA01_durango_pm25pm10.csv": {
+        "url": "https://pasteur.epa.gov/uploads/10.23719/1531904/PA01_durango_pm25pm10.csv",
+        "sha256": "da7a80e1751ccc047fac8f36b1c28fd074602990a666d534beb41d9d6b7d1e8c"
+      }
+    },
+    "intake_QA": "results/r10_epa_QA.json"
+  },
+  "acquired": "2026-12-27",
+  "clinical_rows_republished": false
+}

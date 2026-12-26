@@ -1,0 +1,11 @@
+{
+  "source_n": 2219,
+  "paired_n": 1912,
+  "anchor_n": 8070,
+  "seeds": 40,
+  "checks": 2370725,
+  "comparison_rows": 3840,
+  "radius_rows": 1120,
+  "critical_rows": 80,
+  "elapsed": 14.860591173171997
+}
