@@ -1,0 +1,24 @@
+{
+  "source_n": 2219,
+  "targets": {
+    "Chile-selected": 1179,
+    "NHANES-III-repeat-exam": 733
+  },
+  "anchor_person_disjoint": true,
+  "anchor_split_counts": [
+    3228,
+    3228,
+    1614
+  ],
+  "seeds_completed": 100,
+  "models": [
+    "affine_fasting",
+    "tree_cqr"
+  ],
+  "checks": 1529600,
+  "rows": 9600,
+  "finite_selections": 200,
+  "selected_expected": 200,
+  "elapsed_seconds": 70.22457766532898,
+  "clinical_guarantee": false
+}

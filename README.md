@@ -1,6 +1,14 @@
+# R07 — Measurement-anchored robust prediction under cross-population shift
+
+**Latest (26 December 2026):** [R07 research release and reproducibility](r07/README.md) · [R07 aggregate research dashboard](https://shaikhamalkawi-ux.github.io/HbA1c-Fuzzy-Conformal-Transport/r07.html) · [R06 archive](https://shaikhamalkawi-ux.github.io/HbA1c-Fuzzy-Conformal-Transport/r06.html).
+
+New external evidence: 739 NHANES III second-examination full-panel outcomes and four new reduced-input cohorts (10,760 eligible records). Exact feasible union, source-only risk-budget allocation, real paired report evaluation, and negative findings. Prior outcomes and code retained. Research aggregates only: no person-level records, clinical diagnosis or population guarantee.
+
+---
+
 # R06 — Measurement-anchored HbA1c report certification
 
-**Latest (26 December 2026):** [R06 research and reproducibility notes](r06/README.md) · [R06 live evidence explorer](https://shaikhamalkawi-ux.github.io/HbA1c-Fuzzy-Conformal-Transport/) · [R05 archived explorer](https://shaikhamalkawi-ux.github.io/HbA1c-Fuzzy-Conformal-Transport/r05.html).
+**R06 (26 December 2026):** [R06 research and reproducibility notes](r06/README.md) · [R06 archived evidence explorer](https://shaikhamalkawi-ux.github.io/HbA1c-Fuzzy-Conformal-Transport/r06.html) · [R05 archived explorer](https://shaikhamalkawi-ux.github.io/HbA1c-Fuzzy-Conformal-Transport/r05.html).
 
 R06 adds genuine paired glucose measurements, six historical US waves and a selected Chile cohort, two source-trained nonlinear ensembles, and reduced-panel secondary transport checks. Across 11 complete-panel target waves there are 33,774 wave records (not unique individuals). The Chile paired analysis has 1,179 observations. Coverage, interval width, calibration limitations and negative findings are reported together. Research-only; not a clinical tool.
 

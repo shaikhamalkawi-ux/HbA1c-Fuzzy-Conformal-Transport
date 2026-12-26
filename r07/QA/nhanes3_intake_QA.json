@@ -1,0 +1,179 @@
+{
+  "source_files": {
+    "first_lab": {
+      "n": 29314,
+      "sha256": "b87ae166c02e4907b08b7a52a1c01122b4173ec2970b891b624f43cedc038e48",
+      "offsets_one_based_inclusive": {
+        "SEQN": [
+          1,
+          5
+        ],
+        "HSSEX": [
+          15,
+          15
+        ],
+        "HSAGEIR": [
+          16,
+          17
+        ],
+        "HSAGEU": [
+          18,
+          18
+        ],
+        "PHPFAST": [
+          1263,
+          1267
+        ],
+        "TGP": [
+          1606,
+          1609
+        ],
+        "SGP": [
+          1758,
+          1760
+        ],
+        "GHP": [
+          1861,
+          1864
+        ],
+        "GHPMETH": [
+          1865,
+          1865
+        ],
+        "G1P": [
+          1866,
+          1870
+        ]
+      }
+    },
+    "second_lab": {
+      "n": 2596,
+      "sha256": "29f9fc2c63d3191fae86dea8429092cf202a9cf60ba7046b9513440f8841c2fe",
+      "offsets_one_based_inclusive": {
+        "SEQN": [
+          1,
+          5
+        ],
+        "MXPRDAYS": [
+          9,
+          10
+        ],
+        "PHRFAST": [
+          28,
+          32
+        ],
+        "TGR": [
+          358,
+          361
+        ],
+        "SGR": [
+          499,
+          501
+        ],
+        "GHR": [
+          590,
+          593
+        ],
+        "GHRMETH": [
+          594,
+          594
+        ],
+        "G1R": [
+          595,
+          599
+        ]
+      }
+    },
+    "second_exam": {
+      "n": 2596,
+      "sha256": "3ab1c4e145a4939d525367ee04e40ebfa77d1b5bf3ef2044cbc34ad8ddca1b37",
+      "offsets_one_based_inclusive": {
+        "SEQN": [
+          1,
+          5
+        ],
+        "BMRBMI": [
+          284,
+          287
+        ]
+      }
+    }
+  },
+  "source_citation": "CDC/NCHS, NHANES III 1988\u20131994, Series 11 No. 1A laboratory and No. 3A repeat examination/lab (https://wwwn.cdc.gov/nchs/nhanes/nhanes3/default.aspx)",
+  "eligibility": "Age >=20 at interview in years; glucose, HbA1c, reference triglycerides and BMI positive measured; HbA1c method 1\u20134; measured fasting duration [8,24) h; ages capped 80 to match R06; complete first plasma and alternative report required for paired endpoints. No fasting imputation. Unweighted selected second-exam panel; no population estimates. Second visit HbA1c as released; assay equivalence not asserted.",
+  "first_second_linked": 2596,
+  "adult": 2160,
+  "all_second_exam_eligible": 739,
+  "same_visit_outcome_pairs": 733,
+  "repeat_visit_outcome_candidates": 679,
+  "repeat_visit_contract_calibration_n": 388,
+  "repeat_visit_holdout_outcome_pairs": 324,
+  "distinct_first_visit_anchor_n": 8070,
+  "anchor_person_overlap": 0,
+  "repeat_cal_heldout_person_overlap": 0,
+  "same_contracts_first_visit_nonrepeat": {
+    "90_sym": [
+      0.10733262486716255,
+      0.10733262486716255
+    ],
+    "90_asym": [
+      0.11556603773584906,
+      0.09090909090909083
+    ],
+    "95_sym": [
+      0.13710450623202297,
+      0.13710450623202297
+    ],
+    "95_asym": [
+      0.14259086672879773,
+      0.12529002320185612
+    ]
+  },
+  "repeat_contract_previous_over_current": {
+    "90_sym": [
+      0.1363088057901085,
+      0.1363088057901085
+    ],
+    "90_asym": [
+      0.11590038314176254,
+      0.14819944598337953
+    ],
+    "95_sym": [
+      0.16465422612513714,
+      0.16465422612513714
+    ],
+    "95_asym": [
+      0.15518744551002617,
+      0.20693277310924363
+    ]
+  },
+  "same_visit_containment": {
+    "90_sym": 0.9140518417462483,
+    "90_asym": 0.9181446111869032,
+    "95_sym": 0.9645293315143247,
+    "95_asym": 0.9618008185538881
+  },
+  "repeat_visit_containment": {
+    "90_sym": 0.8981481481481481,
+    "90_asym": 0.8888888888888888,
+    "95_sym": 0.9382716049382716,
+    "95_asym": 0.9475308641975309
+  },
+  "repeat_contract_days_median": 16.0,
+  "repeat_holdout_days_median": 16.0,
+  "same_visit_method_counts": {
+    "1.0": 447,
+    "2.0": 156,
+    "3.0": 88,
+    "4.0": 42
+  },
+  "repeat_visit_method_counts": {
+    "1.0": 201,
+    "2.0": 66,
+    "3.0": 36,
+    "4.0": 21
+  },
+  "fixed5_same": 0.6207366984993179,
+  "fixed5_repeat_holdout": 0.5216049382716049,
+  "interpretation": "Previously R06 used NHANES III first/repeat glucose disagreement anchors without second-exam HbA1c outcome tests. R07 uses unweighted selected reexamination outcome panel, not a new country nor pristine untouched cohort; first-visit anchor excludes every second-exam ID. Actual cross-visit report substitution includes biological/time change; not pure assay error. Repeat outcome and contract subsets split by ID hash. Source model training remains NHANES 2017\u20132018 only."
+}

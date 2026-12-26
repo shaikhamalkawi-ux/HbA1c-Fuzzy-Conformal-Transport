@@ -1,0 +1,5 @@
+{
+  "tests": 35,
+  "allPass": true,
+  "scope": "JS runtime with minimal DOM stubs; no layout/browser rendering"
+}

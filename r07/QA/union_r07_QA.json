@@ -1,0 +1,62 @@
+{
+  "source_n": 2219,
+  "chile_paired_n": 1179,
+  "split_count": 100,
+  "seed_start": 20261001,
+  "seed_end": 20261100,
+  "models": [
+    "tree_cqr",
+    "qrf5",
+    "boost5"
+  ],
+  "radii": {
+    "zero": [
+      0.0,
+      0.0
+    ],
+    "fixed5": [
+      0.05,
+      0.05
+    ],
+    "fixed10": [
+      0.1,
+      0.1
+    ],
+    "III_same90_asym": [
+      0.11515151515151512,
+      0.0911016949152541
+    ],
+    "III_repeat95_asym": [
+      0.15224191866527637,
+      0.18887451487710227
+    ],
+    "Finland90_asym": [
+      0.05369127516778527,
+      0.06227758007117434
+    ],
+    "Finland95_asym": [
+      0.07305194805194803,
+      0.3550724637681162
+    ]
+  },
+  "aggregate_rows": 168,
+  "split_rows": 16800,
+  "checks": {
+    "containment": 1413300,
+    "tree_oracle": 825300,
+    "legacy_hull": 24759,
+    "gap_identity": 2475900,
+    "zero_equals_naive": 353700
+  },
+  "elapsed_seconds": 140.11,
+  "source_files": {
+    "TRIGLY_J.xpt": "3995696f9686ad84aeb008c655639387adb45df5b6bee953acde6f474fe06ffc",
+    "GLU_J.xpt": "5b38897d0d7bfbc69dd9ca74ffdaf2f6a9bed5a91d4a7bf46e07f1332cc3379e",
+    "GHB_J.xpt": "35f07094573a0061a03ed609a5a363b34eb1b1c7065d1623b43d72e132a8a654",
+    "FASTQX_J.xpt": "f28e3f41ab423e712c7a70c1952a1a257096b153765840f4f10929c0721e44c1",
+    "DEMO_J.xpt": "c0b46e0345ea19404928656277c8b0d10b0cca348a9b2fe4fc3c67e8b7ee73ec",
+    "BMX_J.xpt": "8d675e42d8826ac98714b2c3dd4c5138a5e353fb4424f7eff5e6db4a01ce838a"
+  },
+  "chile_file_sha256": "0ea3e7b9a372c447e74e1e28aef5b8d73a6f20c2cbef435d1150861c76b85acb",
+  "note": "R06-exposed selected Chile outcome cohort; this is a new method comparison, not pristine external sample. Selected-sample weighted sensitivity only. Split dispersion is not population sampling CI."
+}

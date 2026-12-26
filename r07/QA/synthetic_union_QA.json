@@ -1,0 +1,7 @@
+{
+  "deterministic_checks": 11,
+  "random_union_cases": 1000,
+  "random_membership_checks": 30000,
+  "result": "pass",
+  "scope": "synthetic algorithmic verification only, not patient or external-validation evidence"
+}

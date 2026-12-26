@@ -1,0 +1,40 @@
+{
+  "target_n": 739,
+  "source_n": 2219,
+  "source_seeds": [
+    20261001,
+    20261100
+  ],
+  "models": [
+    "affine_full",
+    "affine_fasting",
+    "log_fasting",
+    "spline_fasting",
+    "gam_fasting",
+    "tree_cqr",
+    "qrf5",
+    "boost5"
+  ],
+  "group_counts": {
+    "all": 739,
+    "20-39": 282,
+    "40-64": 298,
+    "65+": 159,
+    "method1_Diamat1": 449,
+    "method2_Diamat2": 160,
+    "method3_Diamat3": 88,
+    "method4_affinity": 42,
+    "male": 353,
+    "female": 386,
+    "glucose<100": 486,
+    "glucose100-125": 199,
+    "glucose>=126": 54
+  },
+  "split_rows": 10400,
+  "aggregate_rows": 104,
+  "bootstrap_rows": 832,
+  "bootstrap_draws": 2000,
+  "bootstrap_label": "conditional descriptive IID resampling of selected-panel observations; no complex-survey population inference; not repeated-split standard error",
+  "fit_source_only": true,
+  "elapsed_seconds": 47.46231293678284
+}

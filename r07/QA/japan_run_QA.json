@@ -1,0 +1,13 @@
+{
+  "completed_splits": 100,
+  "first_seed": 20261001,
+  "last_seed": 20261100,
+  "n_rows_split_metrics": 3000,
+  "elapsed_seconds": 27.817706204001297,
+  "source_only_fit_calibration": true,
+  "target_no_refit": true,
+  "exact_hull_clean_containment_asserted": true,
+  "bootstrap_replications": 2000,
+  "bootstrap_case_control_stratified": true,
+  "participant_level_outputs_written": false
+}

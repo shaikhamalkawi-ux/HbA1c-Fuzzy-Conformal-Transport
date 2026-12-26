@@ -1,0 +1,96 @@
+{
+  "eligible": [
+    {
+      "country_cohort": "Bangladesh",
+      "dataset_doi": "10.17632/2yxpv6s4d7.1",
+      "article_doi": "10.1371/journal.pgph.0002715",
+      "correction_doi": "10.1371/journal.pgph.0006352",
+      "citation": "Barman, Nilima (2023), Adverse childhood experience and type 2 Diabetes, Mendeley Data V1. Barman, Islam & Haque (2024), PLOS Global Public Health 4(6):e0002715.",
+      "license": "CC BY 4.0",
+      "download_uri": "https://data.mendeley.com/public-files/datasets/2yxpv6s4d7/files/a3d7ceba-386c-469c-b88d-a71a32f59d0f/file_downloaded",
+      "original_filename": "ACE and T2DM mandeley data.sav",
+      "original_sha256": "f6e4ef562955857d640f46fb5a6de6de7f764743291f1f3730d74553c77df3db",
+      "original_rows": 271,
+      "eligible_rows": 268,
+      "notes": "Case-control; two implausible HbA1c values excluded, no decimal correction; Table 1 units verified; correction unrelated to glycemic units.",
+      "original_size_bytes": 44069
+    },
+    {
+      "country_cohort": "India",
+      "dataset_doi": "10.1371/journal.pone.0200775.s001",
+      "article_doi": "10.1371/journal.pone.0200775",
+      "citation": "Nayak VKR, Raghurama Nayak K, Vidyasagar S, Kamath A (2018). Body composition analysis, anthropometric indices and lipid profile markers as predictors for prediabetes. PLOS ONE.",
+      "license": "CC BY (publisher)",
+      "download_uri": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0200775.s001&type=supplementary",
+      "original_filename": "pone.0200775.s001.xlsx",
+      "original_sha256": "87b870003536fb7925447b2a64913b939c9ce0683dc27562d870af071c93c0cb",
+      "original_rows": 167,
+      "eligible_rows": 167,
+      "notes": "Selected prediabetes and healthy controls; group selection based on HbA1c/fasting glucose, not population transport; Table 1 units verified; 12h overnight protocol, no measured duration per person.",
+      "original_size_bytes": 36404
+    },
+    {
+      "country_cohort": "Dalian_China",
+      "dataset_doi": "10.1371/journal.pone.0166597.s001",
+      "article_doi": "10.1371/journal.pone.0166597",
+      "citation": "Wang B, Liu M-C, Li X-Y, et al. (2016). Cutoff Point of HbA1c for Diagnosis of Diabetes Mellitus in Chinese Individuals. PLOS ONE.",
+      "license": "CC BY (publisher)",
+      "download_uri": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0166597.s001&type=supplementary",
+      "original_filename": "pone.0166597.s001.rar",
+      "original_sha256": "24e8a9dc34af784ef970259ffe3adc16970e1f74f481a3e3d406dd9a513aaed3",
+      "extracted_xls_sha256": "3492438683ca4958d40dbb22e05c301d0809824ae749c8d8a287e5661ba0f6b6",
+      "original_rows": 10300,
+      "eligible_rows": 10178,
+      "notes": "Two Dalian communities, ages 40\u201390, raw workbook Sheet2 codebook units verified; primary all eligible biochemical rows, fundus-code1/2 proxy n=8367 distinct from original analytic n=8391. Person fasting hours absent, >=8h protocol. No national claims.",
+      "original_size_bytes": 1132694
+    },
+    {
+      "country_cohort": "Japan",
+      "dataset_doi": "10.1371/journal.pone.0245678.s001",
+      "article_doi": "10.1371/journal.pone.0245678",
+      "citation": "Kurose S, Onishi K, Takao N, Miyauchi T, Takahashi K, Kimura Y (2021). Association of serum adiponectin and myostatin levels with skeletal muscle in patients with obesity: A cross-sectional study. PLOS ONE.",
+      "license": "CC BY (publisher)",
+      "download_uri": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0245678.s001&type=supplementary",
+      "original_filename": "pone.0245678.s001.xlsx",
+      "original_sha256": "9a2e72edc13577c08cd21728f8c19f70d8731712a6b31292ec7686f6f82d5fe9",
+      "original_rows": 149,
+      "eligible_rows": 147,
+      "notes": "Osaka obesity outpatient clinic, not NAGALA; 2 younger than 20 excluded; 24 diabetes and 123 non-diabetes obese patients, not healthy controls. Table 1 units verified; fasting duration not given. Abstract n148 vs Table/workbook n149.",
+      "original_size_bytes": 63877
+    }
+  ],
+  "noneligible": [
+    {
+      "candidate": "Iraq Medical City 10.17632/wj9rwkp9c2.1",
+      "reason": "Actual CSV omits glucose despite landing description."
+    },
+    {
+      "candidate": "China rural study 10.1371/journal.pone.0186172",
+      "reason": "Actual SAV omits HbA1c."
+    },
+    {
+      "candidate": "Denmark ADDITION-PRO 10.1371/journal.pone.0123062",
+      "reason": "Actual SAS data omits TG; not eligible for fixed 4-input model."
+    },
+    {
+      "candidate": "Uganda iron deficiency 10.1371/journal.pone.0323034",
+      "reason": "Actual CSV has categorical BMI, no age and no TG; not eligible."
+    },
+    {
+      "candidate": "Indonesia I-FABP 10.1371/journal.pone.0279915",
+      "reason": "Actual XLSX omits measured fasting glucose."
+    },
+    {
+      "candidate": "Nepal workplace trial 10.1371/journal.pone.0301826",
+      "reason": "Actual CSV food-consumption survey fields only; no glycemic panel."
+    },
+    {
+      "candidate": "China Guilin gestational 10.5061/dryad.rv15dv4g6",
+      "reason": "Metadata available, official file download unauthorized; not acquired."
+    },
+    {
+      "candidate": "ShanghaiT1DM/T2DM 10.6084/m9.figshare.21600933.v5",
+      "reason": "DataCite metadata available, official Figshare page/API 403; not acquired."
+    }
+  ]
+}
