@@ -1,0 +1,7 @@
+{
+  "maps": 3001,
+  "initial_singleton": 2397,
+  "oracle_checks": 60471,
+  "boundary_checks": 7040,
+  "failures": 0
+}

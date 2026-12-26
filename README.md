@@ -1,3 +1,6 @@
+# Exact Prediction Sets and Decision-Stability Radii under Measurement Disagreement — R11
+**Latest 27 December 2026:** [R11 research release](r11/README.md) · [R11 dashboard](https://shaikhamalkawi-ux.github.io/HbA1c-Fuzzy-Conformal-Transport/r11.html). Directional affine endpoint certificate and source-matched direct ordinal comparisons. Earlier releases preserved below.
+
 # Decision Stability under Measurement Disagreement — R10
 **Latest 27 December 2026:** [R10 research release and reproducibility](r10/README.md) · [R10 aggregate dashboard](https://shaikhamalkawi-ux.github.io/HbA1c-Fuzzy-Conformal-Transport/r10.html)
 

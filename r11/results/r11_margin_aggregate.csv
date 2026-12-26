@@ -1,0 +1,5 @@
+model,cohort,n,initial,right_0436,left_0436,either_0436,right_attained,left_attained
+affine_fasting,Chile,47160,4571,675,330,1005,1733,0
+affine_fasting,NHANES III,29320,9096,2455,80,2535,8463,0
+tree_cqr,Chile,47160,3780,60,434,494,43,3524
+tree_cqr,NHANES III,29320,3090,342,100,440,642,719

@@ -1,0 +1,12 @@
+{
+  "source_n": 2219,
+  "actual_paired_n": 1912,
+  "anchor_n": 8070,
+  "splits": 40,
+  "rows": 7680,
+  "exact_mask_comparisons": 4588800,
+  "critical_checks": 4588030,
+  "near_event_excluded": 770,
+  "elapsed": 10.576690435409546,
+  "failures": 0
+}
