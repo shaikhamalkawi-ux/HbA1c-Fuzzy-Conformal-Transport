@@ -1,0 +1,9 @@
+{
+  "random_unequal_maps": 10000,
+  "deterministic_maps": 4,
+  "equal_width_reductions": 1000,
+  "exact_assertions": 88699,
+  "disconnected_test_configurations": 14771,
+  "oracle": "independent intersection graph and endpoint sweep, exact fractions",
+  "passed": true
+}

@@ -1,0 +1,17 @@
+{
+  "assay_rows": 3200,
+  "source_n": 2219,
+  "anchor_n": 8070,
+  "anchor_person_overlap": 0,
+  "targets": {
+    "Chile": 1179,
+    "NHANES III": 733
+  },
+  "nonbootstrap_seeds": 40,
+  "bootstrap_replicates": 500,
+  "rows": 24800,
+  "inclusion_checks": 9479696,
+  "elapsed_s": 19.8198139667511,
+  "target_covariates_used_only_by_weighted_baseline": true,
+  "no_target_outcome_selection": true
+}

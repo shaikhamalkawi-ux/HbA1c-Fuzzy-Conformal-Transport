@@ -1,0 +1,18 @@
+{
+  "R08_split_rows_replicated": 6080,
+  "numeric_fields_per_row": 14,
+  "numeric_field_matches": 85120,
+  "assay_rows_replicated": 3200,
+  "primary_aggregate_rows_matched": 120,
+  "new_bootstrap_replicates": 468,
+  "all_bootstrap_replicates": 500,
+  "additional_inclusion_checks": 7158528,
+  "all_inclusion_checks": 9479696,
+  "source_n": 2219,
+  "anchor_n": 8070,
+  "targets": {
+    "Chile": 1179,
+    "NHANES III": 733
+  },
+  "passed": true
+}
