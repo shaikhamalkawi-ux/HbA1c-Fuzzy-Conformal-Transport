@@ -44,3 +44,13 @@ for (c,m,lev),g in d.groupby(['cohort','model','level']):
   s.append(f'{c}, {"A5" if m=="affine_fasting" else "T5"}'*(i==0)+f' & {nms[x.method]} & {lev*100:.0f} & {f(x.coverage)} & {f(x.category_coverage)} & {f(x.singleton)} & {f(x.joint_wrong)} & {f(x.width,1)}'+r'\\')
  s.append(r'\midrule')
 s.append(r'\end{longtable}');(l/'s_r10_decision.tex').write_text('\n'.join(s))
+# Paired split sensitivity: preserve matched split identifiers.
+x=comp=pd.read_csv(r/'r10_decision_splits.csv')
+x=x[x.level.eq(.9)].pivot(index=['seed','cohort','model'],columns='method',values=['coverage','singleton','joint_wrong','width'])
+contrasts=[]
+for (cohort,model),g in x.groupby(level=['cohort','model']):
+ for comparator in ('naive_bins','report_resampled','residual_two_interval','sym_fixed','asym_selected'):
+  for met in ('coverage','singleton','joint_wrong','width'):
+   z=g[met]['sym_selected']-g[met][comparator]
+   contrasts.append(dict(cohort=cohort,model=model,comparator=comparator,metric=met,n=len(z),mean=z.mean(),p025=z.quantile(.025),p975=z.quantile(.975)))
+pd.DataFrame(contrasts).to_csv(r/'r10_paired_contrasts.csv',index=False)
