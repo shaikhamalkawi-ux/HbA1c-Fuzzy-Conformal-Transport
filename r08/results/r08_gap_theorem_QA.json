@@ -1,0 +1,15 @@
+{
+  "equal_radius_trials": 10000,
+  "assertions": 30004,
+  "bridge_radii": [
+    0.05,
+    0.12,
+    0.2
+  ],
+  "bridge_gap_lengths": [
+    0.0,
+    2.0,
+    0.0
+  ],
+  "all_pass": true
+}

@@ -1,0 +1,8 @@
+{
+  "regimes": 2160,
+  "synthetic_case_evaluations": 864000,
+  "radius_activation_checks": 13909,
+  "nonmonotonic_gap_trajectories_of_1000": 990,
+  "no_patient_data": true,
+  "elapsed_s": 36.629613161087036
+}

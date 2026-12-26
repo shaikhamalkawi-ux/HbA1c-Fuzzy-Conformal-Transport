@@ -1,0 +1,14 @@
+{
+  "comparison_split_rows": 6080,
+  "aggregate_rows": 160,
+  "max_aggregate_abs_error": 2.842170943040401e-14,
+  "all_case_issuance_identity_checks": 6080,
+  "finite_hull_event_checks": 2428,
+  "simulation_replicate_rows": 2160,
+  "simulation_aggregate_rows": 216,
+  "simulation_geometry_identity_checks": 6480,
+  "assay_split_rows": 3200,
+  "assay_aggregate_rows": 80,
+  "assay_counts_sum": 733,
+  "all_pass": true
+}

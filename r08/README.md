@@ -1,0 +1,23 @@
+# R08 — Exact feasible prediction sets for disagreeing laboratory reports
+
+Project **131p3 H1 HbA1c** · 26 December 2026. Research audit, not clinical software.
+R07 is immutable. No new real participant records are claimed in R08: the heterogeneous target record count remains 45,273 (34,513 full panel and 10,760 newly eligible reduced-panel records from R07). The direct paired cohorts contain 1,179 selected Chile and 733 historical NHANES III same-visit outcomes; all 2,596 repeat-exam IDs were excluded from the 8,070 first-visit anchor before eligibility. R08 is a retrospective extension on these already-exposed endpoints.
+
+## New evidence
+- Sharp equal-width gap threshold and finite radius-event geometry, with explicit endpoint-attainment convention, proof, and abstention-inclusive risk statement. 30,004 sharp identity/bridge checks and 13,909 activation checks passed; radius profiles can be nonmonotone.
+- 864,000 synthetic case evaluations across 216 factorial settings (10 replicates each). At SD 0.15, one tree depth 3, nominal 90% and 20% report radius, 75.675% disconnected, hull width 2.618, union length 1.304, coverage 97.075%/95.175% (hull/union). These are synthetic, not clinical savings; R07 found zero real gaps in selected Chile.
+- Ten real-pair procedures, 80/90/95% levels, 40 source splits and 32 within-fold multilayer empirical resamples. 6,080 comparison rows, 2,321,168 finite paired inclusion checks; 3,200 historical assay-specific split rows. No target-outcome tuning. Estimated-weight baseline uses unlabeled target covariates; transport assumptions are not established. Direct report-resampled and local normalized competitors can be much narrower; the hull is not uniformly best.
+- A5 NHANES III nominal 90% symmetric selected hull coverage 97.71%, issued width 2.769 and score 2.896; uniform 99.29%, 3.167, 3.290; direct report-resampling 90.73%, 1.687, 2.527. Chile symmetric hull 94.29%, 3.899, 5.122 vs uniform 93.74%, 3.704, 5.113. Coverage includes abstentions, issued widths/scores exclude them. Clinical utility not demonstrated. In NHANES III method codes 1–4 have 447/156/88/42 rows; no assay conversion because no validated contemporaneous bridge. 
+- R07 originally reported zero real-data gaps; results retained. Simulation does not inflate the patient record count.
+- New vector figures: workflow, exact radius bridge, all 90%-nominal simulation factorial cells, empirical Pareto frontier, independent reduced cohorts. Old R06/R07 figures are retained in supplementary material with context.
+- Application: https://shaikhamalkawi-ux.github.io/HbA1c-Fuzzy-Conformal-Transport/r08.html ; previous release: r07.html.
+
+## Reproduction
+Use Python 3.12 and R07/R06 dependency lock and verified original source inputs. The complete Drive release includes the older package, original deposits separately labeled private, R07 aggregate data, all R08 split tables, exact code, LaTeX, figures and QA. Public repository contains original open code and aggregate research evidence only, not participant-level raw/derived observations; full split tables can be recreated.
+1. Restore R06 input layout using official sources and R07 README; run the inherited prepare_nhanes3_outcomes.py to create private same-visit outcome and anchor tables. Preserve the verified fingerprints.
+2. From the GitHub root, set PYTHONPATH=r08/code:r07/code:r06:. (in the complete Drive archive, PYTHONPATH=code is sufficient); set OPENBLAS_NUM_THREADS=1 and OMP_NUM_THREADS=1. Run benchmark_r08.py --root <restored_root> --anchor <private>/same_visit_anchor_pairs.csv --repeat <private>/same_visit_outcomes.csv --out <results>. Defaults 40 seeds and 32 multilayer resampling replicates. 
+3. Run simulation_r08.py --out <results> and test_gap_theorem_r08.py --out <results>/r08_gap_theorem_QA.json. Then verify_r08.py --results <results> --out <QA>/aggregate_reconciliation_R08.json.
+4. Run build_r08_figures.py --results <results> --latex <latex> --app <app>/data_r07.json, build_r08_tables.py --results <results> --latex <latex> and build_r08_app.py --results <results> --app <app>. The latter uses retained R07 template and aggregate data. No target outcome or participant-level app.
+5. Compile main.tex and supplement.tex. Run test_app_r08.js against the standalone HTML with Chromium via Playwright (set CHROME_BIN if required).
+
+Original code CC0 where applicable; external sources and inherited materials retain their terms. Research draft, all authors, ethics applicability, funding, competing interests, and contributions require investigator approval. Journal formatting and prospective matched-assay validation remain outside this revision. No guarantee of acceptance, population coverage, or clinical readiness.
