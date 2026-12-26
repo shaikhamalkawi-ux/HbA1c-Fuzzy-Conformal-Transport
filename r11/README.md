@@ -3,7 +3,7 @@
  
 ## R11 scientific additions
 * Directional certificate for finite affine lower and upper endpoints with independent slopes, asymmetric relative report support and endpoint attainment. Theorem 4 specializes to R10's constant-cell threshold.
-* Independent exact-rational verification (3,001 maps; 60,470 assertions, 7,039 exact-event comparisons). The clinical rerun uses the source's 2,219 development records, 1,912 actual-pair outcomes and frozen 40 splits; 4,588,800 exact category masks and 4,588,030 away-from-boundary certificate assertions agree; 770 near-event comparisons excluded only from the latter.
+* Independent exact-rational verification (3,001 maps; 60,471 assertions, 7,040 exact-event comparisons). The clinical rerun uses the source's 2,219 development records, 1,912 actual-pair outcomes and frozen 40 splits; 4,588,800 exact category masks and 4,588,030 away-from-boundary certificate assertions agree; 770 near-event comparisons excluded only from the latter.
 * Direct multinomial logistic and classification-tree confidence and conformal alternatives, plus source-yield-matched comparisons. 7,680 aggregate split rows. No new participants or raw outcomes; no target-selected operating settings. The earlier numerical, clinical and sensor evidence remains archived (45,877 external outcome records, not unique people; separate sensor audit 613 common hours with 122 test hours).
 * New directional stability, risk–yield, cohort flow and device transfer figures. Application adds interactive direction and aggregate comparison tabs; local script test covers 164 checks.
  
