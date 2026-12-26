@@ -70,7 +70,7 @@ e=pd.read_csv(r/'r10_epa_results.csv').query('level==.9 and method in ["naive","
 fig,axs=plt.subplots(1,3,figsize=(10.4,3.3),constrained_layout=True)
 for i,(report,g) in enumerate(e.groupby('report')):
  z=g.set_index('method').loc[['naive','fixed_split_risk']];c=['#007a78','#355e93'][i]
- axs[0].bar(np.arange(2)+i*.31,z.coverage*100,.29,label=report,color=c);axs[1].bar(np.arange(2)+i*.31,z.width,.29,label=report,color=c)
+ axs[0].bar(np.arange(2)+i*.31,z.coverage*100,.29,label=report.replace("PA3","PA03").replace("PA5","PA05"),color=c);axs[1].bar(np.arange(2)+i*.31,z.width,.29,label=report.replace("PA3","PA03").replace("PA5","PA05"),color=c)
  k=z.loc['fixed_split_risk'];axs[2].bar(i,k.pair_containment*100,.58,color=c);axs[2].text(i,k.pair_containment*100+2,f'{100*k.pair_containment:.1f}%',ha='center',fontsize=9)
 for j,ax in enumerate(axs):
  ax.grid(axis='y',alpha=.15)
