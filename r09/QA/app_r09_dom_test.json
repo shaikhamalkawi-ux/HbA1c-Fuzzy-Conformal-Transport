@@ -1,0 +1,5 @@
+{
+  "passed": true,
+  "checks": 121,
+  "scope": "Actual script execution with stub DOM; no browser layout or rendering verified"
+}
