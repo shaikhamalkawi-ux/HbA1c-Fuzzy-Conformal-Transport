@@ -1,5 +1,5 @@
 const assert=require("node:assert/strict"),fs=require("node:fs"),R=require("./practical_r13.js");
-const e=JSON.parse(fs.readFileSync(require("path").join(__dirname,"../results/practical_examples_r13.json"))).epa;
+const p=require("path");const local=p.join(__dirname,"practical_examples_r13.json");const e=JSON.parse(fs.readFileSync(fs.existsSync(local)?local:p.join(__dirname,"../results/practical_examples_r13.json"))).epa;
 const close=(a,b)=>assert.ok(Math.abs(a-b)<1e-10);
 const row={label:e.hour,alternative:e.alternative,lower_radius_pct:100*e.radius,upper_radius_pct:100*e.radius,reference:e.reference,outcome:e.outcome};
 const z=R.audit(row,{kind:"tree",cells:e.cells},[5,10]);close(z.lo,e.feasible[0]);close(z.hi,e.feasible[1]);assert.deepEqual(z.union,e.prediction_union);assert.equal(z.reference_in,true);assert.equal(z.outcome_in,true);assert.match(z.decision,/withhold/);
