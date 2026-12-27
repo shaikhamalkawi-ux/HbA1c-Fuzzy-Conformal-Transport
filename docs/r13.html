@@ -1,0 +1,179 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Exact Prediction Sets and Decision-Stability Radii under Measurement Disagreement</title>
+<style>
+:root{font:16px/1.55 system-ui,sans-serif;color:#162331;background:#f3f6f8}*{box-sizing:border-box}body{margin:0}main{max-width:1100px;margin:auto;padding:24px}header{padding:24px 0 16px;border-bottom:2px solid #d6e1e5}h1{font-size:clamp(1.6rem,3vw,2.4rem);line-height:1.17;max-width:900px;margin:0 0 12px}h2{font-size:1.3rem}h3{font-size:1.05rem;margin:12px 0}a{color:#0b6071}p{margin:.5rem 0}section{background:white;border:1px solid #d9e4e8;border-radius:10px;padding:20px;margin-top:20px;box-shadow:0 1px 4px #102a4010}.muted{color:#506474;font-size:.91rem}.warning{border-left:4px solid #bd761b;background:#fff6e7;padding:12px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px}label{display:flex;flex-direction:column;font-weight:600;font-size:.9rem;gap:4px}input,select,button{font:inherit;border:1px solid #9bafb9;border-radius:5px;padding:9px;min-width:0;background:white}button{background:#126a75;color:white;border-color:#126a75;cursor:pointer;font-weight:600}button.secondary{background:white;color:#126a75}button:disabled{opacity:.5;cursor:not-allowed}button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid #e29d27;outline-offset:2px}.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}table{width:100%;border-collapse:collapse;font-size:.9rem}th,td{padding:10px;border-bottom:1px solid #e1e9ed;text-align:left;vertical-align:top}th{background:#eef4f6}.scroll{overflow:auto;max-height:520px}#status{color:#9c321e;font-weight:600;min-height:1.5em}#resultSummary{font-size:1.05rem;font-weight:600}footer{padding:20px 0;color:#506474}code{overflow-wrap:anywhere}details{margin-top:12px}summary{cursor:pointer;font-weight:600}
+</style></head><body><main><header><h1>Exact Prediction Sets and Decision-Stability Radii under Measurement Disagreement</h1><p>Practical research calculator · R13</p><p><a href="r11.html">Full aggregate evidence explorer</a> · <a href="https://github.com/shaikhamalkawi-ux/HbA1c-Fuzzy-Conformal-Transport">Source code — Ghassan Malkawi</a></p></header>
+<section><h2>1. Choose a calibrated prediction map</h2><p class="warning"><strong>Research use only.</strong> This calculator does not fit or validate a model, diagnose disease, recommend care, or interpret regulatory limits. Use justified measurement contracts and calibrated model parameters. Files stay in this browser; there is no upload endpoint.</p>
+<label>Model<select id="model"><option value="tree">Archived EPA tree (real held-out example)</option><option value="affine">Custom affine band (analyst-supplied)</option></select></label>
+<div id="affine" class="grid" hidden><label>Slope<input id="slope" type="number" step="any" value="1"></label><label>Intercept<input id="intercept" type="number" step="any" value="0"></label><label>Calibrated half-width<input id="q" type="number" step="any" value="1"></label></div>
+<div class="grid"><label>First cut (optional)<input id="cut1" type="number" step="any" value="5"></label><label>Second cut (optional)<input id="cut2" type="number" step="any" value="10"></label></div><p class="muted">Leave both cuts empty for prediction sets only. EPA values use the archive's native scale, not regulatory units.</p></section>
+<section><h2>2. Enter a report or import a table</h2><div class="grid" id="fields"></div><div class="actions"><button id="run">Calculate report</button><button id="preset" class="secondary">Load actual EPA hour</button><button id="template" class="secondary">Download CSV example</button></div><hr><label>Import CSV or Excel (.xlsx, first worksheet; values only)<input type="file" id="file" accept=".csv,.xlsx"></label><p class="muted">Required columns: <code>alternative, lower_radius_pct, upper_radius_pct</code>. Optional: <code>label, reference, outcome</code>. Maximum 5 MB and 10,000 rows. Both radii are percentages; the lower radius must be below 100%. The reference and observed outcome are optional audit checks.</p><div class="actions"><button id="batch">Calculate imported rows</button><button id="clear" class="secondary">Clear local inputs</button></div><p id="status" role="alert"></p></section>
+<section><h2>3. Review the exact result</h2><p id="resultSummary" aria-live="polite">Enter a report or load the EPA example.</p><div class="scroll"><table><thead><tr><th>Report</th><th>Feasible reference input</th><th>Exact prediction union</th><th>Decision</th><th>Reference / outcome included?</th></tr></thead><tbody id="output"></tbody></table></div><div class="actions"><button id="export" disabled>Download result CSV</button></div><details><summary>How is it calculated?</summary><p>For alternative report v and asymmetric relative radii a,b, the feasible positive reference is [v/(1+b), v/(1−a)]. Apply the calibrated map over every feasible input; merge only overlapping closed output intervals. A category is issued only if the exact union falls in one category. The archived tree uses open-left, closed-right cells; the custom affine band uses endpoint extrema.</p></details></section>
+<section><h2>Actual laboratory audit: NHANES III</h2><p>733 paired records, 40 repeated source fits, 29,320 case–split evaluations at nominal 90% residual calibration and 4.36% stipulated symmetric contract.</p><div class="scroll"><table><thead><tr><th>Method</th><th>Issued / total</th><th>Wrong / issued</th><th>Withheld</th><th>Wrong / all</th></tr></thead><tbody><tr><td>A5 certificate</td><td>6,561 / 29,320 (22.38%)</td><td>257 / 6,561 (3.92%)</td><td>22,759</td><td>0.88%</td></tr><tr><td>Source-matched logistic</td><td>4,830 / 29,320 (16.47%)</td><td>48 / 4,830 (0.99%)</td><td>24,490</td><td>0.16%</td></tr></tbody></table></div><p class="muted">Actual aggregate counts, not independent participants or a reconstructed patient record. The two methods address different operating objectives.</p></section><footer>Public environmental source: <a href="https://doi.org/10.23719/1531904">EPA archive DOI 10.23719/1531904</a>. No individual clinical records are included.</footer></main>
+<script>/* Research-only exact image for affine bands or right-closed tree cells. */
+"use strict";
+const R13 = (() => {
+ const number=(x,k)=>{if(x===undefined||x===null||String(x).trim()==="")throw Error("Missing "+k);const y=Number(x);if(!Number.isFinite(y))throw Error("Invalid "+k);return y};
+ const opt=(x,k)=>x==null||String(x).trim()===""?null:number(x,k);
+ const merge=(s)=>{const out=[];for(const [a,b] of s.sort((x,y)=>x[0]-y[0])){if(out.length&&a<=out.at(-1)[1])out.at(-1)[1]=Math.max(b,out.at(-1)[1]);else out.push([a,b])}return out};
+ function audit(row,model,thresholds){
+  const v=number(row.alternative,"alternative"),a=number(row.lower_radius_pct,"lower_radius_pct")/100,b=number(row.upper_radius_pct,"upper_radius_pct")/100;
+  if(!(v>0&&a>=0&&a<1&&b>=0))throw Error("Use a positive report, 0 ≤ lower radius < 100%, upper radius ≥ 0%");
+  const lo=v/(1+b),hi=v/(1-a);if(!(lo>0&&Number.isFinite(hi)))throw Error("Non-finite feasible support");
+  const ref=opt(row.reference,"reference"),obs=opt(row.outcome,"outcome");
+  if(ref!==null&&ref<=0)throw Error("Reference report must be positive");
+  let cells=[];
+  if(model.kind==="tree"){cells=model.cells.filter(c=>hi>c.lo&&(c.hi===null||lo<=c.hi)).map(c=>[c.lower,c.upper])}
+  else {const m=number(model.slope,"slope"),c=number(model.intercept,"intercept"),q=number(model.q,"half-width");if(q<0)throw Error("Half-width must be nonnegative");const x=m*lo+c,y=m*hi+c;cells=[[Math.min(x,y)-q,Math.max(x,y)+q]]}
+  if(!cells.length||cells.some(c=>!c.every(Number.isFinite)))throw Error("No finite prediction image");
+  const union=merge(cells),cat=[];
+  if(thresholds){const [s,t]=thresholds;if(!(Number.isFinite(s)&&Number.isFinite(t)&&s<t))throw Error("Thresholds must be strictly increasing");for(const [l,u] of union){if(l<s)cat.push("below first");if(u>=s&&l<t)cat.push("between cuts");if(u>=t)cat.push("at/above second")}}
+  const categories=[...new Set(cat)];
+  return {label:String(row.label??""),lo,hi,union,categories,decision:thresholds?(categories.length===1?categories[0]:"withhold (multiple categories)"):"not requested",reference_in:ref===null?null:lo<=ref&&ref<=hi,outcome_in:obs===null?null:union.some(([l,u])=>l<=obs&&obs<=u)};
+ }
+ function csv(s){
+  s=s.replace(/^\uFEFF/,"");const rows=[];let row=[],cell="",quote=false;
+  for(let i=0;i<s.length;i++){const c=s[i];if(quote){if(c==='"'&&s[i+1]==='"'){cell+='"';i++}else if(c==='"')quote=false;else cell+=c}else if(c==='"'&&cell==="")quote=true;else if(c===','){row.push(cell);cell=""}else if(c==='\n'||c==='\r'){if(c==='\r'&&s[i+1]==='\n')i++;row.push(cell);rows.push(row);row=[];cell=""}else cell+=c}
+  if(quote)throw Error("Unclosed CSV quotation");row.push(cell);rows.push(row);return rows.filter(r=>r.some(x=>x!==""));
+ }
+ const columns=["label","alternative","lower_radius_pct","upper_radius_pct","reference","outcome"];
+ function records(rows){if(rows.length<2||rows.length>10001)throw Error("File must contain 1–10,000 data rows");let h=rows[0].map(x=>String(x).trim().toLowerCase());for(const k of columns.slice(1,4))if(!h.includes(k))throw Error("Missing column: "+k);if(new Set(h).size!==h.length)throw Error("Duplicate header");return rows.slice(1).map(r=>Object.fromEntries(columns.map(k=>[k,r[h.indexOf(k)]??""])))}
+ function csvOut(rows){const esc=v=>'"'+String(v??"").replaceAll('"','""')+'"';return [["label","feasible_lower","feasible_upper","exact_union","decision","reference_in","outcome_in"],...rows.map(r=>[(/^[=+@\-\t\r\n]/.test(r.label)?"'":"")+r.label,r.lo,r.hi,JSON.stringify(r.union),r.decision,r.reference_in,r.outcome_in])].map(r=>r.map(esc).join(",")).join("\r\n")}
+ async function xlsx(buffer){
+  // Bounded ZIP central directory reader; first worksheet, text/numeric values only.
+  const u=new Uint8Array(buffer),d=new DataView(buffer);if(u.length>5e6)throw Error("File exceeds 5 MB");
+  let e=-1;for(let i=u.length-22;i>=Math.max(0,u.length-65557);i--)if(d.getUint32(i,true)===0x06054b50){e=i;break}
+  if(e<0)throw Error("Invalid XLSX ZIP");
+  let n=d.getUint16(e+10,true),p=d.getUint32(e+16,true);if(n>1000)throw Error("Too many ZIP entries");
+  const map=new Map(),dec=new TextDecoder();let total=0;
+  for(let k=0;k<n;k++){if(d.getUint32(p,true)!==0x02014b50)throw Error("Invalid ZIP directory");const flags=d.getUint16(p+8,true),method=d.getUint16(p+10,true),size=d.getUint32(p+20,true),raw=d.getUint32(p+24,true),nl=d.getUint16(p+28,true),xl=d.getUint16(p+30,true),cl=d.getUint16(p+32,true),off=d.getUint32(p+42,true);const name=dec.decode(u.subarray(p+46,p+46+nl));total+=raw;if(total>20e6||flags&1||raw>10e6)throw Error("Unsupported or oversized ZIP");map.set(name,{method,size,raw,off});p+=46+nl+xl+cl}
+  async function file(name){const z=map.get(name);if(!z)throw Error("Missing workbook component "+name);const o=z.off;if(d.getUint32(o,true)!==0x04034b50)throw Error("Invalid ZIP local header");const a=o+30+d.getUint16(o+26,true)+d.getUint16(o+28,true);if(a+z.size>u.length)throw Error("Truncated ZIP");let b=u.slice(a,a+z.size);if(z.method===8){const reader=new Blob([b]).stream().pipeThrough(new DecompressionStream("deflate-raw")).getReader();let chunks=[],length=0;while(true){const {value,done}=await reader.read();if(done)break;length+=value.length;if(length>z.raw||length>10e6){await reader.cancel();throw Error("ZIP size mismatch")}chunks.push(value)}b=new Uint8Array(length);let k=0;for(const chunk of chunks){b.set(chunk,k);k+=chunk.length}}else if(z.method!==0)throw Error("Unsupported ZIP compression");if(b.length!==z.raw)throw Error("ZIP size mismatch");const str=dec.decode(b);if(/<!DOCTYPE/i.test(str))throw Error("Unsupported XML declaration");const xml=new DOMParser().parseFromString(str,"application/xml");if(xml.querySelector("parsererror"))throw Error("Invalid workbook XML");return xml}
+  const tags=(x,tag)=>[...x.getElementsByTagNameNS("*",tag)];const workbook=await file("xl/workbook.xml"),rels=await file("xl/_rels/workbook.xml.rels"),first=tags(workbook,"sheet")[0];if(!first)throw Error("No worksheet");const rid=first.getAttributeNS("http://schemas.openxmlformats.org/officeDocument/2006/relationships","id")||first.getAttribute("r:id");const rel=tags(rels,"Relationship").find(r=>r.getAttribute("Id")===rid);if(!rel||rel.getAttribute("TargetMode")==="External")throw Error("No local worksheet");const target=rel.getAttribute("Target");let path=target.startsWith("/")?target.slice(1):"xl/"+target;if(path.includes(".."))throw Error("Unsupported worksheet path");
+  let shared=[];if(map.has("xl/sharedStrings.xml"))shared=tags(await file("xl/sharedStrings.xml"),"si").map(s=>tags(s,"t").map(t=>t.textContent).join(""));
+  const sheet=await file(path),rows=[];for(const r of tags(sheet,"row")){if(rows.length>=10001)throw Error("Too many rows");let row=[];for(const c of tags(r,"c")){if(tags(c,"f").length)throw Error("Formulas are not accepted; paste values");const addr=c.getAttribute("r")||"";const letters=addr.match(/^[A-Z]+/)?.[0];if(!letters)throw Error("Invalid cell address");let k=0;for(const l of letters)k=26*k+l.charCodeAt(0)-64;if(k>128)throw Error("Too many columns");let t=c.getAttribute("t"),v=tags(c,"v")[0]?.textContent??"";if(t==="s"){v=shared[Number(v)];if(v===undefined)throw Error("Invalid shared string")}else if(t==="inlineStr")v=tags(c,"t").map(x=>x.textContent).join("");else if(t==="e")throw Error("Excel error cell");row[k-1]=v}if(row.some(x=>x!==""))rows.push(Array.from({length:row.length},(_,i)=>row[i]??""))}
+  return rows;
+ }
+ return {audit,csv,records,csvOut,xlsx,columns};
+})();
+if(typeof module!=="undefined")module.exports=R13;
+</script><script>
+const example={
+  "clinical": {
+    "cohort": "NHANES III",
+    "actual_pairs": 733,
+    "splits": 40,
+    "nominal": 0.9,
+    "a": 0.0436,
+    "b": 0.0436,
+    "methods": {
+      "affine_fasting_certificate": {
+        "n": 29320,
+        "issued": 6561,
+        "wrong": 257,
+        "withheld": 22759,
+        "correct": 6304,
+        "yield_rate": 0.22377216916780354,
+        "wrong_per_issued": 0.03917085810089925,
+        "wrong_per_all": 0.008765347885402456
+      },
+      "logistic_matched_affine_fasting": {
+        "n": 29320,
+        "issued": 4830,
+        "wrong": 48,
+        "withheld": 24490,
+        "correct": 4782,
+        "yield_rate": 0.16473396998635745,
+        "wrong_per_issued": 0.009937888198757764,
+        "wrong_per_all": 0.0016371077762619372
+      }
+    },
+    "scope": "Actual aggregate repeated-fit results; no individual participant records."
+  },
+  "epa": {
+    "source_doi": "10.23719/1531904",
+    "hour": "2019-05-24 04:00:00",
+    "selection": "First chronological held-out hour, before inspecting outcome",
+    "reference": 9.517608695652173,
+    "alternative": 11.258636363636363,
+    "outcome": 12.811666666666667,
+    "radius": 0.982099661344944,
+    "q0": 5.20967803030303,
+    "q": 7.56574074074074,
+    "feasible": [
+      5.680156544700114,
+      628.9621990171853
+    ],
+    "cells": [
+      {
+        "lo": 0.0,
+        "hi": 1.2072222232818604,
+        "prediction": 4.536017316017316,
+        "lower": -3.029723424723424,
+        "upper": 12.101758056758054
+      },
+      {
+        "lo": 1.2072222232818604,
+        "hi": 2.652666687965393,
+        "prediction": 5.5319886363636375,
+        "lower": -2.0337521043771023,
+        "upper": 13.097729377104377
+      },
+      {
+        "lo": 2.652666687965393,
+        "hi": 3.8935152292251587,
+        "prediction": 7.507870370370371,
+        "lower": -0.05787037037036846,
+        "upper": 15.073611111111111
+      },
+      {
+        "lo": 3.8935152292251587,
+        "hi": 5.6395556926727295,
+        "prediction": 8.854537037037037,
+        "lower": 1.2887962962962973,
+        "upper": 16.420277777777777
+      },
+      {
+        "lo": 5.6395556926727295,
+        "hi": null,
+        "prediction": 13.56425925925926,
+        "lower": 5.9985185185185195,
+        "upper": 21.13
+      }
+    ],
+    "active_cells": [
+      5
+    ],
+    "prediction_union": [
+      [
+        5.9985185185185195,
+        21.13
+      ]
+    ],
+    "mask": 6,
+    "reference_contained": true,
+    "outcome_contained": true,
+    "thresholds": [
+      5,
+      10
+    ],
+    "native_scale": true
+  },
+  "replay_checks": 48
+}
+;
+const $=id=>document.getElementById(id);let results=[];
+const labels={label:"Label (optional)",alternative:"Alternative report",lower_radius_pct:"Lower radius (%)",upper_radius_pct:"Upper radius (%)",reference:"Observed reference (optional)",outcome:"Observed outcome (optional)"};
+for(const id of R13.columns){const l=document.createElement("label");l.textContent=labels[id];const x=document.createElement("input");x.id=id;x.type=id==="label"?"text":"number";x.step="any";l.append(x);$("fields").append(l)}
+const values=()=>Object.fromEntries(R13.columns.map(k=>[k,$(k).value]));
+const preset=()=>{const e=example.epa;const row={label:e.hour,alternative:e.alternative,lower_radius_pct:e.radius*100,upper_radius_pct:e.radius*100,reference:e.reference,outcome:e.outcome};for(const k of R13.columns)$(k).value=row[k];$("model").value="tree";$("cut1").value=5;$("cut2").value=10;toggle();return row};
+function toggle(){$("affine").style.display=$("model").value==="affine"?"grid":"none"}
+function inputs(){const a=$("cut1").value,b=$("cut2").value;if((a==="")!==(b===""))throw Error("Supply both cuts or neither");return [$("model").value==="tree"?{kind:"tree",cells:example.epa.cells}:{kind:"affine",slope:$("slope").value,intercept:$("intercept").value,q:$("q").value},a===""?null:[Number(a),Number(b)]]}
+const fmt=x=>Number(x).toPrecision(7).replace(/(?:\.0+|(?<=\.[0-9]*?)0+)$/,""),yes=x=>x===null?"—":x?"yes":"no";
+function display(rows){const [m,t]=inputs();results=rows.map((r,i)=>{try{return R13.audit(r,m,t)}catch(e){throw Error("Row "+(i+1)+": "+e.message)}});$("output").replaceChildren();for(const r of results){const tr=document.createElement("tr");for(const val of [r.label||"—","["+fmt(r.lo)+", "+fmt(r.hi)+"]",r.union.map(([a,b])=>"["+fmt(a)+", "+fmt(b)+"]").join(" ∪ "),r.decision,yes(r.reference_in)+" / "+yes(r.outcome_in)]){const c=document.createElement("td");c.textContent=val;tr.append(c)}$("output").append(tr)}$("resultSummary").textContent=results.length+" report(s) calculated · "+results.filter(r=>r.decision.startsWith("withhold")).length+" withheld";$("export").disabled=false;$("status").textContent=""}
+function fail(e){results=[];$("output").replaceChildren();$("export").disabled=true;$("resultSummary").textContent="No result";$("status").textContent=e.message}
+function download(name,data){const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([data],{type:"text/csv"}));a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)}
+$("run").onclick=()=>{try{display([values()])}catch(e){fail(e)}};$("preset").onclick=()=>{try{display([preset()])}catch(e){fail(e)}};$("model").onchange=toggle;
+$("template").onclick=()=>{const e=example.epa;download("epa_example_r13.csv",R13.columns.join(",")+"\n"+[e.hour,e.alternative,e.radius*100,e.radius*100,e.reference,e.outcome].join(","))};
+$("batch").onclick=async()=>{try{const f=$("file").files[0];if(!f)throw Error("Choose a CSV or XLSX file");if(f.size>5e6)throw Error("File exceeds 5 MB");const rows=f.name.toLowerCase().endsWith(".xlsx")?await R13.xlsx(await f.arrayBuffer()):f.name.toLowerCase().endsWith(".csv")?R13.csv(await f.text()):null;if(!rows)throw Error("Use CSV or XLSX");display(R13.records(rows))}catch(e){fail(e)}};
+$("clear").onclick=()=>{for(const k of R13.columns)$(k).value="";$("file").value="";results=[];$("output").replaceChildren();$("export").disabled=true;$("status").textContent="";$("resultSummary").textContent="Inputs cleared"};
+$("export").onclick=()=>download("exact_prediction_results.csv",R13.csvOut(results));preset();display([values()]);
+</script></body></html>
