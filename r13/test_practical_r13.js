@@ -1,0 +1,18 @@
+const assert=require("node:assert/strict"),fs=require("node:fs"),R=require("./practical_r13.js");
+const e=JSON.parse(fs.readFileSync(require("path").join(__dirname,"../results/practical_examples_r13.json"))).epa;
+const close=(a,b)=>assert.ok(Math.abs(a-b)<1e-10);
+const row={label:e.hour,alternative:e.alternative,lower_radius_pct:100*e.radius,upper_radius_pct:100*e.radius,reference:e.reference,outcome:e.outcome};
+const z=R.audit(row,{kind:"tree",cells:e.cells},[5,10]);close(z.lo,e.feasible[0]);close(z.hi,e.feasible[1]);assert.deepEqual(z.union,e.prediction_union);assert.equal(z.reference_in,true);assert.equal(z.outcome_in,true);assert.match(z.decision,/withhold/);
+let x=R.audit({alternative:10,lower_radius_pct:0,upper_radius_pct:0},{kind:"affine",slope:-2,intercept:30,q:0},[0,10]);assert.deepEqual(x.union,[[10,10]]);assert.equal(x.decision,"at/above second");
+x=R.audit({alternative:10,lower_radius_pct:50,upper_radius_pct:100},{kind:"affine",slope:-2,intercept:30,q:1},[0,10]);assert.deepEqual(x.union,[[-11,21]]);
+const tree={kind:"tree",cells:[{lo:0,hi:10,lower:0,upper:1},{lo:10,hi:null,lower:9,upper:10}]};
+x=R.audit({alternative:10,lower_radius_pct:0,upper_radius_pct:0},tree,[2,8]);assert.deepEqual(x.union,[[0,1]]);x=R.audit({alternative:10,lower_radius_pct:1,upper_radius_pct:0},tree,[2,8]);assert.deepEqual(x.union,[[0,1],[9,10]]);assert.deepEqual(x.categories,["below first","at/above second"]);
+assert.throws(()=>R.audit({...row,lower_radius_pct:100},{kind:"tree",cells:e.cells},[5,10]));
+assert.throws(()=>R.audit({...row,alternative:0},{kind:"tree",cells:e.cells},[5,10]));
+assert.throws(()=>R.audit(row,{kind:"tree",cells:e.cells},[10,5]));
+const csv=R.columns.join(",")+"\r\n"+["\"a,b\"",e.alternative,100*e.radius,100*e.radius,e.reference,e.outcome].join(",");
+let rec=R.records(R.csv(csv));assert.equal(rec[0].label,"a,b");assert.deepEqual(R.audit(rec[0],{kind:"tree",cells:e.cells},[5,10]).union,e.prediction_union);
+assert.throws(()=>R.records(R.csv("alternative,alternative,lower_radius_pct,upper_radius_pct\n10,10,0,0")));
+assert.throws(()=>R.csv('"unclosed'));
+assert.match(R.csvOut([{...z,label:"=test"}]),/"'=test"/);
+console.log("PASS: real EPA, affine extrema, equality, disconnected tree union, validation, CSV round trip, CSV formula safety.");
