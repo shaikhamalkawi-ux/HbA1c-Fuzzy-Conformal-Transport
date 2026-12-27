@@ -1,5 +1,10 @@
-# Exact Prediction Sets and Decision-Stability Radii under Measurement Disagreement — R11
-**Latest 27 December 2026:** [R11 research release](r11/README.md) · [R11 dashboard](https://shaikhamalkawi-ux.github.io/HbA1c-Fuzzy-Conformal-Transport/r11.html). Directional affine endpoint certificate and source-matched direct ordinal comparisons. Earlier releases preserved below.
+# Exact Prediction Sets and Decision-Stability Radii under Measurement Disagreement — R13
+
+**Latest release (R13):** [Practical calculator](https://shaikhamalkawi-ux.github.io/HbA1c-Fuzzy-Conformal-Transport/r13.html) · [Worked-example data](r13/practical_examples_r13.json) · [Numerical engine](r13/practical_r13.js). R13 adds an actual aggregate NHANES III audit and first chronological EPA held-out hour; it does not change R11/R12 mathematics or outcomes. Custom affine bands or archived EPA tree only; local CSV/XLSX; research use only. For the Python replay, use the complete research package with its inherited code, results and public EPA source CSVs. No participant records are published.
+
+## Earlier release
+
+**R11 (27 December 2026):** [R11 research release](r11/README.md) · [R11 dashboard](https://shaikhamalkawi-ux.github.io/HbA1c-Fuzzy-Conformal-Transport/r11.html). Directional affine endpoint certificate and source-matched direct ordinal comparisons. Earlier releases preserved below.
 
 # Decision Stability under Measurement Disagreement — R10
 **Latest 27 December 2026:** [R10 research release and reproducibility](r10/README.md) · [R10 aggregate dashboard](https://shaikhamalkawi-ux.github.io/HbA1c-Fuzzy-Conformal-Transport/r10.html)
