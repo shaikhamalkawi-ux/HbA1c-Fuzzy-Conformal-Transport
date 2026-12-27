@@ -1,0 +1,103 @@
+{
+  "clinical": {
+    "cohort": "NHANES III",
+    "actual_pairs": 733,
+    "splits": 40,
+    "nominal": 0.9,
+    "a": 0.0436,
+    "b": 0.0436,
+    "methods": {
+      "affine_fasting_certificate": {
+        "n": 29320,
+        "issued": 6561,
+        "wrong": 257,
+        "withheld": 22759,
+        "correct": 6304,
+        "yield_rate": 0.22377216916780354,
+        "wrong_per_issued": 0.03917085810089925,
+        "wrong_per_all": 0.008765347885402456
+      },
+      "logistic_matched_affine_fasting": {
+        "n": 29320,
+        "issued": 4830,
+        "wrong": 48,
+        "withheld": 24490,
+        "correct": 4782,
+        "yield_rate": 0.16473396998635745,
+        "wrong_per_issued": 0.009937888198757764,
+        "wrong_per_all": 0.0016371077762619372
+      }
+    },
+    "scope": "Actual aggregate repeated-fit results; no individual participant records."
+  },
+  "epa": {
+    "source_doi": "10.23719/1531904",
+    "hour": "2019-05-24 04:00:00",
+    "selection": "First chronological held-out hour, before inspecting outcome",
+    "reference": 9.517608695652173,
+    "alternative": 11.258636363636363,
+    "outcome": 12.811666666666667,
+    "radius": 0.982099661344944,
+    "q0": 5.20967803030303,
+    "q": 7.56574074074074,
+    "feasible": [
+      5.680156544700114,
+      628.9621990171853
+    ],
+    "cells": [
+      {
+        "lo": 0.0,
+        "hi": 1.2072222232818604,
+        "prediction": 4.536017316017316,
+        "lower": -3.029723424723424,
+        "upper": 12.101758056758054
+      },
+      {
+        "lo": 1.2072222232818604,
+        "hi": 2.652666687965393,
+        "prediction": 5.5319886363636375,
+        "lower": -2.0337521043771023,
+        "upper": 13.097729377104377
+      },
+      {
+        "lo": 2.652666687965393,
+        "hi": 3.8935152292251587,
+        "prediction": 7.507870370370371,
+        "lower": -0.05787037037036846,
+        "upper": 15.073611111111111
+      },
+      {
+        "lo": 3.8935152292251587,
+        "hi": 5.6395556926727295,
+        "prediction": 8.854537037037037,
+        "lower": 1.2887962962962973,
+        "upper": 16.420277777777777
+      },
+      {
+        "lo": 5.6395556926727295,
+        "hi": null,
+        "prediction": 13.56425925925926,
+        "lower": 5.9985185185185195,
+        "upper": 21.13
+      }
+    ],
+    "active_cells": [
+      5
+    ],
+    "prediction_union": [
+      [
+        5.9985185185185195,
+        21.13
+      ]
+    ],
+    "mask": 6,
+    "reference_contained": true,
+    "outcome_contained": true,
+    "thresholds": [
+      5,
+      10
+    ],
+    "native_scale": true
+  },
+  "replay_checks": 48
+}
